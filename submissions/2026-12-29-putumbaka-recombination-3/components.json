@@ -1,0 +1,401 @@
+{
+ "2x4x2": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/2x2x4_m14_ZT.json",
+  "base_sha256": "a0dbc36710543c9f8ec49936eee7050ab76a2a5c1bab74474451de055d841c5a",
+  "canonical_sha256": "e2cb9c797f69d559d935f2cae5754da326ee18eca9e28e2d420c767e29766d6b",
+  "convention": "json-full",
+  "format": [
+   2,
+   4,
+   2
+  ],
+  "loader": "json",
+  "rank": 14,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 1
+  }
+ },
+ "2x4x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/2x4x4_m26_ZT.json",
+  "base_sha256": "16180fc3be9746791b97afa6e04333952c42f88d4abaa90de30584a3c7dc80ce",
+  "canonical_sha256": "1f100a4d8e1cf5d5cf75e2aee93a7dc9dbbea363f4533e867521c355cd710370",
+  "convention": "json-full",
+  "format": [
+   2,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 26,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x3x2": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/addition_reduced_ZT/2x3x3_m15_cr46_cn58_ZT_reduced.json",
+  "base_sha256": "dc9789115ec3c35ce36a25c741158b11a0ebdc9b6fd4c1c26fe38d194d7dc123",
+  "canonical_sha256": "4d1d82ed50316eee43aa31dc4745f868dbb2a3e4315b69457a7b1a3aca39b0b3",
+  "convention": "json-reduced",
+  "format": [
+   3,
+   3,
+   2
+  ],
+  "loader": "json",
+  "rank": 15,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 1,
+   "transpose": 0
+  }
+ },
+ "3x3x6": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section6/3x3x6-r40-smirnov13-d246191.json",
+  "base_sha256": "f43c3ee829f0a44c7253bf607eff5afd4b25487c4e966a3bd7eab16097184715",
+  "canonical_sha256": "d25314e1b541adb7759e07b236a8cc3046ebef7be5b10abb9c5447fe3b9dd0cf",
+  "convention": "json-full",
+  "format": [
+   3,
+   3,
+   6
+  ],
+  "loader": "json",
+  "rank": 40,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x4x2": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/2x3x4_m20_ZT.json",
+  "base_sha256": "233b691bb9b141029abc7704858278cda2ca1163dfb9dc70bf2f00eab368ea6e",
+  "canonical_sha256": "38f761974332a59499dbc116a6222b486015c7569fc12621ce3af8e1f68efb8f",
+  "convention": "json-full",
+  "format": [
+   3,
+   4,
+   2
+  ],
+  "loader": "json",
+  "rank": 20,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 1,
+   "transpose": 0
+  }
+ },
+ "3x4x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/3x4x4_m38_Z.json",
+  "base_sha256": "5e69422794f69c6fc1911ecda021a909fd8391a7939e131b5c6a360dfb1870e8",
+  "canonical_sha256": "97068b7ec74f950c7540da59d8bec807c170ccd5deeb32f3c144bcb40faaac53",
+  "convention": "json-full",
+  "format": [
+   3,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 38,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x4x6": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x6_m54_ZT.json",
+  "base_sha256": "f8f8a57acee8f0c0474f9fbfa1ad04a6ffff80c485f37bf80c95c7c78d35090e",
+  "canonical_sha256": "6559c2bb024e0ac2a9ac8eaf0c16a5a50709e5e6d365d1cb7fad88030c76461b",
+  "convention": "json-full",
+  "format": [
+   3,
+   4,
+   6
+  ],
+  "loader": "json",
+  "rank": 54,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "4x4x2": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/2x4x4_m26_ZT.json",
+  "base_sha256": "16180fc3be9746791b97afa6e04333952c42f88d4abaa90de30584a3c7dc80ce",
+  "canonical_sha256": "a7265f6d1d046553555edebe330dd7d290f522309af60b68cafada9f0cf54d56",
+  "convention": "json-full",
+  "format": [
+   4,
+   4,
+   2
+  ],
+  "loader": "json",
+  "rank": 26,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 1,
+   "transpose": 0
+  }
+ },
+ "4x4x4": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json",
+  "base_sha256": "4623fdb32a4af5f564c38ee03918f9e4ca94cada4af2b69dd2db4fb3d8488c44",
+  "canonical_sha256": "32d840106cacf9abf6d4ee0cfd891ade7e660176d40298f651b1b3e6dbab6086",
+  "convention": "json-full",
+  "format": [
+   4,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 48,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "5x4x2": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section5/2x4x5-r32-alphaevolve-6216e15.json",
+  "base_sha256": "c2a8c0674fb6a67fccd5449d21fca01528e7dde5c582f92dff8e227a42231c77",
+  "canonical_sha256": "cf88965eecece83b204e455ff74e2ef920385e36e5ca3ce899865dbd6fefa3a3",
+  "convention": "json-full",
+  "format": [
+   5,
+   4,
+   2
+  ],
+  "loader": "json",
+  "rank": 32,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "5x4x3": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x5_m47_ZT.json",
+  "base_sha256": "a4f33d77971c9a5ab69e3a4ef273b3ad11a025cb59f94b6d1dfb29aec83d6eee",
+  "canonical_sha256": "dbd455e9a43cf10713f6eb10b117f1df75764756833eb69ec0ce66518bad5d0a",
+  "convention": "json-full",
+  "format": [
+   5,
+   4,
+   3
+  ],
+  "loader": "json",
+  "rank": 47,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "5x4x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/naive_addition_reduced_ZT/4x4x5_m61_c452_ZT.json",
+  "base_sha256": "076f2a032bc80b912476e686b9b64b1e991fec4460b546f8ddc4aa533380365f",
+  "canonical_sha256": "21d497e372a3251e2c1d2d58edcd843954d9ae97712c4f5e75f31d0780ea5ebc",
+  "convention": "json-full",
+  "format": [
+   5,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 61,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ },
+ "6x3x2": {
+  "canonical_sha256": "e778b755d28f803f0221ff3736b041a5b290787322262ee6cce3ce3a78aa33ec",
+  "format": [
+   6,
+   3,
+   2
+  ],
+  "kind": "sum",
+  "note": "direct sum of two copies of the 2x3x3:15 scheme along the third dimension (2x3x6:30), then transposed",
+  "parts": [
+   {
+    "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/2x3x3_m15_ZT.json",
+    "base_sha256": "f62eb74febc6d0148ca8a4ca6b8f19e5749a10f82231366fec38336e59464666",
+    "convention": "json-full",
+    "loader": "json",
+    "source": "perminov",
+    "symmetry": {
+     "rotate": 0,
+     "transpose": 0
+    }
+   },
+   {
+    "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/2x3x3_m15_ZT.json",
+    "base_sha256": "f62eb74febc6d0148ca8a4ca6b8f19e5749a10f82231366fec38336e59464666",
+    "convention": "json-full",
+    "loader": "json",
+    "source": "perminov",
+    "symmetry": {
+     "rotate": 0,
+     "transpose": 0
+    }
+   }
+  ],
+  "rank": 30,
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "6x3x3": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section6/3x3x6-r40-smirnov13-d246191.json",
+  "base_sha256": "f43c3ee829f0a44c7253bf607eff5afd4b25487c4e966a3bd7eab16097184715",
+  "canonical_sha256": "e2c73beece8e7bbe7afb92d8c3f76e7699d64d057acd2e37a38191c6395ff287",
+  "convention": "json-full",
+  "format": [
+   6,
+   3,
+   3
+  ],
+  "loader": "json",
+  "rank": 40,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ },
+ "6x3x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x6_m54_ZT.json",
+  "base_sha256": "f8f8a57acee8f0c0474f9fbfa1ad04a6ffff80c485f37bf80c95c7c78d35090e",
+  "canonical_sha256": "28eb9c7afc37883e739e380fbf0f1bf2dd2eac5d7fbfeac548c86a77de5ffc3f",
+  "convention": "json-full",
+  "format": [
+   6,
+   3,
+   4
+  ],
+  "loader": "json",
+  "rank": 54,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ },
+ "6x4x2": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/2x4x6_m39_ZT.json",
+  "base_sha256": "3a93d8bc5fc5b006418dc00036d9d872aac099444834a8d9fd86753b1fa61711",
+  "canonical_sha256": "20c0ea2f0eaa99c5f210f3d4542016468fc1dfeece3a5626d133b81be2f03e7e",
+  "convention": "json-full",
+  "format": [
+   6,
+   4,
+   2
+  ],
+  "loader": "json",
+  "rank": 39,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "6x4x3": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x6_m54_ZT.json",
+  "base_sha256": "f8f8a57acee8f0c0474f9fbfa1ad04a6ffff80c485f37bf80c95c7c78d35090e",
+  "canonical_sha256": "80cbdec1fd2a8827c6cd8645868ab591ac048834bbd3d5f2fce4552cb951ff7f",
+  "convention": "json-full",
+  "format": [
+   6,
+   4,
+   3
+  ],
+  "loader": "json",
+  "rank": 54,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "6x4x4": {
+  "base": "compxed_fmm-4x4x6/repo/schemes/4x4x6_m72_Q.json",
+  "base_sha256": "8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab",
+  "canonical_sha256": "381f514c37d53572c538fd183bea0adc0d56bef29f8275e72527d33824525640",
+  "convention": "json-full",
+  "format": [
+   6,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 72,
+  "source": "compxed",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ },
+ "7x4x2": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/2x4x7_m45_ZT.json",
+  "base_sha256": "f88c7c20c7f6239397c1b79726fd2c0b252437f15987553849268326a2239d9d",
+  "canonical_sha256": "17371c2bf03f4d0cc305145e51e1fb95b97828f9ce92394d1e677b7f5ed6f948",
+  "convention": "json-full",
+  "format": [
+   7,
+   4,
+   2
+  ],
+  "loader": "json",
+  "rank": 45,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "7x4x3": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section7/3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json",
+  "base_sha256": "beebed241b8008abf9b76fd29022e7c96476156360cc104e5509845230de9dbe",
+  "canonical_sha256": "744e78687f111ae26c1577e28a3e9605aa8d300b173d3aabd6dda0afc4da193d",
+  "convention": "json-full",
+  "format": [
+   7,
+   4,
+   3
+  ],
+  "loader": "json",
+  "rank": 63,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 1
+  }
+ },
+ "7x4x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/serendipitous_base/4x4x7_m85_61d1ab67cfe9209f6ca1112f180f804f110fc3d7_ZT.json",
+  "base_sha256": "a4fa6c98341d100a05c76577c7167b36cf4116943d801fa8a7db5f59ecac05ff",
+  "canonical_sha256": "69b985137b17a87c1f7ca3e0a299545a5df35a889fa3162bd345c001f94097b9",
+  "convention": "json-full",
+  "format": [
+   7,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 85,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ }
+}

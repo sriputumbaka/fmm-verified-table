@@ -1,5 +1,49 @@
 # Changelog
 
+## 2026-12-29 (second update) - eleven more derived schemes submitted by Srikanth Putumbaka
+
+Thirteen files were submitted in two further batches (`submissions/2026-12-29-putumbaka-recombination-2/`, six files, and
+`submissions/2026-12-29-putumbaka-recombination-3/`, seven files), all obtained by block recombination of published
+schemes. Two of the second batch (`7x16x16` 1142 over Q and `5x16x16` 862 over Z) were superseded by lower files of the
+third batch in the same update and are not listed; the eleven others replace the entries previously in the table for
+their format and ring, three of which were entries of the first submission of the day (`13x13x16` 1689, `11x13x16`
+1437, `5x16x16` 863). All thirteen submitted files pass `check.py` in `--reference` mode with 0 mismatches
+(`VERIFY-OUTPUT.md`); all eleven listed files were rebuilt from the mirror by `tools/rebuild.py` and match. Values are
+ZT / Z / Q.
+
+| format | before | after | changed | submission |
+|:--|:--|:--|:--|:--|
+| `5x16x16` | 865 / 865 / 863 | 865 / **858** / **858** | Z, Q (the scheme is integer, not ZT) | 3 |
+| `6x13x14` | 730 / 729 / 716 | 730 / 729 / **713** | Q | 3 |
+| `7x16x16` | 1158 / 1158 / 1143 | 1158 / 1158 / **1134** | Q | 3 |
+| `10x12x12` | 902 / 902 / 900 | 902 / 902 / **896** | Q | 2 |
+| `10x13x16` | 1326 / 1320 / 1309 | 1326 / 1320 / **1308** | Q | 3 |
+| `11x12x12` | 993 / 991 / 968 | 993 / 991 / **964** | Q | 2 |
+| `11x13x16` | 1442 / 1441 / 1437 | 1442 / 1441 / **1431** | Q | 2 |
+| `11x14x16` | 1540 / 1540 / 1520 | 1540 / 1540 / **1516** | Q | 2 |
+| `12x12x13` | 1167 / 1167 / 1142 | 1167 / 1167 / **1134** | Q | 3 |
+| `13x13x16` | 1711 / 1711 / 1689 | 1711 / 1711 / **1680** | Q | 3 |
+| `13x14x16` | 1805 / 1805 / 1796 | 1805 / 1805 / **1779** | Q | 3 |
+
+* Same recipe as the first submission (`block recombination (submitted plan ...)`, `tools/recombine.py`); no code
+  changed. Every base file of the two new submissions is in the mirror at the commits the table is built from, so
+  every base file's sha256 is recorded (`rebuild.csv`).
+* None of the eleven files is distributed: each uses at least one component that is a copy of a third party's scheme
+  whose terms are not established (AlphaTensor, AlphaEvolve, Smirnov, Dumas-Pernet-Sedoglavic copies), and `11x13x16`
+  and `13x13x16` also use the compxed 4x4x6 scheme, which grants no licence. All eleven are rebuild-only (`REBUILD.md`).
+* Files that left the table because a lower one replaced them: `5x16x16_m863_Q`, `6x13x14_m716_Q`, `7x16x16_m1143_Q`,
+  `10x12x12_m900_Q`, `10x13x16_m1309_Q`, `11x12x12_m968_Q`, `11x13x16_m1437_Q`, `11x14x16_m1520_Q`, `12x12x13_m1142_Q`,
+  `13x13x16_m1689_Q`, `13x14x16_m1796_Q` (five of them had been distributed in `schemes/`: `10x12x12_m900_Q`,
+  `11x12x12_m968_Q`, `11x14x16_m1520_Q`, `13x13x16_m1689_Q`, `13x14x16_m1796_Q`). Table: 1171 files, 733 distributed,
+  438 rebuild-only.
+* `compare.csv` keeps the public tables as read at the commits named in `README.md`. The live Perminov table on
+  2026-12-29 (ZT / Z / Q) reads `5x16x16` 865 / 865 / 864 (snapshot 865 / 865 / 865) and `13x14x16` 1806 / 1806 / 1796
+  (snapshot 1805 / 1805 / 1796); for the other nine formats it equals the snapshot: `6x13x14` 730 / 729 / 716, `7x16x16`
+  1158 / 1158 / 1143, `10x12x12` 902 / 902 / 900, `10x13x16` 1326 / 1320 / 1309, `11x12x12` 993 / 991 / 968, `11x13x16`
+  1442 / 1441 / 1441, `11x14x16` 1540 / 1540 / 1520, `12x12x13` 1167 / 1167 / 1142, `13x13x16` 1711 / 1711 / 1693. All
+  eleven entries are below both the snapshot and the live values.
+* `CONTRIBUTORS.md` lists the entries; `table.md` carries the credit line in the recipe column.
+
 ## 2026-12-29 - eighteen derived schemes submitted by Srikanth Putumbaka
 
 Eighteen schemes obtained by block recombination of published schemes (`submissions/2026-12-29-putumbaka-recombination/`),

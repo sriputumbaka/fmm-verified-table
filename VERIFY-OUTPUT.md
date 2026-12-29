@@ -1,5 +1,67 @@
 # Output of the verification runs
 
+## 2026-12-29, second update, after adding the eleven schemes of the second and third submissions (`CHANGELOG.md`)
+
+Run on 2026-12-29, macOS (arm64), Python 3.14.2, one process.
+
+### `./verify_all.sh` on the distributed files
+
+    $ ./verify_all.sh
+    self-test: accepts 2x2x2:7 (integer, gzip-compressed, and rescaled rational), rejects corrupted files, in both modes
+    files in table: 1171  checked: 733  failed: 0  rebuild-only, not present: 438  coefficients checked: 764389963  seconds: 79
+    ALL PRESENT FILES VERIFIED
+
+Exit status 0. All 733 files in `schemes/` were read from disk; for each, the sha256 of the uncompressed JSON equals the
+value in `table.csv`, the exact check passes, and format, rank and ring agree with the table. The 438 files that are not
+distributed were not present and are reported as such.
+
+### The submitted schemes, `check.py --reference` (plain triple loop) on the files as submitted
+
+Thirteen files were submitted in two batches; `7x16x16` 1142 and `5x16x16` 862 of the first of them were superseded by
+lower files of the second in the same update and are not in the table.
+
+    11x13x16_m1431_Q.json.gz: VALID format 11x13x16 rank 1431 ring Q checked 5234944 mismatches 0 (reference)
+    11x14x16_m1516_Q.json.gz: VALID format 11x14x16 rank 1516 ring Q checked 6071296 mismatches 0 (reference)
+    11x12x12_m964_Q.json.gz: VALID format 11x12x12 rank 964 ring Q checked 2509056 mismatches 0 (reference)
+    10x12x12_m896_Q.json.gz: VALID format 10x12x12 rank 896 ring Q checked 2073600 mismatches 0 (reference)
+    7x16x16_m1142_Q.json.gz: VALID format 7x16x16 rank 1142 ring Q checked 3211264 mismatches 0 (reference)
+    5x16x16_m862_Z.json.gz: VALID format 5x16x16 rank 862 ring Z checked 1638400 mismatches 0 (reference)
+    files: 6  valid: 6  invalid: 0
+    13x14x16_m1779_Q.json.gz: VALID format 13x14x16 rank 1779 ring Q checked 8479744 mismatches 0 (reference)
+    13x13x16_m1680_Q.json.gz: VALID format 13x13x16 rank 1680 ring Q checked 7311616 mismatches 0 (reference)
+    7x16x16_m1134_Q.json.gz: VALID format 7x16x16 rank 1134 ring Q checked 3211264 mismatches 0 (reference)
+    12x12x13_m1134_Q.json.gz: VALID format 12x12x13 rank 1134 ring Q checked 3504384 mismatches 0 (reference)
+    5x16x16_m858_Z.json.gz: VALID format 5x16x16 rank 858 ring Z checked 1638400 mismatches 0 (reference)
+    6x13x14_m713_Q.json.gz: VALID format 6x13x14 rank 713 ring Q checked 1192464 mismatches 0 (reference)
+    10x13x16_m1308_Q.json.gz: VALID format 10x13x16 rank 1308 ring Q checked 4326400 mismatches 0 (reference)
+    files: 7  valid: 7  invalid: 0
+
+The files listed in the table are the canonical forms of these files (same products, rescaled per product; see the
+submissions' READMEs); each listed file was checked again in the build (`tools/materialise.py` verifies every cell in
+memory).
+
+### `tools/rebuild.py --offline --local-mirror` on the eleven new files (and one of the old)
+
+    $ python3 -I tools/rebuild.py --offline --local-mirror <mirror> --cache <cache> --out <dir> schemes/10x12x12_m896_Q.json.gz schemes/11x12x12_m964_Q.json.gz schemes/11x13x16_m1431_Q.json.gz schemes/11x14x16_m1516_Q.json.gz schemes/5x16x16_m858_Z.json.gz schemes/6x13x14_m713_Q.json.gz schemes/7x16x16_m1134_Q.json.gz schemes/10x13x16_m1308_Q.json.gz schemes/12x12x13_m1134_Q.json.gz schemes/13x13x16_m1680_Q.json.gz schemes/13x14x16_m1779_Q.json.gz schemes/3x4x9_m80_Q.json.gz
+    schemes/10x12x12_m896_Q.json.gz: REBUILT rank 896 ring Q, exact check passed (2073600 coefficients), sha256 matches 9ac2707199e3706fc34345d5351897f60baa96ed45c173a212c680cfe4e6e11d; base files: 2 mirror; 1.1 s
+    schemes/11x12x12_m964_Q.json.gz: REBUILT rank 964 ring Q, exact check passed (2509056 coefficients), sha256 matches 8211e9927476b415f4fa387b72e5d52e63988736a5d89c98e52c808370c32f31; base files: 1 mirror, 2 cached; 1.2 s
+    schemes/11x13x16_m1431_Q.json.gz: REBUILT rank 1431 ring Q, exact check passed (5234944 coefficients), sha256 matches b4382fec3d58c64f72e40cb8372449ecab40907ce78a159fad2e6695ef223960; base files: 3 mirror, 1 cached; 0.8 s
+    schemes/11x14x16_m1516_Q.json.gz: REBUILT rank 1516 ring Q, exact check passed (6071296 coefficients), sha256 matches 5cba8492498226674545572d06098ac767bce6f894513bc413c561e7d7de2cd8; base files: 1 mirror, 2 cached; 0.8 s
+    schemes/5x16x16_m858_Z.json.gz: REBUILT rank 858 ring Z, exact check passed (1638400 coefficients), sha256 matches 97494ef3904209cbfcae321b325f9fa6d1f065cf47d189fdc63460937e761fc0; base files: 4 mirror; 0.8 s
+    schemes/6x13x14_m713_Q.json.gz: REBUILT rank 713 ring Q, exact check passed (1192464 coefficients), sha256 matches 9e303bcf8318bc7fde1741c4b310d16982dc39383c26704dc0ca2b17ef31d4b9; base files: 1 mirror, 3 cached; 0.6 s
+    schemes/7x16x16_m1134_Q.json.gz: REBUILT rank 1134 ring Q, exact check passed (3211264 coefficients), sha256 matches c53dd34607442445ab9a95219912ace35947eb6cabb08fe5197aea650df2a5f6; base files: 1 mirror, 3 cached; 1.2 s
+    schemes/10x13x16_m1308_Q.json.gz: REBUILT rank 1308 ring Q, exact check passed (4326400 coefficients), sha256 matches ccabab3128f593f02ba52013ee9f9431c44f470ff8c88ed083b60005b24e5594; base files: 3 mirror; 0.7 s
+    schemes/12x12x13_m1134_Q.json.gz: REBUILT rank 1134 ring Q, exact check passed (3504384 coefficients), sha256 matches 3fcbf80ee3aa415aa5c4a7906284aaec09e79a1b013e4d525f977c03b6ae0525; base files: 3 cached; 1.4 s
+    schemes/13x13x16_m1680_Q.json.gz: REBUILT rank 1680 ring Q, exact check passed (7311616 coefficients), sha256 matches e15849af78d0496b3b7201c4d56162cfd38ffeb516afcb09260a53685666f874; base files: 1 mirror, 5 cached; 1.1 s
+    schemes/13x14x16_m1779_Q.json.gz: REBUILT rank 1779 ring Q, exact check passed (8479744 coefficients), sha256 matches 895a48c178400123450c1092689e386a8c2ae6695f8b5904c37f8fc1c3a2fd86; base files: 3 cached; 1.0 s
+    schemes/3x4x9_m80_Q.json.gz: REBUILT rank 80 ring Q, exact check passed (11664 coefficients), sha256 matches c97b43c045f075844ff423dc0253371fa9a8a35beeb864501362f2eed18e193e; base files: 1 mirror; 0.0 s
+    requested: 12  rebuilt and matched: 12  failed: 0
+
+Every base file of the eleven new files is in the mirror at the commits named in `README.md`; the mirror used here also
+held Perminov's `schemes/results/Q/3x4x8_m72_Q.json` (commit `28f5876c`, see the entry below), so the whole table,
+including the three files of the first submission that use it, was rebuilt and verified in memory by
+`tools/materialise.py` in this run.
+
 ## 2026-12-29, after adding the eighteen submitted schemes (`CHANGELOG.md`)
 
 Run on 2026-12-29, macOS (arm64), Python 3.14.2, one process.

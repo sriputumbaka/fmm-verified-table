@@ -1,6 +1,6 @@
 # Files that are not distributed, and how to rebuild them
 
-The table has 1171 scheme files. 738 are in `schemes/`. The other 433 are **not distributed**: each is built from at least one base file whose publisher states no licence, or which is a copy of a third party's file whose terms we could not establish, or which is licensed by its publisher but, by its own provenance record, embeds parts from such sources (`distribution-exclusions.csv` lists these 144 base files with the reason). For these we publish the rank, the recipe, the sha256 of the file, and the exact location and sha256 of every base file, so that anyone can fetch the base files from their original location and reconstruct the file. The ranks themselves are in `table.md` like all the others.
+The table has 1171 scheme files. 733 are in `schemes/`. The other 438 are **not distributed**: each is built from at least one base file whose publisher states no licence, or which is a copy of a third party's file whose terms we could not establish, or which is licensed by its publisher but, by its own provenance record, embeds parts from such sources (`distribution-exclusions.csv` lists these 144 base files with the reason). For these we publish the rank, the recipe, the sha256 of the file, and the exact location and sha256 of every base file, so that anyone can fetch the base files from their original location and reconstruct the file. The ranks themselves are in `table.md` like all the others.
 
 ## Rebuild
 
@@ -45,7 +45,7 @@ Then, with at most the number of processes you give to the first step:
 
 `materialise.py` writes all 1171 files, including the ones that are not distributed here.
 
-## The 433 files
+## The 438 files
 
 Flag 1 = built from a third-party copy whose origin terms we could not establish; flag 2 = built from a source that states no licence; flag 3 = built only from files licensed by their publisher, at least one of which embeds parts whose terms are not established. Full sha256 values and the base files are in `rebuild.csv`.
 
@@ -253,7 +253,7 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/5x14x16_m762_Z.json.gz` | 762 | Z | base 5x14x16:762 | `9f032739a4422b6f` | 1 | 3 |
 | `schemes/5x15x16_m804_Z.json.gz` | 804 | Z | base 5x15x16:804 | `c8105e5a918b3d78` | 1 | 3 |
 | `schemes/5x16x16_m865_ZT.json.gz` | 865 | ZT | base 5x16x16:865 | `c76b1f5e40cb0735` | 1 | 1 |
-| `schemes/5x16x16_m863_Q.json.gz` | 863 | Q | block recombination (submitted plan 5x16x16, outer 2x4x4 blocks, 24 calls): 2x4x4:26 + 2x4x8:51 + 3x4x4:38 + 3x4x8:72 | `37149699b2a8779f` | 4 | 1 |
+| `schemes/5x16x16_m858_Z.json.gz` | 858 | Z | block recombination (submitted plan 5x16x16, outer 2x4x16 blocks, 27 calls): 2x4x2:14 + 2x4x4:26 + 3x4x2:20 + 3x4x4:38 | `97494ef3904209cb` | 4 | 1 |
 | `schemes/6x6x6_m151_Q.json.gz` | 151 | Q | base 6x6x6:151 | `caa3d61029d96d2a` | 1 | 2 |
 | `schemes/6x6x10_m247_Q.json.gz` | 247 | Q | Strassen blocks 3+3, 3+3, 4+6: 3 x 3x3x4:29 + 4 x 3x3x6:40 | `75c240b6caf2811a` | 2 | 3 |
 | `schemes/6x6x11_m268_Q.json.gz` | 268 | Q | Strassen blocks 3+3, 3+3, 5+6: 3 x 3x3x5:36 + 4 x 3x3x6:40 | `30775865839938ae` | 2 | 3 |
@@ -289,7 +289,7 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/6x12x14_m654_ZT.json.gz` | 654 | ZT | base 6x12x14:654 | `2b55223c3906dc6b` | 1 | 1 |
 | `schemes/6x12x16_m734_Q.json.gz` | 734 | Q | base 6x12x16:734 | `76b38fdee3fc54a8` | 1 | 3 |
 | `schemes/6x13x13_m675_Z.json.gz` | 675 | Z | block recombination (submitted plan 6x13x13, outer 2x3x13 blocks, 16 calls): 3x4x2:20 + 3x4x3:29 + 3x4x4:38 + 3x4x5:47 + 3x5x4:47 + 3x5x5:58 | `e2055bb98e3e1cf4` | 5 | 1 |
-| `schemes/6x13x14_m716_Q.json.gz` | 716 | Q | base 6x13x14:716 | `cd83e665c3ac3f7e` | 1 | 3 |
+| `schemes/6x13x14_m713_Q.json.gz` | 713 | Q | block recombination (submitted plan 6x13x14, outer 2x4x14 blocks, 33 calls): 3x3x2:15 + 3x3x6:40 + 3x4x2:20 + 3x4x6:54 | `9e303bcf8318bc7f` | 4 | 1 |
 | `schemes/6x13x15_m757_Q.json.gz` | 757 | Q | base 6x13x15:757 | `92ba911ef6d2d40c` | 1 | 3 |
 | `schemes/6x14x14_m768_Q.json.gz` | 768 | Q | base 6x14x14:768 | `1fe40eac7b40eed2` | 1 | 3 |
 | `schemes/6x14x15_m812_Q.json.gz` | 812 | Q | base 6x14x15:812 | `61549f80e90c39f1` | 1 | 3 |
@@ -346,7 +346,7 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/7x15x15_m1030_ZT.json.gz` | 1030 | ZT | base 7x15x15:1030 | `92928f1c007ca87c` | 1 | 1 |
 | `schemes/7x15x15_m1028_Z.json.gz` | 1028 | Z | base 7x15x15:1028 | `1aef09119a8cfcf3` | 1 | 3 |
 | `schemes/7x15x16_m1077_Z.json.gz` | 1077 | Z | base 7x15x16:1077 | `b458d6c9ce36c9d5` | 1 | 3 |
-| `schemes/7x16x16_m1143_Q.json.gz` | 1143 | Q | base 7x16x16:1143 | `6bb3da3c88d650bd` | 1 | 3 |
+| `schemes/7x16x16_m1134_Q.json.gz` | 1134 | Q | block recombination (submitted plan 7x16x16, outer 2x4x16 blocks, 27 calls): 3x4x2:20 + 3x4x4:38 + 4x4x2:26 + 4x4x4:48 | `c53dd34607442445` | 4 | 1 |
 | `schemes/8x8x8_m336_ZT.json.gz` | 336 | ZT | base 8x8x8:336 | `f5071201eeb50125` | 1 | 1 |
 | `schemes/8x8x9_m388_Q.json.gz` | 388 | Q | Strassen blocks 4+4, 4+4, 4+5: 3 x 4x4x4:48 + 4 x 4x4x5:61 | `da623c5d427a0f3a` | 2 | 1 |
 | `schemes/8x8x10_m427_ZT.json.gz` | 427 | ZT | 2x2x2:7 (x) 4x4x5:61 | `966d39d2347fc8f7` | 2 | 3 |
@@ -415,8 +415,9 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/10x11x11_m792_ZT.json.gz` | 792 | ZT | base 10x11x11:792 | `490cec3746ea44fb` | 1 | 3 |
 | `schemes/10x11x12_m842_Q.json.gz` | 842 | Q | block recombination (submitted plan 10x11x12, outer 2x3x4 blocks, 16 calls): 6x3x2:30 + 6x3x3:40 + 6x3x5:68 + 6x4x3:54 + 6x4x5:90 | `bebb28595bdb9333` | 5 | 1 |
 | `schemes/10x11x13_m923_ZT.json.gz` | 923 | ZT | base 10x11x13:923 | `516a953bee4d44eb` | 1 | 3 |
+| `schemes/10x12x12_m896_Q.json.gz` | 896 | Q | block recombination (submitted plan 10x12x12, outer 2x4x10 blocks, 24 calls): 6x3x1:18 + 6x3x2:30 + 6x3x3:40 | `9ac2707199e3706f` | 2 | 1 |
 | `schemes/10x13x14_m1150_ZT.json.gz` | 1150 | ZT | base 10x13x14:1150 | `3ca90cb857dee5f1` | 1 | 1 |
-| `schemes/10x13x16_m1309_Q.json.gz` | 1309 | Q | base 10x13x16:1309 | `0e083900840bb2b9` | 1 | 3 |
+| `schemes/10x13x16_m1308_Q.json.gz` | 1308 | Q | block recombination (submitted plan 10x13x16, outer 2x4x13 blocks, 27 calls): 5x4x2:32 + 5x4x3:47 + 5x4x4:61 | `ccabab3128f593f0` | 3 | 1 |
 | `schemes/10x14x16_m1393_Q.json.gz` | 1393 | Q | base 10x14x16:1393 | `286bdc552e16ad51` | 1 | 3 |
 | `schemes/10x15x15_m1389_ZT.json.gz` | 1389 | ZT | base 10x15x15:1389 | `d901d80b82a2faf1` | 1 | 1 |
 | `schemes/10x15x16_m1484_ZT.json.gz` | 1484 | ZT | base 10x15x16:1484 | `57ad4337d779268a` | 1 | 1 |
@@ -427,6 +428,7 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/11x11x15_m1157_Q.json.gz` | 1157 | Q | base 11x11x15:1157 | `eadd5959249e690d` | 1 | 3 |
 | `schemes/11x11x16_m1224_Q.json.gz` | 1224 | Q | base 11x11x16:1224 | `90facdc779cfe675` | 1 | 1 |
 | `schemes/11x12x12_m993_ZT.json.gz` | 993 | ZT | base 11x12x12:993 | `81936e7a28aeb588` | 1 | 1 |
+| `schemes/11x12x12_m964_Q.json.gz` | 964 | Q | block recombination (submitted plan 11x12x12, outer 2x4x11 blocks, 24 calls): 6x3x2:30 + 6x3x3:40 + 6x3x4:54 | `8211e9927476b415` | 3 | 1 |
 | `schemes/11x12x13_m1058_Q.json.gz` | 1058 | Q | base 11x12x13:1058 | `5189b374adf53454` | 1 | 3 |
 | `schemes/11x12x14_m1165_ZT.json.gz` | 1165 | ZT | base 11x12x14:1165 | `b9c20db6b25246a3` | 1 | 1 |
 | `schemes/11x12x14_m1138_Q.json.gz` | 1138 | Q | base 11x12x14:1138 | `8485733422f5c996` | 1 | 3 |
@@ -438,18 +440,19 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/11x13x15_m1340_Q.json.gz` | 1340 | Q | base 11x13x15:1340 | `0e043d497f804c5e` | 1 | 3 |
 | `schemes/11x13x16_m1442_ZT.json.gz` | 1442 | ZT | base 11x13x16:1442 | `c77b2cf6661ced57` | 1 | 1 |
 | `schemes/11x13x16_m1441_Z.json.gz` | 1441 | Z | base 11x13x16:1441 | `115e6819e7394b45` | 1 | 1 |
-| `schemes/11x13x16_m1437_Q.json.gz` | 1437 | Q | block recombination (submitted plan 11x13x16, outer 2x4x4 blocks, 24 calls): 2x6x8:74 + 2x7x8:85 + 6x4x3:54 + 7x4x2:45 + 7x4x3:63 | `9ad6bf453841651f` | 5 | 1 |
+| `schemes/11x13x16_m1431_Q.json.gz` | 1431 | Q | block recombination (submitted plan 11x13x16, outer 2x4x11 blocks, 24 calls): 6x4x3:54 + 6x4x4:72 + 7x4x2:45 + 7x4x3:63 | `b4382fec3d58c64f` | 4 | 2 |
 | `schemes/11x14x14_m1367_ZT.json.gz` | 1367 | ZT | base 11x14x14:1367 | `6dcd1667d9f09b38` | 1 | 1 |
 | `schemes/11x14x14_m1351_Q.json.gz` | 1351 | Q | base 11x14x14:1351 | `e9e62c79ac4f8bb8` | 1 | 3 |
 | `schemes/11x14x15_m1429_Q.json.gz` | 1429 | Q | base 11x14x15:1429 | `aa332adf53b75f70` | 1 | 3 |
 | `schemes/11x14x16_m1540_ZT.json.gz` | 1540 | ZT | base 11x14x16:1540 | `66ffb9b59462ba12` | 1 | 1 |
+| `schemes/11x14x16_m1516_Q.json.gz` | 1516 | Q | block recombination (submitted plan 11x14x16, outer 2x4x11 blocks, 24 calls): 7x4x2:45 + 7x4x3:63 + 7x4x4:85 | `5cba849249822667` | 3 | 1 |
 | `schemes/11x15x15_m1547_ZT.json.gz` | 1547 | ZT | base 11x15x15:1547 | `12d5cba85dbe0edc` | 1 | 1 |
 | `schemes/11x15x15_m1528_Q.json.gz` | 1528 | Q | base 11x15x15:1528 | `22821423217e53b2` | 1 | 3 |
 | `schemes/11x15x16_m1629_ZT.json.gz` | 1629 | ZT | base 11x15x16:1629 | `afebdbe824ab5351` | 1 | 1 |
 | `schemes/11x16x16_m1740_ZT.json.gz` | 1740 | ZT | base 11x16x16:1740 | `24935921736da01a` | 1 | 1 |
 | `schemes/11x16x16_m1714_Q.json.gz` | 1714 | Q | base 11x16x16:1714 | `9b9dfc70dc2d17af` | 1 | 3 |
 | `schemes/12x12x12_m1038_Q.json.gz` | 1038 | Q | base 12x12x12:1038 | `9443e177c5026e17` | 1 | 3 |
-| `schemes/12x12x13_m1142_Q.json.gz` | 1142 | Q | base 12x12x13:1142 | `c347d31bef92c57c` | 1 | 3 |
+| `schemes/12x12x13_m1134_Q.json.gz` | 1134 | Q | block recombination (submitted plan 12x12x13, outer 2x4x13 blocks, 27 calls): 6x3x2:30 + 6x3x3:40 + 6x3x4:54 | `3fcbf80ee3aa415a` | 3 | 1 |
 | `schemes/12x12x14_m1226_Q.json.gz` | 1226 | Q | base 12x12x14:1226 | `99a36fcd78c147f6` | 1 | 3 |
 | `schemes/12x12x15_m1320_ZT.json.gz` | 1320 | ZT | base 12x12x15:1320 | `4d9e23f70735097b` | 1 | 1 |
 | `schemes/12x12x15_m1280_Q.json.gz` | 1280 | Q | 2x4x5:32 (x) 6x3x3:40 | `f18d6e3efa59f734` | 2 | 1 |
@@ -468,7 +471,9 @@ Flag 1 = built from a third-party copy whose origin terms we could not establish
 | `schemes/13x13x13_m1379_Q.json.gz` | 1379 | Q | base 13x13x13:1379 | `b45797b0ef00e4bd` | 1 | 1 |
 | `schemes/13x13x15_m1591_ZT.json.gz` | 1591 | ZT | base 13x13x15:1591 | `e8fad7f729d6c0d8` | 1 | 1 |
 | `schemes/13x13x15_m1568_Q.json.gz` | 1568 | Q | base 13x13x15:1568 | `56135295223c2147` | 1 | 3 |
+| `schemes/13x13x16_m1680_Q.json.gz` | 1680 | Q | block recombination (submitted plan 13x13x16, outer 2x4x13 blocks, 27 calls): 6x4x2:39 + 6x4x3:54 + 6x4x4:72 + 7x4x2:45 + 7x4x3:63 + 7x4x4:85 | `e15849af78d0496b` | 6 | 2 |
 | `schemes/13x14x15_m1643_Q.json.gz` | 1643 | Q | base 13x14x15:1643 | `2f0b7282fc19153f` | 1 | 3 |
+| `schemes/13x14x16_m1779_Q.json.gz` | 1779 | Q | block recombination (submitted plan 13x14x16, outer 2x4x13 blocks, 27 calls): 7x4x2:45 + 7x4x3:63 + 7x4x4:85 | `895a48c178400123` | 3 | 1 |
 | `schemes/13x16x16_m2000_ZT.json.gz` | 2000 | ZT | base 13x16x16:2000 | `7071001b7407f34f` | 1 | 1 |
 | `schemes/14x14x14_m1586_Q.json.gz` | 1586 | Q | base 14x14x14:1586 | `15dd37f164e3d39a` | 1 | 1 |
 | `schemes/14x14x15_m1709_Q.json.gz` | 1709 | Q | base 14x14x15:1709 | `9ea39a7ca821dc0a` | 1 | 1 |
