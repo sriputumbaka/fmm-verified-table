@@ -1,0 +1,290 @@
+{
+ "2x6x5": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/serendipitous_base/2x5x6_m47_5ec0a82ac73bd3bfcc87c60784674ec9d83c136c_Z.json",
+  "base_sha256": "25b4224aaaf7ddad788cb3504c44e43b0caa8b91dde557a9d3a368676d074724",
+  "canonical_sha256": "c5b447a2ac552cf408991975e812733cd25d7035bf29138723f3d7ad9e558eb0",
+  "convention": "json-full",
+  "format": [
+   2,
+   6,
+   5
+  ],
+  "loader": "json",
+  "rank": 47,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 1
+  }
+ },
+ "2x6x6": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/2x6x6_m56_ZT.json",
+  "base_sha256": "1e8ef3ac4c7c4ab6abc0db0c3989db58ac52ff5572affc33c58e5a10b81d7fd7",
+  "canonical_sha256": "50b2431a7dcf8225d3324b039ab059f257359b074a9800e2256ef652cb7bd3fb",
+  "convention": "json-full",
+  "format": [
+   2,
+   6,
+   6
+  ],
+  "loader": "json",
+  "rank": 56,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x4x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/3x4x4_m38_Z.json",
+  "base_sha256": "5e69422794f69c6fc1911ecda021a909fd8391a7939e131b5c6a360dfb1870e8",
+  "canonical_sha256": "97068b7ec74f950c7540da59d8bec807c170ccd5deeb32f3c144bcb40faaac53",
+  "convention": "json-full",
+  "format": [
+   3,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 38,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x4x7": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section7/3x4x7-r63-dumas_pernet_sedoglavic_2025-ac0e1ad.json",
+  "base_sha256": "beebed241b8008abf9b76fd29022e7c96476156360cc104e5509845230de9dbe",
+  "canonical_sha256": "f49754ee1ab147cffd131c501e6d560ba68f105e996685a57649c0269e1001e2",
+  "convention": "json-full",
+  "format": [
+   3,
+   4,
+   7
+  ],
+  "loader": "json",
+  "rank": 63,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x5x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x5_m47_ZT.json",
+  "base_sha256": "a4f33d77971c9a5ab69e3a4ef273b3ad11a025cb59f94b6d1dfb29aec83d6eee",
+  "canonical_sha256": "0ec78c1437b77623f1a93282f5f7c77b7aa8ab13be3f2e524b6f266cd78e1f4e",
+  "convention": "json-full",
+  "format": [
+   3,
+   5,
+   4
+  ],
+  "loader": "json",
+  "rank": 47,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 1
+  }
+ },
+ "3x5x7": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/Z/3x5x7_m79_Z.json",
+  "base_sha256": "0c08fbf2f6dcfeaecc18696d65119a500a5ca0405a5fd55197fee251de758762",
+  "canonical_sha256": "8e4b28b3a9293d7bd9430593fa8ab17eabaa3c20ce47d53e31ab5daaeeef8290",
+  "convention": "json-full",
+  "format": [
+   3,
+   5,
+   7
+  ],
+  "loader": "json",
+  "rank": 79,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "3x6x3": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section6/3x3x6-r40-smirnov13-d246191.json",
+  "base_sha256": "f43c3ee829f0a44c7253bf607eff5afd4b25487c4e966a3bd7eab16097184715",
+  "canonical_sha256": "e50e59435c9b0644aaf2bc479b842a2a4652ff951ced90d11b46ed12343405f4",
+  "convention": "json-full",
+  "format": [
+   3,
+   6,
+   3
+  ],
+  "loader": "json",
+  "rank": 40,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 1
+  }
+ },
+ "3x6x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x6_m54_ZT.json",
+  "base_sha256": "f8f8a57acee8f0c0474f9fbfa1ad04a6ffff80c485f37bf80c95c7c78d35090e",
+  "canonical_sha256": "f5ddf70961bb4c3336b8189c82bb72c4f44777abc1712ca786afc960e6e6fcd2",
+  "convention": "json-full",
+  "format": [
+   3,
+   6,
+   4
+  ],
+  "loader": "json",
+  "rank": 54,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 1
+  }
+ },
+ "4x4x4": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section4/4x4x4-r48-dumas_pernet_sedoglavic_2025-929db4e.json",
+  "base_sha256": "4623fdb32a4af5f564c38ee03918f9e4ca94cada4af2b69dd2db4fb3d8488c44",
+  "canonical_sha256": "32d840106cacf9abf6d4ee0cfd891ade7e660176d40298f651b1b3e6dbab6086",
+  "convention": "json-full",
+  "format": [
+   4,
+   4,
+   4
+  ],
+  "loader": "json",
+  "rank": 48,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "4x4x6": {
+  "base": "compxed_fmm-4x4x6/repo/schemes/4x4x6_m72_Q.json",
+  "base_sha256": "8ed6bed55dc7e265f9c28c6d08f95768a302c39f3e7a034e171bf0fd1ae697ab",
+  "canonical_sha256": "097f1422a5cd82cf944171d6c33305a649a8a0fe32f1d613304eb240eadf45c1",
+  "convention": "json-full",
+  "format": [
+   4,
+   4,
+   6
+  ],
+  "loader": "json",
+  "rank": 72,
+  "source": "compxed",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "4x5x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/naive_addition_reduced_ZT/4x4x5_m61_c452_ZT.json",
+  "base_sha256": "076f2a032bc80b912476e686b9b64b1e991fec4460b546f8ddc4aa533380365f",
+  "canonical_sha256": "9442b2c9eb5b987a0d8ab791db8fa3df4175b1065a8fff7ca9abb7a7dbc2cd26",
+  "convention": "json-full",
+  "format": [
+   4,
+   5,
+   4
+  ],
+  "loader": "json",
+  "rank": 61,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 1
+  }
+ },
+ "4x5x7": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/4x5x7_m104_ZT.json",
+  "base_sha256": "11b45d94db599f6db0c3169c2d033ad48cde4af937220633163e9f730265a167",
+  "canonical_sha256": "964156412ec4be6d3e1551dd83dfe05c5d97e8c5931e799ec0c3b16f558b3e3f",
+  "convention": "json-full",
+  "format": [
+   4,
+   5,
+   7
+  ],
+  "loader": "json",
+  "rank": 104,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 0,
+   "transpose": 0
+  }
+ },
+ "5x3x5": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/known/alpha_tensor/3x5x5_m58_ZT.json",
+  "base_sha256": "5aac12f4f62c455b5aaf6c5e46ec80cc5ad04a6da87c8e3c93ccd5f259a9b24d",
+  "canonical_sha256": "5ac8bbeeee2251a4791c4d0f5d909a1823740a6703f0f1e50bd9c542411af2a4",
+  "convention": "json-full",
+  "format": [
+   5,
+   3,
+   5
+  ],
+  "loader": "json",
+  "rank": 58,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 1,
+   "transpose": 1
+  }
+ },
+ "5x3x6": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x5x6_m68_ZT.json",
+  "base_sha256": "9675decf7533fae8ac643c4cf6fccff63f9ef76f41fc781888a7b806cd6e8cac",
+  "canonical_sha256": "a209a4a408ee5deec0e8a478404aac74597d5ddeb02686d41a17e97614347786",
+  "convention": "json-full",
+  "format": [
+   5,
+   3,
+   6
+  ],
+  "loader": "json",
+  "rank": 68,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 1,
+   "transpose": 1
+  }
+ },
+ "6x3x3": {
+  "base": "solven-eu_matmulcatalog_schemes/repo/schemes/known/section6/3x3x6-r40-smirnov13-d246191.json",
+  "base_sha256": "f43c3ee829f0a44c7253bf607eff5afd4b25487c4e966a3bd7eab16097184715",
+  "canonical_sha256": "e2c73beece8e7bbe7afb92d8c3f76e7699d64d057acd2e37a38191c6395ff287",
+  "convention": "json-full",
+  "format": [
+   6,
+   3,
+   3
+  ],
+  "loader": "json",
+  "rank": 40,
+  "source": "mmc",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ },
+ "6x3x4": {
+  "base": "dronperminov_FastMatrixMultiplication/repo/schemes/results/ZT/3x4x6_m54_ZT.json",
+  "base_sha256": "f8f8a57acee8f0c0474f9fbfa1ad04a6ffff80c485f37bf80c95c7c78d35090e",
+  "canonical_sha256": "28eb9c7afc37883e739e380fbf0f1bf2dd2eac5d7fbfeac548c86a77de5ffc3f",
+  "convention": "json-full",
+  "format": [
+   6,
+   3,
+   4
+  ],
+  "loader": "json",
+  "rank": 54,
+  "source": "perminov",
+  "symmetry": {
+   "rotate": 2,
+   "transpose": 0
+  }
+ }
+}

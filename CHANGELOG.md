@@ -1,5 +1,58 @@
 # Changelog
 
+## 2026-12-29 (third update) - fourteen more derived schemes submitted by Srikanth Putumbaka
+
+Fourteen files were submitted in two further batches (`submissions/2026-12-29-putumbaka-recombination-4/`, three
+files, and `submissions/2026-12-29-putumbaka-recombination-5/`, eleven files), all obtained by block recombination of
+published schemes. Each replaces the entry previously in the table for its format and ring; three of them replace
+entries of the first submission of the day (`5x13x15` 667, `8x8x13` 554, `9x13x13` 972). All fourteen pass `check.py`
+in `--reference` mode with 0 mismatches (`VERIFY-OUTPUT.md`); all fourteen were rebuilt from the mirror by
+`tools/rebuild.py` and match. Values are ZT / Z / Q.
+
+| format | before | after | changed | submission |
+|:--|:--|:--|:--|:--|
+| `5x9x12` | 377 / 377 / 377 | 377 / 377 / **372** | Q | 5 |
+| `5x9x14` | 441 / 441 / 438 | 441 / 441 / **434** | Q | 5 |
+| `5x11x12` | 459 / 459 / 454 | 459 / 459 / **453** | Q | 4 |
+| `5x13x15` | 675 / 675 / 667 | 675 / 675 / **666** | Q | 5 |
+| `5x14x15` | 722 / 722 / 712 | 722 / 722 / **711** | Q | 5 |
+| `5x15x15` | 761 / 761 / 761 | 761 / 761 / **759** | Q | 5 |
+| `6x11x11` | 492 / 492 / 490 | 492 / 492 / **488** | Q | 4 |
+| `6x14x14` | 777 / 777 / 768 | 777 / 777 / **766** | Q | 5 |
+| `7x9x11` | 478 / 478 / 478 | 478 / 478 / **476** | Q | 5 |
+| `7x10x13` | 614 / 613 / 613 | 614 / 613 / **611** | Q | 5 |
+| `7x13x15` | 903 / 903 / 899 | 903 / 903 / **898** | Q | 4 |
+| `8x8x13` | 559 / 559 / 554 | 559 / 559 / **552** | Q | 5 |
+| `9x10x13` | 763 / 763 / 756 | 763 / 763 / **755** | Q | 5 |
+| `9x13x13` | 986 / 986 / 972 | 986 / 986 / **969** | Q | 5 |
+
+* The fourth submission uses the recipe of the earlier ones (`block recombination (submitted plan ...)`, plans with
+  `packets`). The fifth submission's plans extend one axis of the outer block format by a dual basis (the submitter's
+  construction, described in its README) and carry `params` instead of `packets`; `tools/recombine.py` gained this
+  plan form (an exact matrix inverse and the extension of the block factors, `_blocks_from_params`). The construction
+  with `packets` is unchanged, and the 23 earlier recombination entries still in the table rebuild to the same files
+  (`tools/materialise.py` rebuilt and checked every file that is not distributed in this run; `table.csv` differs
+  from the previous version in exactly the fourteen Q cells above). Every base file of both submissions is in the
+  mirror at the commits the table is built from, so every base file's sha256 is recorded (`rebuild.csv`). Three
+  components of the fifth submission are naive schemes of formats with a dimension 1, and two are direct sums of two
+  copies of a published scheme.
+* None of the fourteen files is distributed: each uses at least one component that is a copy of a third party's
+  scheme whose terms are not established (AlphaTensor, AlphaEvolve, Smirnov, Dumas-Pernet-Sedoglavic copies), and
+  `7x13x15` also uses the compxed 4x4x6 scheme, which grants no licence. All fourteen are rebuild-only (`REBUILD.md`).
+* Files that left the table because a lower one replaced them: `5x9x14_m438_Q`, `5x11x12_m454_Q`, `5x13x15_m667_Q`,
+  `5x14x15_m712_Q`, `6x11x11_m490_Q`, `6x14x14_m768_Q`, `7x13x15_m899_Q`, `8x8x13_m554_Q`, `9x10x13_m756_Q`,
+  `9x13x13_m972_Q` (one of them had been distributed in `schemes/`: `5x11x12_m454_Q`). For `5x9x12`, `5x15x15`,
+  `7x9x11` and `7x10x13` the Q column previously pointed to the integer file, so the table gains four files.
+  Table: 1175 files, 732 distributed, 443 rebuild-only.
+* `compare.csv` keeps the public tables as read at the commits named in `README.md`. The live Perminov table on
+  2026-12-29 (ZT / Z / Q) reads `7x13x15` 903 / 903 / 899 (snapshot 909 / 909 / 899) and `8x8x13` 559 / 559 / 556
+  (snapshot 559 / 559 / 559); for the other twelve formats it equals the snapshot: `5x9x12` 377 / 377 / 377, `5x9x14`
+  441 / 441 / 438, `5x11x12` 459 / 459 / 454, `5x13x15` 675 / 675 / 671, `5x14x15` 722 / 722 / 712, `5x15x15`
+  761 / 761 / 761, `6x11x11` 492 / 492 / 490, `6x14x14` 777 / 777 / 768, `7x9x11` 478 / 478 / 478, `7x10x13`
+  614 / 613 / 613, `9x10x13` 763 / 763 / 756, `9x13x13` 986 / 986 / 977. All fourteen entries are below both the
+  snapshot and the live values.
+* `CONTRIBUTORS.md` lists the entries; `table.md` carries the credit line in the recipe column.
+
 ## 2026-12-29 (second update) - eleven more derived schemes submitted by Srikanth Putumbaka
 
 Thirteen files were submitted in two further batches (`submissions/2026-12-29-putumbaka-recombination-2/`, six files, and

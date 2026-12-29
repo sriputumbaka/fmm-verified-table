@@ -16,9 +16,9 @@ claim is made.** Every entry comes from schemes published by other people, eithe
 
 * `table.md`, `table.csv` - the table: rank per ring, recipe, scheme file, sha256, number of coefficients checked,
   licence flag, whether the file is distributed, and the base files of every entry.
-* `schemes/` - 733 explicit scheme files, gzip-compressed JSON in the "full format" (keys `n`, `m`, `z2`, `u`, `v`, `w`;
+* `schemes/` - 732 explicit scheme files, gzip-compressed JSON in the "full format" (keys `n`, `m`, `z2`, `u`, `v`, `w`;
   `w` is indexed `k*n1+i`, i.e. C transposed). The sha256 values in the tables are those of the uncompressed JSON.
-* `REBUILD.md`, `rebuild.csv`, `tools/rebuild.py` - the other 438 files of the table are not distributed, because the terms
+* `REBUILD.md`, `rebuild.csv`, `tools/rebuild.py` - the other 443 files of the table are not distributed, because the terms
   of at least one of their base files, or of a part embedded in one, do not clearly permit it
   (`distribution-exclusions.csv` lists the licensed base files excluded for the second reason). They are listed with rank, recipe, sha256 and the exact
   origin of every base file, and are rebuilt and verified locally with one command.
@@ -54,9 +54,9 @@ re-reads every file present, compares its sha256 with the table, and checks it a
     python3 -I check.py --reference schemes/10x11x12_m844_Q.json.gz
 
     python3 -I tools/rebuild.py --all                 # fetch the base files and rebuild the files not distributed
-    ./verify_all.sh                                   # now checks all 1171 files
+    ./verify_all.sh                                   # now checks all 1175 files
 
-Python 3.9 or later; nothing to install. Last run of `verify_all.sh` on the distributed files: `files in table: 1171  checked: 733  failed: 0  rebuild-only, not present: 438  coefficients checked: 764389963  seconds: 79`.
+Python 3.9 or later; nothing to install. Last run of `verify_all.sh` on the distributed files: `files in table: 1175  checked: 732  failed: 0  rebuild-only, not present: 443  coefficients checked: 763954363  seconds: 73`.
 Rebuilding the whole table from the sources is described in `REBUILD.md`.
 
 ## How the table is built

@@ -10,6 +10,14 @@ A submission folder (submissions/<id>/) holds
                                  length n[1]*n[2], w of length n[2]*n[0]
                     packets      per axis, per group of block rows: a pair of
                                  rational matrices (X, Y) with X Y^T = I
+                                 -- or, instead of packets --
+                    params       a dual-basis extension of one axis (below):
+                                 [products, block indices (informative),
+                                 extended axis i (0 or 1), selection mask
+                                 (informative), number x of full blocks on
+                                 axis i, number u of extra coordinates on
+                                 axis i, number of full blocks on the other
+                                 axis (informative)]
                     calls        one per inner multiplication: [axis, outer
                                  term indices, first groups, second groups,
                                  labelled third groups, inner format]
@@ -28,6 +36,19 @@ inner multiplication: the common factor multiplies the concatenated columns
 of the other terms, and the output columns are routed back to the third
 factors.  Each inner multiplication is carried out with the published
 component scheme of its format.
+
+Dual-basis extension (plans with `params`, the submitter's description):
+the groups are the consecutive blocks of the outer format (identity maps),
+and one axis i gets u extra coordinates after its x full blocks.  The calls
+whose inner format exceeds x on axis i are the ones that pay for the extra
+coordinates; the second factors (i = 0) or third factors (i = 1) of their
+outer terms form a basis of the matrix space, and the rows of the inverse
+transpose of that basis are the dual forms.  Within a call all dual forms
+are multiples of one common vector, which supplies the extra row (i = 0) or
+column (i = 1) of the first factor of every term of the call, scaled like
+the term's first factor; the multipliers supply the extra column (i = 0) of
+each third factor or the extra row (i = 1) of each second factor.  The rest
+of the construction is the one above.
 
 Canonical form.  A scheme is a list of products (u, v, w); the product is
 unchanged when u, v, w are rescaled by scalars whose product is 1, and the
@@ -203,12 +224,31 @@ def transpose_mat(A):
     return [list(r) for r in zip(*A)] if A else []
 
 
+def inverse(A):
+    """Exact inverse of a square matrix of Fractions (Gauss-Jordan)."""
+    m = len(A)
+    if any(len(r) != m for r in A):
+        raise ValueError("inverse: matrix is not square")
+    aug = [[Fraction(x) for x in A[r]] + [Fraction(int(r == c)) for c in range(m)] for r in range(m)]
+    for c in range(m):
+        p = next((r for r in range(c, m) if aug[r][c]), None)
+        if p is None:
+            raise ValueError("inverse: matrix is singular")
+        aug[c], aug[p] = aug[p], aug[c]
+        piv = aug[c][c]
+        aug[c] = [x / piv for x in aug[c]]
+        for r in range(m):
+            if r != c and aug[r][c]:
+                f = aug[r][c]
+                aug[r] = [x - f * y for x, y in zip(aug[r], aug[c])]
+    return [row[m:] for row in aug]
+
+
 # ------------------------------------------------------------ recombination
-def recombine(info, inner):
-    """info: one plan of plans.json.  inner(N) -> (dims, terms) of the
-    component for inner format N (sparse terms as in mmlib).  Returns the
-    canonical scheme (sorted dims, sparse terms)."""
-    W, n, L, calls = info["width"], info["outer"], info["outer_terms"], info["calls"]
+def _blocks_from_packets(info):
+    """(blocks, F) for a plan with packets: blocks[i] = (X_i, Y_i, groups),
+    F[i][t] = X_i T Y_j^T for the factor T of outer term t on axis i."""
+    W, n, L = info["width"], info["outer"], info["outer_terms"]
     maps = [[(mat(x), mat(y)) for x, y in axis] for axis in info["packets"]]
     blocks = []
     for i in range(3):
@@ -234,6 +274,86 @@ def recombine(info, inner):
             T = [[Fraction(t[i][r * n[j] + c]) for c in range(n[j])] for r in range(n[i])]
             Fi.append(matmul(matmul(blocks[i][0], T), transpose_mat(blocks[j][1])))
         F.append(Fi)
+    return blocks, F
+
+
+def _blocks_from_params(info):
+    """(blocks, F) for a plan with params (dual-basis extension of one axis,
+    see the module docstring).  The groups are the consecutive blocks of
+    the outer format; axis i has x full blocks and then u single extra
+    coordinates.  F[i][t] is the factor of outer term t tiled over the full
+    blocks; the entries of the extra coordinates come from the dual basis."""
+    W, n, L, calls = info["width"], info["outer"], info["outer_terms"], info["calls"]
+    _, _, i, _, x, u, _ = info["params"]
+    if i not in (0, 1):
+        raise ValueError("params: the extended axis must be 0 or 1")
+    k = n[2]
+    b = n[1 - i]
+    if x * n[i] + u != W[i]:
+        raise ValueError("params: axis %d has %d full blocks of %d and %d extra coordinates, width is %d"
+                         % (i, x, n[i], u, W[i]))
+    for axis in (1 - i, 2):
+        if W[axis] % n[axis]:
+            raise ValueError("params: width %d of axis %d is not a multiple of %d" % (W[axis], axis, n[axis]))
+    blocks = []
+    for axis, d in enumerate(n):
+        full = W[axis] - (u if axis == i else 0)
+        groups = [range(j, j + d) for j in range(0, full, d)]
+        if axis == i:
+            groups += [range(j, j + 1) for j in range(x * d, W[i])]
+        blocks.append((None, None, groups))
+    F = [[], [], []]
+    for a, p, c in L:
+        F[0].append([[Fraction(a[(r % n[0]) * n[1] + h % n[1]]) for h in range(W[1])] for r in range(W[0])])
+        F[1].append([[Fraction(p[(r % n[1]) * k + l]) for l in range(k)] for r in range(W[1])])
+        F[2].append([[Fraction(c[l * n[0] + r % n[0]]) for r in range(W[0])] for l in range(k)])
+    if u == 0:
+        return blocks, F
+    # the calls that pay for the extra coordinates: inner format above x on axis i
+    J = [t for _, g, _, _, _, N in calls if N[i] > x for t in g]
+    if len(J) != b * k:
+        raise ValueError("params: %d outer terms carry the extension, expected %d" % (len(J), b * k))
+    R = transpose_mat(inverse([[Fraction(v) for v in L[t][1 + i]] for t in J]))
+    vecs = dict(zip(J, R))
+
+    def slices(t):
+        v = vecs[t]
+        return [v[l::k] if i == 0 else v[l * b:l * b + b] for l in range(k)]
+
+    for _, g, _, _, _, N in calls:
+        if N[i] <= x:
+            continue
+        common = next(row for row in slices(g[0]) if any(row))
+        p = next(h for h, v in enumerate(common) if v)
+        j = next(h for h, v in enumerate(L[g[0]][0]) if v)
+        for t in g:
+            scale = Fraction(L[t][0][j], L[g[0]][0][j])
+            for h in range(x * n[i], W[i]):
+                for l in range(W[1 - i]):
+                    r, c = (h, l) if i == 0 else (l, h)
+                    F[0][t][r][c] = scale * common[l % b]
+                for l, row in enumerate(slices(t)):
+                    val = row[p] / common[p]
+                    if any(v != val * w for v, w in zip(row, common)):
+                        raise ValueError("params: the dual forms of outer term %d are not proportional" % t)
+                    if i == 0:
+                        F[2][t][l][h] = val / scale
+                    else:
+                        F[1][t][h][l] = val / scale
+    return blocks, F
+
+
+def recombine(info, inner):
+    """info: one plan of plans.json.  inner(N) -> (dims, terms) of the
+    component for inner format N (sparse terms as in mmlib).  Returns the
+    canonical scheme (sorted dims, sparse terms)."""
+    W, n, L, calls = info["width"], info["outer"], info["outer_terms"], info["calls"]
+    if "packets" in info:
+        blocks, F = _blocks_from_packets(info)
+    elif "params" in info:
+        blocks, F = _blocks_from_params(info)
+    else:
+        raise ValueError("plan has neither packets nor params")
     terms = []
     for i, G, A, B, C, N in calls:
         j, k = (i + 1) % 3, (i + 2) % 3
