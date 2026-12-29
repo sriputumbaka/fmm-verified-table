@@ -6,7 +6,9 @@ For each requested file this script
      at the recorded commit (or copies them from a local mirror), and checks
      the sha256 of each one against rebuild.csv;
   2. applies the recipe of work/plan.json (permutation, direct sum, Kronecker
-     product, Strassen block recombination) with the same code as the build;
+     product, Strassen block recombination, or block recombination along a
+     submitted plan in submissions/, see tools/recombine.py) with the same
+     code as the build;
   3. checks the result exactly with check.py;
   4. compares the sha256 of the resulting JSON with the value in rebuild.csv
      and table.csv, and only then writes schemes/<name>.json.gz.
@@ -77,7 +79,12 @@ def fetch(base, ext_dir, mirror, offline):
     it was obtained: 'cached', 'mirror' or 'download'."""
     rel = safe_rel(base["local"])
     dest = os.path.join(ext_dir, rel)
-    if os.path.exists(dest) and M.sha256_file(dest) == base["sha256"]:
+    if not base["sha256"]:
+        # no sha256 recorded for this base file (rebuild.csv says why): the
+        # recipe checks the canonical form of the scheme read from it instead
+        if os.path.exists(dest):
+            return "cached"
+    elif os.path.exists(dest) and M.sha256_file(dest) == base["sha256"]:
         return "cached"
     data = None
     how = None
@@ -91,7 +98,7 @@ def fetch(base, ext_dir, mirror, offline):
                     data = fh.read()
                 if gz:
                     data = gzip.decompress(data)
-                if sha256_bytes(data) == base["sha256"]:
+                if not base["sha256"] or sha256_bytes(data) == base["sha256"]:
                     how = "mirror"
                     break
                 data = None
@@ -110,7 +117,7 @@ def fetch(base, ext_dir, mirror, offline):
             data = gzip.decompress(data)
         how = "download"
     got = sha256_bytes(data)
-    if got != base["sha256"]:
+    if base["sha256"] and got != base["sha256"]:
         raise SystemExit("sha256 mismatch for base file %s\n  expected %s\n  got      %s"
                          % (base["local"], base["sha256"], got))
     os.makedirs(os.path.dirname(dest), exist_ok=True)

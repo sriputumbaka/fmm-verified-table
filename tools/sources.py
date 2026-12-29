@@ -82,6 +82,15 @@ GSIDEBOTTOM_FILES = [
 ]
 
 
+# Base files read at a different commit of their repository than the one in
+# SOURCES (files added to the collection after the commit the table was built
+# from).  local path -> commit.
+COMMIT_OVERRIDES = {
+    "dronperminov_FastMatrixMultiplication/repo/schemes/results/Q/3x4x8_m72_Q.json":
+        "28f5876c6f31eef50c03b5f72991104df2bd1dbb",
+}
+
+
 def upstream(local_path):
     """local base-file path -> dict(folder, url, commit, path, raw_url, gunzip).
     'gunzip' is True when the upstream file is gzip-compressed and the sha256
@@ -103,9 +112,10 @@ def upstream(local_path):
             raise ValueError("unexpected path %r" % local_path)
         path = rest[len("repo/"):]
     owner_repo = src["url"][len("https://github.com/"):]
+    commit = COMMIT_OVERRIDES.get(local_path, src["commit"])
     return {"folder": folder, "tag": src["tag"], "credit": src["credit"], "url": src["url"],
-            "commit": src["commit"], "path": path, "gunzip": gunzip,
-            "raw_url": "https://raw.githubusercontent.com/%s/%s/%s" % (owner_repo, src["commit"], path)}
+            "commit": commit, "path": path, "gunzip": gunzip,
+            "raw_url": "https://raw.githubusercontent.com/%s/%s/%s" % (owner_repo, commit, path)}
 
 
 def terms(local_path):

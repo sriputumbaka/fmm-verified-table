@@ -18,6 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import mmlib as M  # noqa: E402
+import recombine as RC  # noqa: E402
 
 EXT = os.path.join(ROOT, "ext")
 CELLS = os.path.join(ROOT, "work", "cellcache")
@@ -52,6 +53,12 @@ class Builder:
             body = ["sum", rec["dim"], rec["x"]] + [self.sig(self.key(L, sorted(p))) for p in rec["parts"]]
         elif op == "kron":
             body = ["kron", rec["factors"]] + [self.sig(self.key(L, sorted(p))) for p in rec["factors"]]
+        elif op == "recombination":
+            # the plan and the canonical form of every component fix the result
+            sub = os.path.join(ROOT, "submissions", rec["submission"])
+            plans, comps = RC.load_submission(sub)
+            body = ["recombination", rec["submission"], rec["plan"], plans[rec["plan"]],
+                    sorted((n, comps[n]["canonical_sha256"]) for n, _ in RC.components_used(rec))]
         else:
             body = ["strassen", rec["a"], rec["b"], rec["c"], rec["parts"]] + \
                    [self.sig(self.key(L, sorted(p))) for p in rec["parts"]]
@@ -122,6 +129,10 @@ class Builder:
                 p = self.get(L, sorted(d))
                 parts.append(M.permute_to(p[0], p[1], tuple(d)))
             s = M.strassen_blocks(rec["a"], rec["b"], rec["c"], parts)
+        elif op == "recombination":
+            # block recombination along a submitted plan (submissions/, tools/recombine.py);
+            # every base file is verified as read, the result is verified below like every cell
+            s = RC.build(rec, EXT)
         else:
             raise ValueError(op)
         if tuple(s[0]) != t or len(s[1]) != cell["rank"]:
@@ -145,6 +156,8 @@ class Builder:
             res = frozenset()
             for d in rec["parts"]:
                 res = res | self.leaves(L2, sorted(d), memo)
+        elif rec["op"] == "recombination":
+            res = frozenset(RC.leaves(rec))
         else:
             res = self.leaves(L2, sorted(rec["factors"][0]), memo) | self.leaves(L2, sorted(rec["factors"][1]), memo)
         memo[k] = res
@@ -164,6 +177,12 @@ class Builder:
         if rec["op"] == "sum":
             a, b = rec["parts"]
             return "%dx%dx%d:%d + %dx%dx%d:%d" % (a[0], a[1], a[2], rk(a), b[0], b[1], b[2], rk(b))
+        if rec["op"] == "recombination":
+            plans, _ = RC.load_submission(os.path.join(ROOT, "submissions", rec["submission"]))
+            info = plans[rec["plan"]]
+            return ("block recombination (submitted plan %s, outer %dx%dx%d blocks, %d calls): "
+                    % ((rec["plan"],) + tuple(info["outer"]) + (sum(1 for c in info["calls"] if min(c[5]) > 0),))
+                    + " + ".join("%s:%d" % (n, r) for n, r in RC.components_used(rec)))
         if rec["op"] == "strassen":
             cnt = {}
             for d in rec["parts"]:
@@ -225,6 +244,8 @@ def main():
                        "leaves": [list(x) for x in leaves]}
                 if plan["cells"][k]["recipe"]["op"] == "base":
                     rec["base"] = plan["cells"][k]["recipe"]
+                if "credit" in plan["cells"][k]:
+                    rec["credit"] = plan["cells"][k]["credit"]
                 out.write(json.dumps(rec) + "\n")
                 out.flush()
                 done[k] = rec

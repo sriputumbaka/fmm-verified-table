@@ -147,6 +147,9 @@ def main():
                  "Recipes: `base` = a published scheme (after permuting dimensions), `+` = direct sum along one dimension, "
                  "`(x)` = Kronecker product, `Strassen blocks` = Strassen's seven products on a 2x2 block partition with the listed block sizes; "
                  "operands are other rows of this table (or naive schemes for formats with a dimension 1). "
+                 "`block recombination (submitted plan ...)` = a scheme submitted to this repository, built from the listed published "
+                 "component schemes along a plan kept in `submissions/` (see `tools/recombine.py`); the operands are the component "
+                 "formats with their ranks. "
                  "The name in brackets is the source of a base file: "
                  "perminov = Andrew Perminov's FastMatrixMultiplication collection (his own results and his copies of other authors' schemes), "
                  "avivorly = Aviv Orly, mmc = matmulcatalog (Benoit Chatain Lacelle and contributors), "
@@ -159,7 +162,8 @@ def main():
         fh.write("|:--|--:|--:|--:|:--|:--|:--|--:|\n")
         for row in rows:
             fs = row["_files"]
-            rec = "<br>".join("%s: %s" % (c["ring"], c["recipe"] + (" [%s]" % c["base"]["source"] if c.get("base") else "")) for c in fs)
+            rec = "<br>".join("%s: %s" % (c["ring"], c["recipe"] + (" [%s]" % c["base"]["source"] if c.get("base") else "")
+                                           + (" - %s" % c["credit"] if c.get("credit") else "")) for c in fs)
             fl = "<br>".join("`%s`%s" % (c["file"], "" if S.distributed(c, excl) else " *(rebuild)*") for c in fs)
             sh = "<br>".join("`%s`" % c["sha256"][:16] for c in fs)
             fh.write("| `%s` | %d | %d | %d | %s | %s | %s | %d |\n" % (

@@ -125,7 +125,8 @@ def main():
              "    ./verify_all.sh\n\n"
              "`tools/rebuild.py` downloads each base file from `raw.githubusercontent.com` at the commit recorded below, checks its "
              "sha256, applies the recipe (the same code as the build: permutation of the dimensions, direct sum, Kronecker product, "
-             "Strassen block recombination), checks the result exactly with `check.py`, compares the sha256 of the resulting JSON with "
+             "Strassen block recombination, or block recombination along a submitted plan in `submissions/`, see `tools/recombine.py`), "
+             "checks the result exactly with `check.py`, compares the sha256 of the resulting JSON with "
              "the expected value, and only then writes `schemes/<name>.json.gz`. Downloaded files are parsed as data; nothing in them "
              "is executed. Only the Python standard library is needed.\n\n"
              "If you already hold clones of the sources, `--local-mirror DIR` takes the base files from `DIR` (layout below) and "
@@ -136,7 +137,10 @@ def main():
              "the file serves), `rank`, `ring`, `recipe`, `sha256` (of the uncompressed JSON of the file), `licence_flag`, "
              "`n_base_files`, and for each base file: `base_url` (repository), `base_commit`, `base_path` (path in the repository), "
              "`base_raw_url`, `base_sha256` (of the file content; of the decompressed content when `base_upstream_gzip` is `yes`), "
-             "`base_terms` (the terms as we read them), `base_local_path` (its place in the mirror layout).\n\n"
+             "`base_terms` (the terms as we read them), `base_local_path` (its place in the mirror layout). An empty `base_sha256` means "
+             "the base file was not in our mirror when the entry was added (it was published after the commit the table was built from; "
+             "`base_commit` names the commit it was read from by the submitter) and its bytes were not recorded; for such a file "
+             "`tools/rebuild.py` checks the scheme read from it against the canonical form recorded in the submission instead.\n\n"
              "`third-party-files.csv` has the same columns for the files that are distributed.\n\n")
     o.append("## Mirror layout, and rebuilding the whole table from the sources\n\n"
              "The build reads the sources from a folder `ext/`:\n\n")

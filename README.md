@@ -16,9 +16,9 @@ claim is made.** Every entry comes from schemes published by other people, eithe
 
 * `table.md`, `table.csv` - the table: rank per ring, recipe, scheme file, sha256, number of coefficients checked,
   licence flag, whether the file is distributed, and the base files of every entry.
-* `schemes/` - 742 explicit scheme files, gzip-compressed JSON in the "full format" (keys `n`, `m`, `z2`, `u`, `v`, `w`;
+* `schemes/` - 738 explicit scheme files, gzip-compressed JSON in the "full format" (keys `n`, `m`, `z2`, `u`, `v`, `w`;
   `w` is indexed `k*n1+i`, i.e. C transposed). The sha256 values in the tables are those of the uncompressed JSON.
-* `REBUILD.md`, `rebuild.csv`, `tools/rebuild.py` - the other 427 files of the table are not distributed, because the terms
+* `REBUILD.md`, `rebuild.csv`, `tools/rebuild.py` - the other 433 files of the table are not distributed, because the terms
   of at least one of their base files, or of a part embedded in one, do not clearly permit it
   (`distribution-exclusions.csv` lists the licensed base files excluded for the second reason). They are listed with rank, recipe, sha256 and the exact
   origin of every base file, and are rebuilt and verified locally with one command.
@@ -27,7 +27,8 @@ claim is made.** Every entry comes from schemes published by other people, eithe
   `VERIFY-OUTPUT.md` - the output of the last run.
 * `THIRD-PARTY-NOTICES.md`, `third-party-files.csv`, `licenses/` - sources, licences and notices.
 * `FINDINGS.md` - what did not verify, or needed special handling, in the public collections.
-* `CONTRIBUTING.md`, `CONTRIBUTORS.md` - how to submit a scheme, and who did.
+* `CONTRIBUTING.md`, `CONTRIBUTORS.md` - how to submit a scheme, and who did. `submissions/` - the plans and
+  component lists of submitted derived schemes (`tools/recombine.py` rebuilds them). `CHANGELOG.md` - what changed when.
 * `tools/` - the scripts that build the table. `work/plan.json`, `work/cells.jsonl` - the recipe of every cell and the
   record of every file written. `tests/` - test files for the checker.
 
@@ -53,9 +54,9 @@ re-reads every file present, compares its sha256 with the table, and checks it a
     python3 -I check.py --reference schemes/10x11x12_m844_Q.json.gz
 
     python3 -I tools/rebuild.py --all                 # fetch the base files and rebuild the files not distributed
-    ./verify_all.sh                                   # now checks all 1169 files
+    ./verify_all.sh                                   # now checks all 1171 files
 
-Python 3.9 or later; nothing to install. Last run of `verify_all.sh` on the distributed files: `files in table: 1169  checked: 742  failed: 0  rebuild-only, not present: 427  coefficients checked: 793775348  seconds: 87`.
+Python 3.9 or later; nothing to install. Last run of `verify_all.sh` on the distributed files: `files in table: 1171  checked: 738  failed: 0  rebuild-only, not present: 433  coefficients checked: 790835275  seconds: 97`.
 Rebuilding the whole table from the sources is described in `REBUILD.md`.
 
 ## How the table is built
@@ -67,6 +68,9 @@ Rebuilding the whole table from the sources is described in `REBUILD.md`.
    (c) Kronecker products; (d) Strassen's seven products on a 2x2 block partition with unequal block sizes.
    Formats are processed by increasing volume, so the result is the fixed point of these four rules.
 3. **Materialise.** Each cell is written as an explicit file and checked.
+4. **Submissions.** A scheme submitted to the repository (`CONTRIBUTING.md`) replaces the cell of its format and ring when
+   it is lower and passes the exact check. Submitted derived schemes are kept as plans in `submissions/` and are rebuilt
+   from the published component schemes by `tools/recombine.py`; such rows carry the submitter's name in `table.md`.
 
 When two recipes give the same rank, the build prefers the one whose base files come from sources with a stated licence,
 so a cell can show a derivation even though a published file of the same rank exists; `compare.csv` lists the best
@@ -78,17 +82,19 @@ change of basis) are not implemented, so lower ranks published as recipes only a
 | compared with | ours lower | equal | ours higher |
 |:--|--:|--:|--:|
 | Perminov `docs/ranks.md`, ZT | 19 | 661 | 0 |
-| Perminov `docs/ranks.md`, Z | 19 | 661 | 0 |
-| Perminov `docs/ranks.md`, Q | 35 | 645 | 0 |
-| Lille index (website; digest where the page has no row), against our Q | 167 | 513 | 0 |
-| matmulcatalog comparison file, Z | 242 | 438 | 0 |
-| matmulcatalog comparison file, Q | 305 | 375 | 0 |
+| Perminov `docs/ranks.md`, Z | 20 | 660 | 0 |
+| Perminov `docs/ranks.md`, Q | 52 | 628 | 0 |
+| Lille index (website; digest where the page has no row), against our Q | 176 | 504 | 0 |
+| matmulcatalog comparison file, Z | 243 | 437 | 0 |
+| matmulcatalog comparison file, Q | 308 | 372 | 0 |
 
 "Lower" does not mean new. Most differences exist because one public table has not yet absorbed files published
 elsewhere. The stricter count is the number of cells where our verified file is below **every** explicit public file we
-read for that format: ZT 18, Z 18, Q 23 cells. All of them are plain derivations (sums, Kronecker products, Strassen
-blocks) from published schemes, listed in `compare.csv` (columns `derived_below_all_public_files_*`). Other people may
-already have published the same derivations in places we did not read.
+read for that format: ZT 18, Z 19, Q 40 cells. All of them are plain derivations (sums, Kronecker products, Strassen
+blocks, and the eighteen block recombinations submitted on 2026-12-29, see `CHANGELOG.md`) from published schemes,
+listed in `compare.csv` (columns `derived_below_all_public_files_*`). Other people may already have published the same
+derivations in places we did not read. The public tables are compared as read at the commits below; later changes to
+them are noted in `CHANGELOG.md`.
 
 The tables compared, as read on 2026-12-29:
 

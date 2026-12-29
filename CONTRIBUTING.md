@@ -38,6 +38,8 @@ The file must be reported `VALID`, with the format, rank and ring you state. Onl
 
 * Every submission is checked with `check.py` before it is listed. A file that does not pass is not listed.
 * An accepted scheme is added to the build; `table.md` and `table.csv` are regenerated and `verify_all.sh` is run on the result.
+  For a derived scheme, send the construction data as well (which published schemes, in which arrangement): it is kept
+  under `submissions/` so that the file can be rebuilt from its base files (`tools/rebuild.py`).
 * **Credit.** Contributors are credited by name, per entry, in `table.md`, and in `CONTRIBUTORS.md`.
 * **Derived improvements are welcome.** A scheme obtained from existing ones by a direct sum, a Kronecker product, a block
   recombination or a similar construction is accepted and listed like any other, with credit to **both** the authors of the

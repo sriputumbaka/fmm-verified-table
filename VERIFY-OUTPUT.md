@@ -1,5 +1,73 @@
 # Output of the verification runs
 
+## 2026-12-29, after adding the eighteen submitted schemes (`CHANGELOG.md`)
+
+Run on 2026-12-29, macOS (arm64), Python 3.14.2, one process.
+
+### `./verify_all.sh` on the distributed files
+
+    $ ./verify_all.sh
+    self-test: accepts 2x2x2:7 (integer, gzip-compressed, and rescaled rational), rejects corrupted files, in both modes
+    files in table: 1171  checked: 738  failed: 0  rebuild-only, not present: 433  coefficients checked: 790835275  seconds: 97
+    ALL PRESENT FILES VERIFIED
+
+Exit status 0. All 738 files in `schemes/` were read from disk; for each, the sha256 of the uncompressed JSON equals the
+value in `table.csv`, the exact check passes, and format, rank and ring agree with the table. The 433 files that are not
+distributed were not present and are reported as such.
+
+### The submitted schemes, `check.py --reference` (plain triple loop) on the files as submitted
+
+Twenty-one files were submitted in three batches; `7x12x16` 870, `6x13x13` 676 and `5x13x15` 668 were superseded by
+lower submissions in the same update and are not in the table.
+
+    7x9x13_m557_Q.json.gz: VALID format 7x9x13 rank 557 ring Q checked 670761 mismatches 0 (reference)
+    8x8x13_m554_Q.json.gz: VALID format 8x8x13 rank 554 ring Q checked 692224 mismatches 0 (reference)
+    5x16x16_m863_Q.json.gz: VALID format 5x16x16 rank 863 ring Q checked 1638400 mismatches 0 (reference)
+    7x12x16_m870_Q.json.gz: VALID format 7x12x16 rank 870 ring Q checked 1806336 mismatches 0 (reference)
+    11x13x16_m1437_Q.json.gz: VALID format 11x13x16 rank 1437 ring Q checked 5234944 mismatches 0 (reference)
+    files: 5  valid: 5  invalid: 0
+    10x11x12_m842_Q.json.gz: VALID format 10x11x12 rank 842 ring Q checked 1742400 mismatches 0 (reference)
+    11x13x13_m1193_Q.json.gz: VALID format 11x13x13 rank 1193 ring Q checked 3455881 mismatches 0 (reference)
+    11x13x14_m1264_Q.json.gz: VALID format 11x13x14 rank 1264 ring Q checked 4008004 mismatches 0 (reference)
+    5x13x15_m668_Q.json.gz: VALID format 5x13x15 rank 668 ring Q checked 950625 mismatches 0 (reference)
+    6x13x13_m676_Z.json.gz: VALID format 6x13x13 rank 676 ring Z checked 1028196 mismatches 0 (reference)
+    7x13x13_m790_Q.json.gz: VALID format 7x13x13 rank 790 ring Q checked 1399489 mismatches 0 (reference)
+    7x13x14_m842_Q.json.gz: VALID format 7x13x14 rank 842 ring Q checked 1623076 mismatches 0 (reference)
+    8x11x14_m796_Q.json.gz: VALID format 8x11x14 rank 796 ring Q checked 1517824 mismatches 0 (reference)
+    8x12x15_m902_Q.json.gz: VALID format 8x12x15 rank 902 ring Q checked 2073600 mismatches 0 (reference)
+    9x13x13_m972_Q.json.gz: VALID format 9x13x13 rank 972 ring Q checked 2313441 mismatches 0 (reference)
+    files: 10  valid: 10  invalid: 0
+    13x13x16_m1689_Q.json.gz: VALID format 13x13x16 rank 1689 ring Q checked 7311616 mismatches 0 (reference)
+    5x13x15_m667_Q.json.gz: VALID format 5x13x15 rank 667 ring Q checked 950625 mismatches 0 (reference)
+    6x13x13_m675_Z.json.gz: VALID format 6x13x13 rank 675 ring Z checked 1028196 mismatches 0 (reference)
+    7x12x16_m868_Q.json.gz: VALID format 7x12x16 rank 868 ring Q checked 1806336 mismatches 0 (reference)
+    7x9x15_m631_Q.json.gz: VALID format 7x9x15 rank 631 ring Q checked 893025 mismatches 0 (reference)
+    9x11x13_m828_Q.json.gz: VALID format 9x11x13 rank 828 ring Q checked 1656369 mismatches 0 (reference)
+    files: 6  valid: 6  invalid: 0
+
+The files listed in the table are the canonical forms of these files (same products, rescaled per product; see the
+submission's README); each listed file was checked again in the build (`tools/materialise.py` verifies every cell in
+memory) and, for the distributed one, by `verify_all.sh` above.
+
+### `tools/rebuild.py --offline --local-mirror` on files of the new recipe (and one of the old)
+
+    $ python3 -I tools/rebuild.py --offline --local-mirror <mirror> schemes/7x9x13_m557_Q.json.gz schemes/11x13x16_m1437_Q.json.gz schemes/6x13x13_m675_Z.json.gz schemes/10x11x12_m842_Q.json.gz schemes/7x12x16_m868_Q.json.gz schemes/5x16x16_m863_Q.json.gz schemes/3x4x9_m80_Q.json.gz
+    schemes/7x9x13_m557_Q.json.gz: REBUILT rank 557 ring Q, exact check passed (670761 coefficients), sha256 matches 0cb182436ad3798830018967b2e34df570b919044e1b071221275319f219b672; base files: 5 mirror; 0.2 s
+    schemes/11x13x16_m1437_Q.json.gz: REBUILT rank 1437 ring Q, exact check passed (5234944 coefficients), sha256 matches 9ad6bf453841651f9fd713a4a455ab3ecf7a8aec2634faa39ff171fd8fd532f4; base files: 4 mirror, 1 cached; 0.6 s
+    schemes/6x13x13_m675_Z.json.gz: REBUILT rank 675 ring Z, exact check passed (1028196 coefficients), sha256 matches e2055bb98e3e1cf419a330cf92bc91fdcadcc7f5ec0b976dbfd1ec8ce1db979d; base files: 3 mirror, 2 cached; 0.4 s
+    schemes/10x11x12_m842_Q.json.gz: REBUILT rank 842 ring Q, exact check passed (1742400 coefficients), sha256 matches bebb28595bdb9333c88a70a5b905a170d9b8ea52456e29e89a66a68277d28c8d; base files: 3 mirror, 2 cached; 0.5 s
+    schemes/7x12x16_m868_Q.json.gz: REBUILT rank 868 ring Q, exact check passed (1806336 coefficients), sha256 matches 140ce47d9fef0a33a098fe3d5b6959d82fcc712432f644c7e79c7bb033b4094a; base files: 2 mirror, 2 cached; 0.8 s
+    schemes/5x16x16_m863_Q.json.gz: FAILED: base file not available offline: dronperminov_FastMatrixMultiplication/repo/schemes/results/Q/3x4x8_m72_Q.json
+    schemes/3x4x9_m80_Q.json.gz: REBUILT rank 80 ring Q, exact check passed (11664 coefficients), sha256 matches c97b43c045f075844ff423dc0253371fa9a8a35beeb864501362f2eed18e193e; base files: 1 mirror; 0.0 s
+    requested: 7  rebuilt and matched: 6  failed: 1
+
+`5x16x16_m863_Q.json.gz` fails offline because its base file `schemes/results/Q/3x4x8_m72_Q.json` of Perminov's
+collection is not in the mirror (it was published after the commit the mirror holds); online, `rebuild.py` downloads it
+from commit `28f5876c`. Rebuild test from the published base file for `5x16x16`, `8x12x15` and `13x13x16`: not run.
+All fifteen other submitted files were rebuilt from the mirror during the build and their sha256 match the table.
+
+## Version 1 (initial release, 1169 files)
+
 Run on 2026-12-29, macOS (arm64), Python 3.14.2, one process.
 
 ## `./verify_all.sh` on the distributed files
