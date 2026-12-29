@@ -1,0 +1,681 @@
+format,ours_ZT,ours_Z,ours_Q,perminov_ZT,perminov_Z,perminov_Q,flag_ZT,flag_Z,flag_Q,lille,flag_Q_vs_lille,mmc_Z,flag_Z_vs_mmc,mmc_Q,flag_Q_vs_mmc,best_public_file_ZT,best_public_file_Z,best_public_file_Q,derived_below_all_public_files_ZT,derived_below_all_public_files_Z,derived_below_all_public_files_Q,why
+2x2x2,7,7,7,7,7,7,equal,equal,equal,7,equal,7,equal,7,equal,7,7,7,no,no,no,
+2x2x3,11,11,11,11,11,11,equal,equal,equal,11,equal,11,equal,11,equal,11,11,11,no,no,no,
+2x2x4,14,14,14,14,14,14,equal,equal,equal,14,equal,14,equal,14,equal,14,14,14,no,no,no,
+2x2x5,18,18,18,18,18,18,equal,equal,equal,18,equal,18,equal,18,equal,18,18,18,no,no,no,
+2x2x6,21,21,21,21,21,21,equal,equal,equal,21,equal,21,equal,21,equal,21,21,21,no,no,no,
+2x2x7,25,25,25,25,25,25,equal,equal,equal,25,equal,25,equal,25,equal,25,25,25,no,no,no,
+2x2x8,28,28,28,28,28,28,equal,equal,equal,28,equal,28,equal,28,equal,28,28,28,no,no,no,
+2x2x9,32,32,32,32,32,32,equal,equal,equal,32,equal,32,equal,32,equal,32,32,32,no,no,no,
+2x2x10,35,35,35,35,35,35,equal,equal,equal,35,equal,35,equal,35,equal,35,35,35,no,no,no,
+2x2x11,39,39,39,39,39,39,equal,equal,equal,39,equal,39,equal,39,equal,39,39,39,no,no,no,
+2x2x12,42,42,42,42,42,42,equal,equal,equal,42,equal,42,equal,42,equal,42,42,42,no,no,no,
+2x2x13,46,46,46,46,46,46,equal,equal,equal,46,equal,46,equal,46,equal,46,46,46,no,no,no,
+2x2x14,49,49,49,49,49,49,equal,equal,equal,49,equal,49,equal,49,equal,49,49,49,no,no,no,
+2x2x15,53,53,53,53,53,53,equal,equal,equal,53,equal,53,equal,53,equal,53,53,53,no,no,no,
+2x2x16,56,56,56,56,56,56,equal,equal,equal,56,equal,56,equal,56,equal,56,56,56,no,no,no,
+2x3x3,15,15,15,15,15,15,equal,equal,equal,15,equal,15,equal,15,equal,15,15,15,no,no,no,
+2x3x4,20,20,20,20,20,20,equal,equal,equal,20,equal,20,equal,20,equal,20,20,20,no,no,no,
+2x3x5,25,25,25,25,25,25,equal,equal,equal,25,equal,25,equal,25,equal,25,25,25,no,no,no,
+2x3x6,30,30,30,30,30,30,equal,equal,equal,30,equal,30,equal,30,equal,30,30,30,no,no,no,
+2x3x7,35,35,35,35,35,35,equal,equal,equal,35,equal,35,equal,35,equal,35,35,35,no,no,no,
+2x3x8,40,40,40,40,40,40,equal,equal,equal,40,equal,40,equal,40,equal,40,40,40,no,no,no,
+2x3x9,45,45,45,45,45,45,equal,equal,equal,45,equal,45,equal,45,equal,45,45,45,no,no,no,
+2x3x10,50,50,50,50,50,50,equal,equal,equal,50,equal,50,equal,50,equal,50,50,50,no,no,no,
+2x3x11,55,55,55,55,55,55,equal,equal,equal,55,equal,55,equal,55,equal,55,55,55,no,no,no,
+2x3x12,60,60,60,60,60,60,equal,equal,equal,60,equal,60,equal,60,equal,60,60,60,no,no,no,
+2x3x13,65,65,65,65,65,65,equal,equal,equal,65,equal,65,equal,65,equal,65,65,65,no,no,no,
+2x3x14,70,70,70,70,70,70,equal,equal,equal,70,equal,70,equal,70,equal,70,70,70,no,no,no,
+2x3x15,75,75,75,75,75,75,equal,equal,equal,75,equal,75,equal,75,equal,75,75,75,no,no,no,
+2x3x16,80,80,80,80,80,80,equal,equal,equal,80,equal,80,equal,80,equal,80,80,80,no,no,no,
+2x4x4,26,26,26,26,26,26,equal,equal,equal,26,equal,26,equal,26,equal,26,26,26,no,no,no,
+2x4x5,33,33,32,33,33,32,equal,equal,equal,32,equal,33,equal,32,equal,33,33,32,no,no,no,
+2x4x6,39,39,39,39,39,39,equal,equal,equal,39,equal,39,equal,39,equal,39,39,39,no,no,no,
+2x4x7,45,45,45,45,45,45,equal,equal,equal,45,equal,45,equal,45,equal,45,45,45,no,no,no,
+2x4x8,51,51,51,51,51,51,equal,equal,equal,51,equal,51,equal,51,equal,51,51,51,no,no,no,
+2x4x9,58,58,58,58,58,58,equal,equal,equal,58,equal,58,equal,58,equal,58,58,58,no,no,no,
+2x4x10,64,64,64,64,64,64,equal,equal,equal,64,equal,64,equal,64,equal,64,64,64,no,no,no,
+2x4x11,70,70,70,70,70,70,equal,equal,equal,70,equal,70,equal,70,equal,70,70,70,no,no,no,
+2x4x12,77,77,77,77,77,77,equal,equal,equal,77,equal,77,equal,77,equal,77,77,77,no,no,no,
+2x4x13,83,83,83,83,83,83,equal,equal,equal,83,equal,83,equal,83,equal,83,83,83,no,no,no,
+2x4x14,90,90,90,90,90,90,equal,equal,equal,90,equal,90,equal,90,equal,90,90,90,no,no,no,
+2x4x15,96,96,96,96,96,96,equal,equal,equal,96,equal,96,equal,96,equal,96,96,96,no,no,no,
+2x4x16,102,102,102,102,102,102,equal,equal,equal,102,equal,102,equal,102,equal,102,102,102,no,no,no,
+2x5x5,40,40,40,40,40,40,equal,equal,equal,40,equal,40,equal,40,equal,40,40,40,no,no,no,
+2x5x6,47,47,47,47,47,47,equal,equal,equal,47,equal,47,equal,47,equal,47,47,47,no,no,no,
+2x5x7,55,55,55,55,55,55,equal,equal,equal,55,equal,55,equal,55,equal,55,55,55,no,no,no,
+2x5x8,63,63,63,63,63,63,equal,equal,equal,63,equal,63,equal,63,equal,63,63,63,no,no,no,
+2x5x9,71,71,71,71,71,71,equal,equal,equal,71,equal,72,lower,72,lower,71,71,71,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x5x10,79,79,79,79,79,79,equal,equal,equal,79,equal,79,equal,79,equal,79,79,79,no,no,no,
+2x5x11,86,86,86,86,86,86,equal,equal,equal,86,equal,87,lower,87,lower,86,86,86,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x5x12,94,94,94,94,94,94,equal,equal,equal,94,equal,94,equal,94,equal,94,94,94,no,no,no,
+2x5x13,102,102,102,102,102,102,equal,equal,equal,102,equal,102,equal,102,equal,102,102,102,no,no,no,
+2x5x14,110,110,110,110,110,110,equal,equal,equal,110,equal,110,equal,110,equal,110,110,110,no,no,no,
+2x5x15,118,118,118,118,118,118,equal,equal,equal,118,equal,118,equal,118,equal,118,118,118,no,no,no,
+2x5x16,126,126,126,126,126,126,equal,equal,equal,126,equal,126,equal,126,equal,126,126,126,no,no,no,
+2x6x6,56,56,56,56,56,56,equal,equal,equal,56,equal,56,equal,56,equal,56,56,56,no,no,no,
+2x6x7,65,65,65,65,65,65,equal,equal,equal,65,equal,66,lower,66,lower,65,65,65,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x6x8,75,74,74,75,74,74,equal,equal,equal,74,equal,75,lower,75,lower,75,74,74,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x6x9,86,84,83,86,84,83,equal,equal,equal,83,equal,86,lower,86,lower,86,84,83,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 3
+2x6x10,94,93,92,94,93,92,equal,equal,equal,92,equal,94,lower,94,lower,94,93,92,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 2
+2x6x11,103,102,102,103,102,102,equal,equal,equal,102,equal,103,lower,103,lower,103,102,102,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x6x12,111,111,111,111,111,111,equal,equal,equal,111,equal,112,lower,112,lower,111,111,111,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x6x13,121,120,120,121,120,120,equal,equal,equal,120,equal,122,lower,122,lower,121,120,120,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 2
+2x6x14,130,129,129,130,129,129,equal,equal,equal,130,lower,131,lower,131,lower,130,129,129,no,no,no,Q lower than Lille by 1: base 2x6x14:129 [base files from: avivorly] | Z lower than MMC by 2 | Q lower than MMC by 2
+2x6x15,140,138,138,140,138,138,equal,equal,equal,139,lower,141,lower,141,lower,140,138,138,no,no,no,Q lower than Lille by 1: base 2x6x15:138 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 3
+2x6x16,150,147,147,150,147,147,equal,equal,equal,148,lower,150,lower,150,lower,150,147,147,no,no,no,Q lower than Lille by 1: base 2x6x16:147 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 3
+2x7x7,76,75,75,76,75,75,equal,equal,equal,75,equal,76,lower,76,lower,76,75,75,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+2x7x8,85,85,85,85,85,85,equal,equal,equal,85,equal,88,lower,88,lower,85,85,85,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 3
+2x7x9,99,99,96,99,99,96,equal,equal,equal,96,equal,99,equal,99,lower,99,99,96,no,no,no,Q lower than MMC by 3
+2x7x10,109,107,107,109,107,107,equal,equal,equal,107,equal,110,lower,110,lower,109,107,107,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 3
+2x7x11,120,120,117,120,120,117,equal,equal,equal,117,equal,121,lower,121,lower,120,120,117,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 4
+2x7x12,130,128,128,130,128,128,equal,equal,equal,130,lower,131,lower,131,lower,130,128,128,no,no,no,Q lower than Lille by 2: base 2x7x12:128 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 3
+2x7x13,140,139,139,140,139,139,equal,equal,equal,139,equal,142,lower,142,lower,140,139,139,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 3
+2x7x14,150,149,149,150,149,149,equal,equal,equal,150,lower,152,lower,152,lower,150,149,149,no,no,no,Q lower than Lille by 1: base 2x7x14:149 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 3
+2x7x15,161,159,158,161,159,158,equal,equal,equal,160,lower,164,lower,164,lower,161,159,158,no,no,no,Q lower than Lille by 2: base 2x7x15:158 [base files from: avivorly] | Z lower than MMC by 5 | Q lower than MMC by 6
+2x7x16,170,168,168,170,168,168,equal,equal,equal,170,lower,175,lower,175,lower,170,168,168,no,no,no,Q lower than Lille by 2: base 2x7x16:168 [base files from: avivorly] | Z lower than MMC by 7 | Q lower than MMC by 7
+2x8x8,97,97,96,97,97,96,equal,equal,equal,96,equal,100,lower,100,lower,97,97,96,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 4
+2x8x9,109,109,108,109,109,108,equal,equal,equal,108,equal,113,lower,113,lower,109,109,108,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 5
+2x8x10,124,120,120,124,120,120,equal,equal,equal,120,equal,125,lower,125,lower,124,120,120,no,no,no,Z lower than MMC by 5 | Q lower than MMC by 5
+2x8x11,136,133,131,136,133,131,equal,equal,equal,136,lower,138,lower,138,lower,136,133,131,no,no,no,Q lower than Lille by 5: base 2x8x11:131 [base files from: avivorly] | Z lower than MMC by 5 | Q lower than MMC by 7
+2x8x12,148,144,144,148,144,144,equal,equal,equal,144,equal,150,lower,150,lower,148,144,144,no,no,no,Z lower than MMC by 6 | Q lower than MMC by 6
+2x8x13,160,159,156,160,159,156,equal,equal,equal,156,equal,163,lower,163,lower,160,159,156,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 7
+2x8x14,170,167,167,170,167,167,equal,equal,equal,170,lower,175,lower,175,lower,170,167,167,no,no,no,Q lower than Lille by 3: base 2x8x14:167 [base files from: avivorly] | Z lower than MMC by 8 | Q lower than MMC by 8
+2x8x15,182,179,179,182,179,179,equal,equal,equal,181,lower,188,lower,188,lower,182,179,179,no,no,no,Q lower than Lille by 2: base 2x8x15:179 [base files from: avivorly] | Z lower than MMC by 9 | Q lower than MMC by 9
+2x8x16,194,191,191,194,191,191,equal,equal,equal,192,lower,200,lower,200,lower,194,191,191,no,no,no,Q lower than Lille by 1: base 2x8x16:191 [base files from: avivorly] | Z lower than MMC by 9 | Q lower than MMC by 9
+2x9x9,123,121,121,123,121,121,equal,equal,equal,121,equal,126,lower,126,lower,123,121,121,no,no,no,Z lower than MMC by 5 | Q lower than MMC by 5
+2x9x10,140,136,134,140,136,134,equal,equal,equal,134,equal,140,lower,140,lower,140,136,134,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 6
+2x9x11,154,147,147,154,147,147,equal,equal,equal,147,equal,154,lower,154,lower,154,147,147,no,no,no,Z lower than MMC by 7 | Q lower than MMC by 7
+2x9x12,167,160,160,167,160,160,equal,equal,equal,160,equal,168,lower,168,lower,167,160,160,no,no,no,Z lower than MMC by 8 | Q lower than MMC by 8
+2x9x13,180,178,174,180,178,174,equal,equal,equal,174,equal,182,lower,182,lower,180,178,174,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 8
+2x9x14,194,192,187,194,192,187,equal,equal,equal,191,lower,196,lower,196,lower,194,192,187,no,no,no,Q lower than Lille by 4: base 2x9x14:187 [base files from: avivorly] | Z lower than MMC by 4 | Q lower than MMC by 9
+2x9x15,207,205,200,207,205,200,equal,equal,equal,204,lower,210,lower,210,lower,207,205,200,no,no,no,Q lower than Lille by 4: base 2x9x15:200 [base files from: avivorly] | Z lower than MMC by 5 | Q lower than MMC by 10
+2x9x16,218,218,213,218,218,213,equal,equal,equal,216,lower,224,lower,224,lower,218,218,213,no,no,no,Q lower than Lille by 3: base 2x9x16:213 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 11
+2x10x10,154,151,148,154,151,148,equal,equal,equal,148,equal,155,lower,155,lower,154,151,148,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 7
+2x10x11,170,164,162,170,164,162,equal,equal,equal,162,equal,171,lower,171,lower,170,164,162,no,no,no,Z lower than MMC by 7 | Q lower than MMC by 9
+2x10x12,184,176,176,184,176,176,equal,equal,equal,176,equal,186,lower,186,lower,184,176,176,no,no,no,Z lower than MMC by 10 | Q lower than MMC by 10
+2x10x13,202,196,192,202,196,192,equal,equal,equal,192,equal,202,lower,202,lower,202,196,192,no,no,no,Z lower than MMC by 6 | Q lower than MMC by 10
+2x10x14,217,211,206,217,211,206,equal,equal,equal,211,lower,217,lower,217,lower,217,211,206,no,no,no,Q lower than Lille by 5: base 2x10x14:206 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 11
+2x10x15,233,226,220,233,226,220,equal,equal,equal,226,lower,233,lower,233,lower,233,226,220,no,no,no,Q lower than Lille by 6: base 2x10x15:220 [base files from: avivorly] | Z lower than MMC by 7 | Q lower than MMC by 13
+2x10x16,248,240,234,248,240,234,equal,equal,equal,240,lower,248,lower,248,lower,248,240,234,no,no,no,Q lower than Lille by 6: base 2x10x16:234 [base files from: avivorly] | Z lower than MMC by 8 | Q lower than MMC by 14
+2x11x11,187,178,178,187,178,178,equal,equal,equal,178,equal,187,lower,187,lower,187,178,178,no,no,no,Z lower than MMC by 9 | Q lower than MMC by 9
+2x11x12,203,200,193,203,200,193,equal,equal,equal,193,equal,204,lower,204,lower,203,200,193,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 11
+2x11x13,221,217,210,221,217,210,equal,equal,equal,210,equal,221,lower,221,lower,221,217,210,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 11
+2x11x14,238,226,226,238,226,226,equal,equal,equal,232,lower,238,lower,238,lower,238,226,226,no,no,no,Q lower than Lille by 6: base 2x11x14:226 [base files from: avivorly] | Z lower than MMC by 12 | Q lower than MMC by 12
+2x11x15,256,248,240,256,248,240,equal,equal,equal,248,lower,255,lower,255,lower,256,248,240,no,no,no,Q lower than Lille by 8: base 2x11x15:240 [base files from: avivorly] | Z lower than MMC by 7 | Q lower than MMC by 15
+2x11x16,272,259,254,272,259,254,equal,equal,equal,263,lower,272,lower,272,lower,272,259,254,no,no,no,Q lower than Lille by 9: base 2x11x16:254 [base files from: avivorly] | Z lower than MMC by 13 | Q lower than MMC by 18
+2x12x12,222,218,210,222,218,210,equal,equal,equal,210,equal,222,lower,222,lower,222,218,210,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 12
+2x12x13,241,236,228,241,236,228,equal,equal,equal,228,equal,241,lower,241,lower,241,236,228,no,no,no,Z lower than MMC by 5 | Q lower than MMC by 13
+2x12x14,259,253,244,259,253,244,equal,equal,equal,252,lower,259,lower,259,lower,259,253,244,no,no,no,Q lower than Lille by 8: base 2x12x14:244 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 15
+2x12x15,278,267,259,278,267,259,equal,equal,equal,270,lower,278,lower,278,lower,278,267,259,no,no,no,Q lower than Lille by 11: base 2x12x15:259 [base files from: avivorly] | Z lower than MMC by 11 | Q lower than MMC by 19
+2x12x16,295,275,275,295,275,275,equal,equal,equal,287,lower,296,lower,296,lower,295,275,275,no,no,no,Q lower than Lille by 12: base 2x12x16:275 [base files from: avivorly] | Z lower than MMC by 21 | Q lower than MMC by 21
+2x13x13,260,255,245,260,255,245,equal,equal,equal,245,equal,260,lower,260,lower,260,255,245,no,no,no,Z lower than MMC by 5 | Q lower than MMC by 15
+2x13x14,280,268,262,280,268,262,equal,equal,equal,271,lower,280,lower,280,lower,280,268,262,no,no,no,Q lower than Lille by 9: base 2x13x14:262 [base files from: avivorly] | Z lower than MMC by 12 | Q lower than MMC by 18
+2x13x15,300,279,279,300,279,279,equal,equal,equal,291,lower,300,lower,300,lower,300,279,279,no,no,no,Q lower than Lille by 12: base 2x13x15:279 [base files from: avivorly] | Z lower than MMC by 21 | Q lower than MMC by 21
+2x13x16,318,305,297,318,305,297,equal,equal,equal,310,lower,320,lower,320,lower,318,305,297,no,no,no,Q lower than Lille by 13: base 2x13x16:297 [base files from: avivorly] | Z lower than MMC by 15 | Q lower than MMC by 23
+2x14x14,300,288,280,300,288,280,equal,equal,equal,280,equal,301,lower,301,lower,300,288,280,no,no,no,Z lower than MMC by 13 | Q lower than MMC by 21
+2x14x15,319,306,301,319,306,301,equal,equal,equal,308,lower,323,lower,323,lower,319,306,301,no,no,no,Q lower than Lille by 7: base 2x14x15:301 [base files from: avivorly] | Z lower than MMC by 17 | Q lower than MMC by 22
+2x14x16,338,331,320,338,331,320,equal,equal,equal,329,lower,344,lower,344,lower,338,331,320,no,no,no,Q lower than Lille by 9: base 2x14x16:320 [base files from: avivorly] | Z lower than MMC by 13 | Q lower than MMC by 24
+2x15x15,343,332,322,343,332,322,equal,equal,equal,338,lower,345,lower,345,lower,343,332,322,no,no,no,Q lower than Lille by 16: base 2x15x15:322 [base files from: avivorly] | Z lower than MMC by 13 | Q lower than MMC by 23
+2x15x16,364,354,343,364,354,343,equal,equal,equal,361,lower,368,lower,368,lower,364,354,343,no,no,no,Q lower than Lille by 18: base 2x15x16:343 [base files from: avivorly] | Z lower than MMC by 14 | Q lower than MMC by 25
+2x16x16,388,377,366,388,377,366,equal,equal,equal,366,equal,392,lower,392,lower,388,377,366,no,no,no,Z lower than MMC by 15 | Q lower than MMC by 26
+3x3x3,23,23,23,23,23,23,equal,equal,equal,23,equal,23,equal,23,equal,23,23,23,no,no,no,
+3x3x4,29,29,29,29,29,29,equal,equal,equal,29,equal,29,equal,29,equal,29,29,29,no,no,no,
+3x3x5,36,36,36,36,36,36,equal,equal,equal,36,equal,36,equal,36,equal,36,36,36,no,no,no,
+3x3x6,42,42,40,42,42,40,equal,equal,equal,40,equal,42,equal,40,equal,42,42,40,no,no,no,
+3x3x7,49,49,49,49,49,49,equal,equal,equal,49,equal,49,equal,49,equal,49,49,49,no,no,no,
+3x3x8,56,56,55,56,56,55,equal,equal,equal,55,equal,56,equal,55,equal,56,56,55,no,no,no,
+3x3x9,63,63,63,63,63,63,equal,equal,equal,63,equal,63,equal,63,equal,63,63,63,no,no,no,
+3x3x10,69,69,69,69,69,69,equal,equal,equal,69,equal,69,equal,69,equal,69,69,69,no,no,no,
+3x3x11,76,76,76,76,76,76,equal,equal,equal,76,equal,76,equal,76,equal,76,76,76,no,no,no,
+3x3x12,84,84,80,84,84,80,equal,equal,equal,80,equal,84,equal,80,equal,84,84,80,no,no,no,
+3x3x13,91,91,89,91,91,89,equal,equal,equal,89,equal,91,equal,89,equal,91,91,89,no,no,no,
+3x3x14,98,98,95,98,98,95,equal,equal,equal,95,equal,98,equal,95,equal,98,98,95,no,no,no,
+3x3x15,105,105,103,105,105,103,equal,equal,equal,103,equal,105,equal,103,equal,105,105,103,no,no,no,
+3x3x16,111,111,109,111,111,109,equal,equal,equal,109,equal,111,equal,109,equal,111,111,109,no,no,no,
+3x4x4,38,38,38,38,38,38,equal,equal,equal,38,equal,38,equal,38,equal,38,38,38,no,no,no,
+3x4x5,47,47,47,47,47,47,equal,equal,equal,47,equal,47,equal,47,equal,47,47,47,no,no,no,
+3x4x6,54,54,54,54,54,54,equal,equal,equal,54,equal,54,equal,54,equal,54,54,54,no,no,no,
+3x4x7,64,64,63,64,64,63,equal,equal,equal,63,equal,64,equal,63,equal,64,64,63,no,no,no,
+3x4x8,73,73,73,73,73,73,equal,equal,equal,73,equal,73,equal,73,equal,73,73,73,no,no,no,
+3x4x9,83,83,80,83,83,82,equal,equal,lower,83,lower,83,equal,83,lower,83,83,80,no,no,no,Q lower than Perminov by 2: base 3x4x9:80 [base files from: compxed] | Q lower than Lille by 3: base 3x4x9:80 [base files from: compxed] | Q lower than MMC by 3
+3x4x10,92,92,90,92,92,90,equal,equal,equal,92,lower,92,equal,92,lower,92,92,90,no,no,no,Q lower than Lille by 2: base 3x4x10:90 [base files from: compxed] | Q lower than MMC by 2
+3x4x11,101,101,100,101,101,101,equal,equal,lower,101,lower,101,equal,101,lower,101,101,100,no,no,no,Q lower than Perminov by 1: base 3x4x11:100 [base files from: compxed] | Q lower than Lille by 1: base 3x4x11:100 [base files from: compxed] | Q lower than MMC by 1
+3x4x12,108,108,108,108,108,108,equal,equal,equal,108,equal,108,equal,108,equal,108,108,108,no,no,no,
+3x4x13,118,118,117,118,118,117,equal,equal,equal,117,equal,118,equal,117,equal,118,118,117,no,no,no,
+3x4x14,127,127,126,127,127,126,equal,equal,equal,126,equal,127,equal,126,equal,127,127,126,no,no,no,
+3x4x15,137,137,134,137,137,136,equal,equal,lower,136,lower,137,equal,136,lower,137,137,134,no,no,no,Q lower than Perminov by 2: base 3x4x15:134 [base files from: compxed] | Q lower than Lille by 2: base 3x4x15:134 [base files from: compxed] | Q lower than MMC by 2
+3x4x16,146,146,143,146,146,146,equal,equal,lower,146,lower,146,equal,146,lower,146,146,143,no,no,no,Q lower than Perminov by 3: base 3x4x16:143 [base files from: compxed] | Q lower than Lille by 3: base 3x4x16:143 [base files from: compxed] | Q lower than MMC by 3
+3x5x5,58,58,58,58,58,58,equal,equal,equal,58,equal,58,equal,58,equal,58,58,58,no,no,no,
+3x5x6,68,68,68,68,68,68,equal,equal,equal,68,equal,68,equal,68,equal,68,68,68,no,no,no,
+3x5x7,79,79,79,79,79,79,equal,equal,equal,79,equal,79,equal,79,equal,79,79,79,no,no,no,
+3x5x8,90,90,90,90,90,90,equal,equal,equal,90,equal,90,equal,90,equal,90,90,90,no,no,no,
+3x5x9,102,102,102,102,102,102,equal,equal,equal,102,equal,102,equal,102,equal,102,102,102,no,no,no,
+3x5x10,114,114,114,114,114,114,equal,equal,equal,114,equal,114,equal,114,equal,114,114,114,no,no,no,
+3x5x11,126,126,126,126,126,126,equal,equal,equal,126,equal,126,equal,126,equal,126,126,126,no,no,no,
+3x5x12,136,136,134,136,136,134,equal,equal,equal,134,equal,136,equal,136,lower,136,136,134,no,no,no,Q lower than MMC by 2
+3x5x13,147,147,146,147,147,146,equal,equal,equal,146,equal,147,equal,147,lower,147,147,146,no,no,no,Q lower than MMC by 1
+3x5x14,158,158,158,158,158,158,equal,equal,equal,158,equal,158,equal,158,equal,158,158,158,no,no,no,
+3x5x15,169,169,165,169,169,165,equal,equal,equal,169,lower,169,equal,169,lower,169,169,165,no,no,no,Q lower than Lille by 4: base 3x5x15:165 [base files from: compxed] | Q lower than MMC by 4
+3x5x16,180,180,180,180,180,180,equal,equal,equal,180,equal,180,equal,180,equal,180,180,180,no,no,no,
+3x6x6,82,82,80,82,82,80,equal,equal,equal,80,equal,82,equal,80,equal,82,82,80,no,no,no,
+3x6x7,96,96,94,96,96,94,equal,equal,equal,94,equal,96,equal,94,equal,96,96,94,no,no,no,
+3x6x8,108,108,108,108,108,108,equal,equal,equal,108,equal,108,equal,108,equal,108,108,108,no,no,no,
+3x6x9,122,122,120,122,122,120,equal,equal,equal,120,equal,122,equal,120,equal,122,122,120,no,no,no,
+3x6x10,136,136,134,136,136,134,equal,equal,equal,134,equal,136,equal,134,equal,136,136,134,no,no,no,
+3x6x11,150,150,148,150,150,148,equal,equal,equal,148,equal,150,equal,148,equal,150,150,148,no,no,no,
+3x6x12,162,162,160,162,162,160,equal,equal,equal,160,equal,162,equal,160,equal,162,162,160,no,no,no,
+3x6x13,176,176,174,176,176,174,equal,equal,equal,174,equal,176,equal,174,equal,176,176,174,no,no,no,
+3x6x14,190,190,188,190,190,188,equal,equal,equal,188,equal,190,equal,188,equal,190,190,188,no,no,no,
+3x6x15,204,204,200,204,204,200,equal,equal,equal,200,equal,204,equal,200,equal,204,204,200,no,no,no,
+3x6x16,216,216,214,216,216,214,equal,equal,equal,214,equal,216,equal,214,equal,216,216,214,no,no,no,
+3x7x7,111,111,111,111,111,111,equal,equal,equal,111,equal,111,equal,111,equal,111,111,111,no,no,no,
+3x7x8,128,128,126,128,128,126,equal,equal,equal,126,equal,128,equal,126,equal,128,128,126,no,no,no,
+3x7x9,141,141,141,141,141,141,equal,equal,equal,141,equal,141,equal,141,equal,141,141,141,no,no,no,
+3x7x10,158,158,157,158,158,157,equal,equal,equal,157,equal,158,equal,157,equal,158,158,157,no,no,no,
+3x7x11,175,175,173,175,175,173,equal,equal,equal,173,equal,175,equal,173,equal,175,175,173,no,no,no,
+3x7x12,190,190,188,190,190,188,equal,equal,equal,188,equal,190,equal,188,equal,190,190,188,no,no,no,
+3x7x13,204,204,203,204,204,203,equal,equal,equal,203,equal,204,equal,204,lower,204,204,203,no,no,no,Q lower than MMC by 1
+3x7x14,219,219,219,219,219,219,equal,equal,equal,219,equal,219,equal,219,equal,219,219,219,no,no,no,
+3x7x15,236,236,235,236,236,235,equal,equal,equal,235,equal,236,equal,235,equal,236,236,235,no,no,no,
+3x7x16,240,240,240,240,240,240,equal,equal,equal,251,lower,252,lower,251,lower,240,240,240,no,no,no,Q lower than Lille by 11: base 3x7x16:240 [base files from: compxed] | Z lower than MMC by 12 | Q lower than MMC by 11
+3x8x8,146,146,145,146,146,145,equal,equal,equal,145,equal,146,equal,145,equal,146,146,145,no,no,no,
+3x8x9,162,162,160,162,162,162,equal,equal,lower,162,lower,163,lower,163,lower,162,162,160,no,no,no,Q lower than Perminov by 2: base 3x8x9:160 [base files from: compxed] | Q lower than Lille by 2: base 3x8x9:160 [base files from: compxed] | Z lower than MMC by 1 | Q lower than MMC by 3
+3x8x10,180,180,180,180,180,180,equal,equal,equal,180,equal,180,equal,180,equal,180,180,180,no,no,no,
+3x8x11,198,198,197,198,198,197,equal,equal,equal,197,equal,198,equal,198,lower,198,198,197,no,no,no,Q lower than MMC by 1
+3x8x12,216,216,214,216,216,214,equal,equal,equal,214,equal,216,equal,216,lower,216,216,214,no,no,no,Q lower than MMC by 2
+3x8x13,235,235,233,235,235,233,equal,equal,equal,233,equal,236,lower,234,lower,235,235,233,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+3x8x14,252,252,250,252,252,250,equal,equal,equal,252,lower,253,lower,252,lower,252,252,250,no,no,no,Q lower than Lille by 2: base 3x8x14:250 [base files from: avivorly] | Z lower than MMC by 1 | Q lower than MMC by 2
+3x8x15,270,270,268,270,270,268,equal,equal,equal,269,lower,270,equal,270,lower,270,270,268,no,no,no,Q lower than Lille by 1: base 3x8x15:268 [base files from: avivorly] | Q lower than MMC by 2
+3x8x16,288,288,286,288,288,286,equal,equal,equal,287,lower,288,equal,288,lower,288,288,286,no,no,no,Q lower than Lille by 1: base 3x8x16:286 [base files from: avivorly] | Q lower than MMC by 2
+3x9x9,185,185,182,185,185,183,equal,equal,lower,183,lower,185,equal,183,lower,185,185,182,no,no,no,Q lower than Perminov by 1: base 3x9x9:182 [base files from: compxed] | Q lower than Lille by 1: base 3x9x9:182 [base files from: compxed] | Q lower than MMC by 1
+3x9x10,204,204,200,204,204,200,equal,equal,equal,200,equal,204,equal,203,lower,204,204,200,no,no,no,Q lower than MMC by 3
+3x9x11,224,224,221,224,224,222,equal,equal,lower,222,lower,224,equal,222,lower,224,224,221,no,no,no,Q lower than Perminov by 1: base 3x9x11:221 [base files from: compxed] | Q lower than Lille by 1: base 3x9x11:221 [base files from: compxed] | Q lower than MMC by 1
+3x9x12,243,243,240,243,243,240,equal,equal,equal,240,equal,243,equal,240,equal,243,243,240,no,no,no,
+3x9x13,263,263,261,263,263,261,equal,equal,equal,261,equal,263,equal,261,equal,263,263,261,no,no,no,
+3x9x14,281,281,280,281,281,280,equal,equal,equal,281,lower,281,equal,281,lower,281,281,280,no,no,no,Q lower than Lille by 1: base 3x9x14:280 [base files from: avivorly] | Q lower than MMC by 1
+3x9x15,303,303,299,303,303,302,equal,equal,lower,302,lower,304,lower,303,lower,303,303,299,no,no,no,Q lower than Perminov by 3: base 3x9x15:299 [base files from: compxed] | Q lower than Lille by 3: base 3x9x15:299 [base files from: compxed] | Z lower than MMC by 1 | Q lower than MMC by 4
+3x9x16,320,320,320,324,324,320,lower,lower,equal,320,equal,326,lower,323,lower,324,324,320,yes,yes,no,"ZT lower than Perminov by 4: 2x3x16:80 + 3x7x16:240 [base files from: compxed, perminov:results/serendipitous_base] | Z lower than Perminov by 4: 2x3x16:80 + 3x7x16:240 [base files from: compxed, perminov:results/serendipitous_base] | Z lower than MMC by 6 | Q lower than MMC by 3"
+3x10x10,227,227,223,227,227,223,equal,equal,equal,223,equal,227,equal,226,lower,227,227,223,no,no,no,Q lower than MMC by 3
+3x10x11,249,249,246,249,249,246,equal,equal,equal,246,equal,249,equal,248,lower,249,249,246,no,no,no,Q lower than MMC by 2
+3x10x12,270,270,268,270,270,268,equal,equal,equal,268,equal,270,equal,268,equal,270,270,268,no,no,no,
+3x10x13,294,294,290,294,294,290,equal,equal,equal,290,equal,294,equal,291,lower,294,294,290,no,no,no,Q lower than MMC by 1
+3x10x14,312,312,312,312,312,312,equal,equal,equal,312,equal,312,equal,312,equal,312,312,312,no,no,no,
+3x10x15,335,335,330,335,335,334,equal,equal,lower,334,lower,335,equal,335,lower,335,335,334,no,no,yes,Q lower than Perminov by 4: 3x5x15:165 + 3x5x15:165 [base files from: compxed] | Q lower than Lille by 4: 3x5x15:165 + 3x5x15:165 [base files from: compxed] | Q lower than MMC by 5
+3x10x16,351,351,349,355,355,355,lower,lower,lower,355,lower,355,lower,355,lower,355,355,355,yes,yes,yes,"ZT lower than Perminov by 4: 3x3x16:111 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Z lower than Perminov by 4: 3x3x16:111 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Q lower than Perminov by 6: 3x3x16:109 + 3x7x16:240 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/addition_reduced_ZT] | Q lower than Lille by 6: 3x3x16:109 + 3x7x16:240 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/addition_reduced_ZT] | Z lower than MMC by 4 | Q lower than MMC by 6"
+3x11x11,274,274,271,274,274,271,equal,equal,equal,271,equal,274,equal,274,lower,274,274,271,no,no,no,Q lower than MMC by 3
+3x11x12,298,298,294,298,298,294,equal,equal,equal,294,equal,298,equal,296,lower,298,298,294,no,no,no,Q lower than MMC by 2
+3x11x13,322,322,319,322,322,319,equal,equal,equal,319,equal,322,equal,321,lower,322,322,319,no,no,no,Q lower than MMC by 2
+3x11x14,346,346,343,346,346,343,equal,equal,equal,345,lower,346,equal,345,lower,346,346,343,no,no,no,Q lower than Lille by 2: base 3x11x14:343 [base files from: avivorly] | Q lower than MMC by 2
+3x11x15,373,373,365,373,373,369,equal,equal,lower,369,lower,373,equal,369,lower,373,373,369,no,no,yes,"Q lower than Perminov by 4: 3x5x15:165 + 3x6x15:200 [base files from: compxed, matmulcatalog_schemes:margin-bases] | Q lower than Lille by 4: 3x5x15:165 + 3x6x15:200 [base files from: compxed, matmulcatalog_schemes:margin-bases] | Q lower than MMC by 4"
+3x11x16,386,386,383,396,396,393,lower,lower,lower,394,lower,396,lower,394,lower,396,396,383,yes,yes,no,"ZT lower than Perminov by 10: 3x4x16:146 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Z lower than Perminov by 10: 3x4x16:146 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Q lower than Perminov by 10: base 3x11x16:383 [base files from: compxed] | Q lower than Lille by 11: base 3x11x16:383 [base files from: compxed] | Z lower than MMC by 10 | Q lower than MMC by 11"
+3x12x12,323,323,320,323,323,320,equal,equal,equal,320,equal,324,lower,320,equal,323,323,320,no,no,no,Z lower than MMC by 1
+3x12x13,351,351,348,351,351,348,equal,equal,equal,348,equal,351,equal,348,equal,351,351,348,no,no,no,
+3x12x14,377,377,374,377,377,374,equal,equal,equal,374,equal,377,equal,376,lower,377,377,374,no,no,no,Q lower than MMC by 2
+3x12x15,405,405,400,405,405,400,equal,equal,equal,400,equal,405,equal,400,equal,405,405,400,no,no,no,
+3x12x16,420,420,420,431,431,428,lower,lower,lower,428,lower,432,lower,428,lower,431,431,428,yes,yes,yes,"ZT lower than Perminov by 11: 3x5x16:180 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Z lower than Perminov by 11: 3x5x16:180 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Q lower than Perminov by 8: 3x5x16:180 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Q lower than Lille by 8: 3x5x16:180 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Z lower than MMC by 12 | Q lower than MMC by 8"
+3x13x13,380,380,377,380,380,377,equal,equal,equal,377,equal,380,equal,378,lower,380,380,377,no,no,no,Q lower than MMC by 1
+3x13x14,408,408,406,408,408,406,equal,equal,equal,406,equal,408,equal,407,lower,408,408,406,no,no,no,Q lower than MMC by 1
+3x13x15,439,439,433,439,439,435,equal,equal,lower,435,lower,439,equal,435,lower,439,439,435,no,no,yes,"Q lower than Perminov by 2: 3x3x15:103 + 3x10x15:330 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/naive_addition_reduced_ZT] | Q lower than Lille by 2: 3x3x15:103 + 3x10x15:330 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/naive_addition_reduced_ZT] | Q lower than MMC by 2"
+3x13x16,456,456,454,466,466,463,lower,lower,lower,464,lower,466,lower,464,lower,466,466,463,yes,yes,yes,"ZT lower than Perminov by 10: 3x6x16:216 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Z lower than Perminov by 10: 3x6x16:216 + 3x7x16:240 [base files from: compxed, perminov:results/ZT] | Q lower than Perminov by 9: 3x6x16:214 + 3x7x16:240 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/ZT] | Q lower than Lille by 10: 3x6x16:214 + 3x7x16:240 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/ZT] | Z lower than MMC by 10 | Q lower than MMC by 10"
+3x14x14,438,438,437,438,438,437,equal,equal,equal,438,lower,438,equal,438,lower,438,438,437,no,no,no,Q lower than Lille by 1: base 3x14x14:437 [base files from: avivorly] | Q lower than MMC by 1
+3x14x15,470,470,464,470,470,468,equal,equal,lower,469,lower,470,equal,469,lower,470,470,464,no,no,no,Q lower than Perminov by 4: base 3x14x15:464 [base files from: compxed] | Q lower than Lille by 5: base 3x14x15:464 [base files from: compxed] | Q lower than MMC by 5
+3x14x16,480,480,480,500,498,498,lower,lower,lower,500,lower,500,lower,500,lower,500,498,498,yes,yes,yes,ZT lower than Perminov by 20: 3x7x16:240 + 3x7x16:240 [base files from: compxed] | Z lower than Perminov by 18: 3x7x16:240 + 3x7x16:240 [base files from: compxed] | Q lower than Perminov by 18: 3x7x16:240 + 3x7x16:240 [base files from: compxed] | Q lower than Lille by 20: 3x7x16:240 + 3x7x16:240 [base files from: compxed] | Z lower than MMC by 20 | Q lower than MMC by 20
+3x15x15,504,498,495,504,498,498,equal,equal,lower,502,lower,504,lower,503,lower,504,498,498,no,no,yes,Q lower than Perminov by 3: 3x5x15:165 + 3x10x15:330 [base files from: compxed] | Q lower than Lille by 7: 3x5x15:165 + 3x10x15:330 [base files from: compxed] | Z lower than MMC by 6 | Q lower than MMC by 8
+3x15x16,528,528,526,534,530,530,lower,lower,lower,534,lower,534,lower,534,lower,534,530,530,yes,yes,yes,ZT lower than Perminov by 6: 1x3x16:48 + 3x14x16:480 [base files from: compxed] | Z lower than Perminov by 2: 1x3x16:48 + 3x14x16:480 [base files from: compxed] | Q lower than Perminov by 4: 3x4x16:143 + 3x11x16:383 [base files from: compxed] | Q lower than Lille by 8: 3x4x16:143 + 3x11x16:383 [base files from: compxed] | Z lower than MMC by 6 | Q lower than MMC by 8
+3x16x16,560,560,560,571,571,568,lower,lower,lower,569,lower,571,lower,569,lower,571,571,568,yes,yes,yes,"ZT lower than Perminov by 11: 2x3x16:80 + 3x14x16:480 [base files from: compxed, perminov:results/serendipitous_base] | Z lower than Perminov by 11: 2x3x16:80 + 3x14x16:480 [base files from: compxed, perminov:results/serendipitous_base] | Q lower than Perminov by 8: 2x3x16:80 + 3x14x16:480 [base files from: compxed, perminov:results/serendipitous_base] | Q lower than Lille by 9: 2x3x16:80 + 3x14x16:480 [base files from: compxed, perminov:results/serendipitous_base] | Z lower than MMC by 11 | Q lower than MMC by 9"
+4x4x4,49,49,48,49,49,48,equal,equal,equal,48,equal,49,equal,48,equal,49,49,48,no,no,no,
+4x4x5,61,61,61,61,61,61,equal,equal,equal,61,equal,61,equal,61,equal,61,61,61,no,no,no,
+4x4x6,73,73,72,73,73,72,equal,equal,equal,73,lower,73,equal,73,lower,73,73,72,no,no,no,Q lower than Lille by 1: base 4x4x6:72 [base files from: compxed] | Q lower than MMC by 1
+4x4x7,85,85,85,85,85,85,equal,equal,equal,85,equal,85,equal,85,equal,85,85,85,no,no,no,
+4x4x8,96,96,95,96,96,95,equal,equal,equal,95,equal,96,equal,96,lower,96,96,95,no,no,no,Q lower than MMC by 1
+4x4x9,107,107,104,107,107,104,equal,equal,equal,104,equal,107,equal,104,equal,107,107,104,no,no,no,
+4x4x10,115,115,115,115,115,115,equal,equal,equal,115,equal,115,equal,115,equal,115,115,115,no,no,no,
+4x4x11,129,129,129,129,129,129,equal,equal,equal,129,equal,129,equal,129,equal,129,129,129,no,no,no,
+4x4x12,141,141,141,141,141,141,equal,equal,equal,141,equal,141,equal,141,equal,141,141,141,no,no,no,
+4x4x13,153,153,152,153,153,152,equal,equal,equal,152,equal,153,equal,152,equal,153,153,152,no,no,no,
+4x4x14,164,164,163,164,164,163,equal,equal,equal,163,equal,164,equal,163,equal,164,164,163,no,no,no,
+4x4x15,176,176,176,176,176,176,equal,equal,equal,176,equal,176,equal,176,equal,176,176,176,no,no,no,
+4x4x16,188,188,187,188,188,187,equal,equal,equal,188,lower,188,equal,188,lower,188,188,187,no,no,no,Q lower than Lille by 1: base 4x4x16:187 [base files from: compxed] | Q lower than MMC by 1
+4x5x5,76,76,76,76,76,76,equal,equal,equal,76,equal,76,equal,76,equal,76,76,76,no,no,no,
+4x5x6,90,90,90,90,90,90,equal,equal,equal,90,equal,90,equal,90,equal,90,90,90,no,no,no,
+4x5x7,104,104,104,104,104,104,equal,equal,equal,104,equal,104,equal,104,equal,104,104,104,no,no,no,
+4x5x8,118,118,118,118,118,118,equal,equal,equal,118,equal,118,equal,118,equal,118,118,118,no,no,no,
+4x5x9,132,132,132,132,132,132,equal,equal,equal,132,equal,132,equal,132,equal,132,132,132,no,no,no,
+4x5x10,146,146,146,146,146,146,equal,equal,equal,146,equal,146,equal,146,equal,146,146,146,no,no,no,
+4x5x11,160,160,160,160,160,160,equal,equal,equal,160,equal,160,equal,160,equal,160,160,160,no,no,no,
+4x5x12,174,174,174,174,174,174,equal,equal,equal,174,equal,174,equal,174,equal,174,174,174,no,no,no,
+4x5x13,191,191,191,191,191,191,equal,equal,equal,191,equal,191,equal,191,equal,191,191,191,no,no,no,
+4x5x14,207,207,206,207,207,206,equal,equal,equal,206,equal,207,equal,206,equal,207,207,206,no,no,no,
+4x5x15,221,221,221,221,221,221,equal,equal,equal,221,equal,221,equal,221,equal,221,221,221,no,no,no,
+4x5x16,235,235,235,235,235,235,equal,equal,equal,235,equal,235,equal,235,equal,235,235,235,no,no,no,
+4x6x6,105,105,105,105,105,105,equal,equal,equal,105,equal,105,equal,105,equal,105,105,105,no,no,no,
+4x6x7,123,123,123,123,123,123,equal,equal,equal,123,equal,123,equal,123,equal,123,123,123,no,no,no,
+4x6x8,140,140,140,140,140,140,equal,equal,equal,140,equal,140,equal,140,equal,140,140,140,no,no,no,
+4x6x9,159,159,159,159,159,159,equal,equal,equal,159,equal,159,equal,159,equal,159,159,159,no,no,no,
+4x6x10,175,175,175,175,175,175,equal,equal,equal,175,equal,175,equal,175,equal,175,175,175,no,no,no,
+4x6x11,194,194,194,194,194,194,equal,equal,equal,194,equal,194,equal,194,equal,194,194,194,no,no,no,
+4x6x12,210,210,210,210,210,210,equal,equal,equal,210,equal,210,equal,210,equal,210,210,210,no,no,no,
+4x6x13,227,227,227,227,227,227,equal,equal,equal,227,equal,227,equal,227,equal,227,227,227,no,no,no,
+4x6x14,245,245,245,245,245,245,equal,equal,equal,245,equal,245,equal,245,equal,245,245,245,no,no,no,
+4x6x15,263,263,261,263,263,261,equal,equal,equal,261,equal,263,equal,263,lower,263,263,261,no,no,no,Q lower than MMC by 2
+4x6x16,276,276,276,276,276,276,equal,equal,equal,276,equal,276,equal,276,equal,276,276,276,no,no,no,
+4x7x7,144,144,144,144,144,144,equal,equal,equal,144,equal,144,equal,144,equal,144,144,144,no,no,no,
+4x7x8,161,161,161,161,161,161,equal,equal,equal,161,equal,161,equal,161,equal,161,161,161,no,no,no,
+4x7x9,187,187,184,187,187,185,equal,equal,lower,185,lower,187,equal,186,lower,187,187,184,no,no,no,Q lower than Perminov by 1: base 4x7x9:184 [base files from: compxed] | Q lower than Lille by 1: base 4x7x9:184 [base files from: compxed] | Q lower than MMC by 2
+4x7x10,206,206,203,206,206,203,equal,equal,equal,203,equal,206,equal,203,equal,206,206,203,no,no,no,
+4x7x11,225,225,224,225,225,224,equal,equal,equal,224,equal,225,equal,224,equal,225,225,224,no,no,no,
+4x7x12,242,242,242,242,242,242,equal,equal,equal,242,equal,242,equal,242,equal,242,242,242,no,no,no,
+4x7x13,265,265,265,265,265,265,equal,equal,equal,265,equal,265,equal,265,equal,265,265,265,no,no,no,
+4x7x14,284,284,284,284,284,284,equal,equal,equal,284,equal,284,equal,284,equal,284,284,284,no,no,no,
+4x7x15,305,305,305,305,305,305,equal,equal,equal,305,equal,305,equal,305,equal,305,305,305,no,no,no,
+4x7x16,322,322,322,322,322,322,equal,equal,equal,322,equal,322,equal,322,equal,322,322,322,no,no,no,
+4x8x8,180,180,180,180,180,180,equal,equal,equal,180,equal,180,equal,180,equal,180,180,180,no,no,no,
+4x8x9,208,208,206,208,208,206,equal,equal,equal,206,equal,209,lower,206,equal,208,208,206,no,no,no,Z lower than MMC by 1
+4x8x10,224,224,224,224,224,224,equal,equal,equal,224,equal,230,lower,224,equal,224,224,224,no,no,no,Z lower than MMC by 6
+4x8x11,253,253,252,253,253,252,equal,equal,equal,252,equal,253,equal,252,equal,253,253,252,no,no,no,
+4x8x12,272,272,272,272,272,272,equal,equal,equal,272,equal,272,equal,272,equal,272,272,272,no,no,no,
+4x8x13,297,296,296,297,296,296,equal,equal,equal,296,equal,297,lower,297,lower,297,296,296,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+4x8x14,315,315,315,315,315,315,equal,equal,equal,315,equal,315,equal,315,equal,315,315,315,no,no,no,
+4x8x15,336,336,336,336,336,336,equal,equal,equal,339,lower,339,lower,339,lower,336,336,336,no,no,no,Q lower than Lille by 3: base 4x8x15:336 [base files from: perminov:known/DzialoC] | Z lower than MMC by 3 | Q lower than MMC by 3
+4x8x16,357,357,357,357,357,357,equal,equal,equal,357,equal,357,equal,357,equal,357,357,357,no,no,no,
+4x9x9,225,225,225,225,225,225,equal,equal,equal,225,equal,225,equal,225,equal,225,225,225,no,no,no,
+4x9x10,250,250,250,250,250,250,equal,equal,equal,250,equal,250,equal,250,equal,250,250,250,no,no,no,
+4x9x11,275,275,275,275,275,275,equal,equal,equal,275,equal,275,equal,275,equal,275,275,275,no,no,no,
+4x9x12,300,300,300,300,300,300,equal,equal,equal,300,equal,300,equal,300,equal,300,300,300,no,no,no,
+4x9x13,325,325,325,325,325,325,equal,equal,equal,325,equal,325,equal,325,equal,325,325,325,no,no,no,
+4x9x14,350,350,350,350,350,350,equal,equal,equal,350,equal,350,equal,350,equal,350,350,350,no,no,no,
+4x9x15,375,375,375,375,375,375,equal,equal,equal,375,equal,375,equal,375,equal,375,375,375,no,no,no,
+4x9x16,398,398,398,398,398,398,equal,equal,equal,398,equal,398,equal,398,equal,398,398,398,no,no,no,
+4x10x10,280,280,278,280,280,278,equal,equal,equal,278,equal,280,equal,280,lower,280,280,278,no,no,no,Q lower than MMC by 2
+4x10x11,308,307,307,308,307,307,equal,equal,equal,307,equal,308,lower,308,lower,308,307,307,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+4x10x12,329,329,329,329,329,329,equal,equal,equal,329,equal,329,equal,329,equal,329,329,329,no,no,no,
+4x10x13,361,361,361,361,361,361,equal,equal,equal,361,equal,361,equal,361,equal,361,361,361,no,no,no,
+4x10x14,385,385,385,385,385,385,equal,equal,equal,385,equal,385,equal,385,equal,385,385,385,no,no,no,
+4x10x15,416,416,413,416,416,413,equal,equal,equal,413,equal,417,lower,413,equal,416,416,413,no,no,no,Z lower than MMC by 1
+4x10x16,441,441,441,441,441,441,equal,equal,equal,441,equal,441,equal,441,equal,441,441,441,no,no,no,
+4x11x11,340,336,336,340,336,336,equal,equal,equal,336,equal,340,lower,340,lower,340,336,336,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 4
+4x11x12,356,356,356,356,356,356,equal,equal,equal,356,equal,362,lower,362,lower,356,356,356,no,no,no,Z lower than MMC by 6 | Q lower than MMC by 6
+4x11x13,399,399,396,399,399,396,equal,equal,equal,396,equal,401,lower,400,lower,399,399,396,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 4
+4x11x14,425,425,425,425,425,425,equal,equal,equal,426,lower,429,lower,429,lower,425,425,425,no,no,no,"Q lower than Lille by 1: Strassen blocks 2+2, 5+6, 7+7: 3 x 2x5x7:55 + 4 x 2x6x7:65 [base files from: perminov:results/ZT] | Z lower than MMC by 4 | Q lower than MMC by 4"
+4x11x15,453,453,449,453,453,449,equal,equal,equal,449,equal,458,lower,449,equal,453,453,449,no,no,no,Z lower than MMC by 5
+4x11x16,480,474,474,480,474,474,equal,equal,equal,477,lower,480,lower,480,lower,480,474,474,no,no,no,Q lower than Lille by 3: base 4x11x16:474 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 6
+4x12x12,389,389,388,389,389,388,equal,equal,equal,388,equal,389,equal,389,lower,389,389,388,no,no,no,Q lower than MMC by 1
+4x12x13,423,423,422,423,423,422,equal,equal,equal,422,equal,430,lower,422,equal,423,423,422,no,no,no,Z lower than MMC by 7
+4x12x14,455,455,452,455,455,452,equal,equal,equal,452,equal,455,equal,452,equal,455,455,452,no,no,no,
+4x12x15,486,486,480,486,486,480,equal,equal,equal,480,equal,488,lower,480,equal,486,486,480,no,no,no,Z lower than MMC by 2
+4x12x16,513,513,513,513,513,513,equal,equal,equal,513,equal,513,equal,513,equal,513,513,513,no,no,no,
+4x13x13,468,466,457,468,466,457,equal,equal,equal,457,equal,472,lower,466,lower,468,466,457,no,no,no,Z lower than MMC by 6 | Q lower than MMC by 9
+4x13x14,499,495,491,499,495,491,equal,equal,equal,498,lower,502,lower,500,lower,499,495,491,no,no,no,Q lower than Lille by 7: base 4x13x14:491 [base files from: avivorly] | Z lower than MMC by 7 | Q lower than MMC by 9
+4x13x15,533,531,520,533,531,520,equal,equal,equal,520,equal,536,lower,520,equal,533,531,520,no,no,no,Z lower than MMC by 5
+4x13x16,560,552,548,560,552,548,equal,equal,equal,560,lower,560,lower,560,lower,560,552,548,no,no,no,Q lower than Lille by 12: base 4x13x16:548 [base files from: avivorly] | Z lower than MMC by 8 | Q lower than MMC by 12
+4x14x14,532,525,521,532,525,521,equal,equal,equal,525,lower,532,lower,532,lower,532,525,521,no,no,no,Q lower than Lille by 4: base 4x14x14:521 [base files from: avivorly] | Z lower than MMC by 7 | Q lower than MMC by 11
+4x14x15,568,554,551,568,554,551,equal,equal,equal,557,lower,572,lower,557,lower,568,554,551,no,no,no,Q lower than Lille by 6: base 4x14x15:551 [base files from: avivorly] | Z lower than MMC by 18 | Q lower than MMC by 6
+4x14x16,595,581,581,595,581,581,equal,equal,equal,595,lower,598,lower,598,lower,595,581,581,no,no,no,Q lower than Lille by 14: base 4x14x16:581 [base files from: perminov:known/DzialoC] | Z lower than MMC by 17 | Q lower than MMC by 17
+4x15x15,599,582,582,599,582,582,equal,equal,equal,596,lower,599,lower,596,lower,599,582,582,no,no,no,Q lower than Lille by 14: base 4x15x15:582 [base files from: perminov:known/DzialoC] | Z lower than MMC by 17 | Q lower than MMC by 14
+4x15x16,640,617,617,640,617,617,equal,equal,equal,632,lower,640,lower,632,lower,640,617,617,no,no,no,Q lower than Lille by 15: base 4x15x16:617 [base files from: avivorly] | Z lower than MMC by 23 | Q lower than MMC by 15
+4x16x16,666,666,662,666,666,662,equal,equal,equal,666,lower,666,equal,666,lower,666,666,662,no,no,no,Q lower than Lille by 4: base 4x16x16:662 [base files from: avivorly] | Q lower than MMC by 4
+5x5x5,93,93,93,93,93,93,equal,equal,equal,93,equal,93,equal,93,equal,93,93,93,no,no,no,
+5x5x6,110,110,110,110,110,110,equal,equal,equal,110,equal,110,equal,110,equal,110,110,110,no,no,no,
+5x5x7,127,127,127,127,127,127,equal,equal,equal,127,equal,127,equal,127,equal,127,127,127,no,no,no,
+5x5x8,144,144,144,144,144,144,equal,equal,equal,144,equal,144,equal,144,equal,144,144,144,no,no,no,
+5x5x9,161,161,161,161,161,161,equal,equal,equal,161,equal,161,equal,161,equal,161,161,161,no,no,no,
+5x5x10,178,178,178,178,178,178,equal,equal,equal,178,equal,178,equal,178,equal,178,178,178,no,no,no,
+5x5x11,195,195,195,195,195,195,equal,equal,equal,195,equal,195,equal,195,equal,195,195,195,no,no,no,
+5x5x12,204,204,204,204,204,204,equal,equal,equal,204,equal,204,equal,204,equal,204,204,204,no,no,no,
+5x5x13,227,227,227,227,227,227,equal,equal,equal,227,equal,227,equal,227,equal,227,227,227,no,no,no,
+5x5x14,244,244,244,244,244,244,equal,equal,equal,244,equal,244,equal,244,equal,244,244,244,no,no,no,
+5x5x15,262,262,262,262,262,262,equal,equal,equal,262,equal,262,equal,262,equal,262,262,262,no,no,no,
+5x5x16,280,280,280,280,280,280,equal,equal,equal,280,equal,280,equal,280,equal,280,280,280,no,no,no,
+5x6x6,130,130,130,130,130,130,equal,equal,equal,130,equal,130,equal,130,equal,130,130,130,no,no,no,
+5x6x7,150,150,150,150,150,150,equal,equal,equal,150,equal,150,equal,150,equal,150,150,150,no,no,no,
+5x6x8,170,170,170,170,170,170,equal,equal,equal,170,equal,170,equal,170,equal,170,170,170,no,no,no,
+5x6x9,193,193,193,193,193,193,equal,equal,equal,193,equal,193,equal,193,equal,193,193,193,no,no,no,
+5x6x10,216,216,216,216,216,216,equal,equal,equal,216,equal,216,equal,216,equal,216,216,216,no,no,no,
+5x6x11,238,238,236,238,238,236,equal,equal,equal,236,equal,238,equal,236,equal,238,238,236,no,no,no,
+5x6x12,258,258,250,258,258,250,equal,equal,equal,250,equal,258,equal,250,equal,258,258,250,no,no,no,
+5x6x13,270,270,270,270,270,270,equal,equal,equal,278,lower,280,lower,278,lower,270,270,270,no,no,no,Q lower than Lille by 8: base 5x6x13:270 [base files from: perminov:results/ZT] | Z lower than MMC by 10 | Q lower than MMC by 8
+5x6x14,300,300,297,300,300,297,equal,equal,equal,297,equal,300,equal,297,equal,300,300,297,no,no,no,
+5x6x15,317,317,317,320,320,318,lower,lower,lower,318,lower,320,lower,318,lower,320,320,318,yes,yes,yes,"ZT lower than Perminov by 3: 2x5x6:47 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/addition_reduced_ZT] | Z lower than Perminov by 3: 2x5x6:47 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/addition_reduced_ZT] | Q lower than Perminov by 1: 2x5x6:47 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/addition_reduced_ZT] | Q lower than Lille by 1: 2x5x6:47 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/addition_reduced_ZT] | Z lower than MMC by 3 | Q lower than MMC by 1"
+5x6x16,338,338,338,340,340,340,lower,lower,lower,340,lower,340,lower,340,lower,340,340,340,yes,yes,yes,"ZT lower than Perminov by 2: 3x5x6:68 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/serendipitous_base] | Z lower than Perminov by 2: 3x5x6:68 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/serendipitous_base] | Q lower than Perminov by 2: 3x5x6:68 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/serendipitous_base] | Q lower than Lille by 2: 3x5x6:68 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/serendipitous_base] | Z lower than MMC by 2 | Q lower than MMC by 2"
+5x7x7,176,176,176,176,176,176,equal,equal,equal,176,equal,176,equal,176,equal,176,176,176,no,no,no,
+5x7x8,204,204,204,204,204,204,equal,equal,equal,204,equal,204,equal,204,equal,204,204,204,no,no,no,
+5x7x9,229,229,229,229,229,229,equal,equal,equal,229,equal,229,equal,229,equal,229,229,229,no,no,no,
+5x7x10,254,254,254,254,254,254,equal,equal,equal,254,equal,254,equal,254,equal,254,254,254,no,no,no,
+5x7x11,277,277,277,277,277,277,equal,equal,equal,277,equal,277,equal,277,equal,277,277,277,no,no,no,
+5x7x12,298,298,296,298,298,296,equal,equal,equal,296,equal,298,equal,296,equal,298,298,296,no,no,no,
+5x7x13,325,325,325,325,325,325,equal,equal,equal,325,equal,325,equal,325,equal,325,325,325,no,no,no,
+5x7x14,351,351,349,351,351,349,equal,equal,equal,349,equal,351,equal,349,equal,351,351,349,no,no,no,
+5x7x15,377,377,375,377,377,375,equal,equal,equal,375,equal,377,equal,375,equal,377,377,375,no,no,no,
+5x7x16,400,400,398,400,400,398,equal,equal,equal,398,equal,400,equal,398,equal,400,400,398,no,no,no,
+5x8x8,230,230,230,230,230,230,equal,equal,equal,230,equal,230,equal,230,equal,230,230,230,no,no,no,
+5x8x9,260,260,260,260,260,260,equal,equal,equal,260,equal,260,equal,260,equal,260,260,260,no,no,no,
+5x8x10,286,286,284,286,286,284,equal,equal,equal,284,equal,286,equal,284,equal,286,286,284,no,no,no,
+5x8x11,313,313,312,313,313,312,equal,equal,equal,312,equal,313,equal,312,equal,313,313,312,no,no,no,
+5x8x12,333,333,333,333,333,333,equal,equal,equal,333,equal,333,equal,333,equal,333,333,333,no,no,no,
+5x8x13,365,365,362,365,365,362,equal,equal,equal,362,equal,365,equal,363,lower,365,365,362,no,no,no,Q lower than MMC by 1
+5x8x14,391,391,387,391,391,387,equal,equal,equal,387,equal,391,equal,387,equal,391,391,387,no,no,no,
+5x8x15,421,421,419,421,421,419,equal,equal,equal,419,equal,421,equal,419,equal,421,421,419,no,no,no,
+5x8x16,445,445,445,445,445,445,equal,equal,equal,445,equal,445,equal,445,equal,445,445,445,no,no,no,
+5x9x9,293,293,288,293,293,288,equal,equal,equal,288,equal,293,equal,293,lower,293,293,288,no,no,no,Q lower than MMC by 5
+5x9x10,322,322,322,322,322,322,equal,equal,equal,322,equal,322,equal,322,equal,322,322,322,no,no,no,
+5x9x11,353,353,353,353,353,353,equal,equal,equal,353,equal,353,equal,353,equal,353,353,353,no,no,no,
+5x9x12,377,377,377,377,377,377,equal,equal,equal,377,equal,377,equal,377,equal,377,377,377,no,no,no,
+5x9x13,412,412,411,412,412,411,equal,equal,equal,411,equal,412,equal,411,equal,412,412,411,no,no,no,
+5x9x14,441,441,438,441,441,438,equal,equal,equal,439,lower,441,equal,439,lower,441,441,438,no,no,no,Q lower than Lille by 1: base 5x9x14:438 [base files from: avivorly] | Q lower than MMC by 1
+5x9x15,465,465,463,465,465,463,equal,equal,equal,463,equal,468,lower,463,equal,465,465,463,no,no,no,Z lower than MMC by 3
+5x9x16,503,503,494,503,503,494,equal,equal,equal,497,lower,503,equal,497,lower,503,503,494,no,no,no,Q lower than Lille by 3: base 5x9x16:494 [base files from: avivorly] | Q lower than MMC by 3
+5x10x10,352,352,352,352,352,352,equal,equal,equal,352,equal,352,equal,352,equal,352,352,352,no,no,no,
+5x10x11,386,386,386,386,386,386,equal,equal,equal,386,equal,386,equal,386,equal,386,386,386,no,no,no,
+5x10x12,408,408,408,408,408,408,equal,equal,equal,408,equal,408,equal,408,equal,408,408,408,no,no,no,
+5x10x13,448,448,448,448,448,448,equal,equal,equal,448,equal,451,lower,451,lower,448,448,448,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 3
+5x10x14,481,481,481,481,481,481,equal,equal,equal,481,equal,481,equal,481,equal,481,481,481,no,no,no,
+5x10x15,519,517,517,519,517,517,equal,equal,equal,519,lower,519,lower,519,lower,519,517,517,no,no,no,Q lower than Lille by 2: base 5x10x15:517 [base files from: avivorly] | Z lower than MMC by 2 | Q lower than MMC by 2
+5x10x16,549,549,549,549,549,549,equal,equal,equal,549,equal,549,equal,549,equal,549,549,549,no,no,no,
+5x11x11,426,426,424,426,426,424,equal,equal,equal,424,equal,427,lower,424,equal,426,426,424,no,no,no,Z lower than MMC by 1
+5x11x12,459,459,454,459,459,454,equal,equal,equal,454,equal,461,lower,454,equal,459,459,454,no,no,no,Z lower than MMC by 2
+5x11x13,497,497,497,501,501,497,lower,lower,equal,497,equal,503,lower,498,lower,501,501,497,yes,yes,no,"ZT lower than Perminov by 4: 5x5x13:227 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/serendipitous_base] | Z lower than Perminov by 4: 5x5x13:227 + 5x6x13:270 [base files from: perminov:results/ZT, perminov:results/serendipitous_base] | Z lower than MMC by 6 | Q lower than MMC by 1"
+5x11x14,535,535,531,535,535,531,equal,equal,equal,531,equal,537,lower,533,lower,535,535,531,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 2
+5x11x15,576,575,568,576,575,568,equal,equal,equal,575,lower,577,lower,575,lower,576,575,568,no,no,no,Q lower than Lille by 7: base 5x11x15:568 [base files from: avivorly] | Z lower than MMC by 2 | Q lower than MMC by 7
+5x11x16,609,606,606,609,606,606,equal,equal,equal,607,lower,609,lower,609,lower,609,606,606,no,no,no,Q lower than Lille by 1: base 5x11x16:606 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 3
+5x12x12,496,496,488,496,496,488,equal,equal,equal,488,equal,498,lower,488,equal,496,496,488,no,no,no,Z lower than MMC by 2
+5x12x13,537,537,534,537,537,534,equal,equal,equal,534,equal,537,equal,536,lower,537,537,534,no,no,no,Q lower than MMC by 2
+5x12x14,579,579,571,579,579,571,equal,equal,equal,571,equal,581,lower,574,lower,579,579,571,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 3
+5x12x15,612,612,612,612,612,612,equal,equal,equal,612,equal,612,equal,612,equal,612,612,612,no,no,no,
+5x12x16,657,654,647,657,654,647,equal,equal,equal,655,lower,657,lower,655,lower,657,654,647,no,no,no,Q lower than Lille by 8: base 5x12x16:647 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 8
+5x13x13,591,590,584,591,590,584,equal,equal,equal,584,equal,592,lower,587,lower,591,590,584,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 3
+5x13x14,631,629,625,631,629,625,equal,equal,equal,625,equal,632,lower,628,lower,631,629,625,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 3
+5x13x15,675,675,671,675,675,671,equal,equal,equal,672,lower,675,equal,672,lower,675,675,671,no,no,no,Q lower than Lille by 1: base 5x13x15:671 [base files from: avivorly] | Q lower than MMC by 1
+5x13x16,717,716,712,717,716,712,equal,equal,equal,717,lower,718,lower,717,lower,717,716,712,no,no,no,Q lower than Lille by 5: base 5x13x16:712 [base files from: perminov:results/Q] | Z lower than MMC by 2 | Q lower than MMC by 5
+5x14x14,672,669,669,672,669,669,equal,equal,equal,669,equal,672,lower,672,lower,672,669,669,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 3
+5x14x15,722,722,712,722,722,712,equal,equal,equal,721,lower,722,equal,721,lower,722,722,712,no,no,no,Q lower than Lille by 9: base 5x14x15:712 [base files from: avivorly] | Q lower than MMC by 9
+5x14x16,767,762,759,767,762,759,equal,equal,equal,759,equal,769,lower,768,lower,767,762,759,no,no,no,Z lower than MMC by 7 | Q lower than MMC by 9
+5x15x15,761,761,761,761,761,761,equal,equal,equal,761,equal,761,equal,761,equal,761,761,761,no,no,no,
+5x15x16,813,804,804,813,804,804,equal,equal,equal,813,lower,813,lower,813,lower,813,804,804,no,no,no,Q lower than Lille by 9: base 5x15x16:804 [base files from: avivorly] | Z lower than MMC by 9 | Q lower than MMC by 9
+5x16x16,865,865,865,865,865,865,equal,equal,equal,868,lower,868,lower,868,lower,865,865,865,no,no,no,Q lower than Lille by 3: base 5x16x16:865 [base files from: perminov:known/ganador1] | Z lower than MMC by 3 | Q lower than MMC by 3
+6x6x6,153,153,151,153,153,151,equal,equal,equal,153,lower,153,equal,153,lower,153,153,151,no,no,no,Q lower than Lille by 2: base 6x6x6:151 [base files from: compxed] | Q lower than MMC by 2
+6x6x7,183,183,183,183,183,183,equal,equal,equal,183,equal,183,equal,183,equal,183,183,183,no,no,no,
+6x6x8,203,203,203,203,203,203,equal,equal,equal,203,equal,203,equal,203,equal,203,203,203,no,no,no,
+6x6x9,225,225,225,225,225,225,equal,equal,equal,225,equal,225,equal,225,equal,225,225,225,no,no,no,
+6x6x10,250,250,247,250,250,247,equal,equal,equal,247,equal,252,lower,247,equal,250,250,247,no,no,no,Z lower than MMC by 2
+6x6x11,275,275,268,275,275,268,equal,equal,equal,268,equal,276,lower,268,equal,275,275,268,no,no,no,Z lower than MMC by 1
+6x6x12,294,294,280,294,294,280,equal,equal,equal,280,equal,294,equal,280,equal,294,294,280,no,no,no,
+6x6x13,322,322,315,322,322,315,equal,equal,equal,315,equal,322,equal,315,equal,322,322,315,no,no,no,
+6x6x14,329,329,329,329,329,329,equal,equal,equal,336,lower,343,lower,336,lower,329,329,329,no,no,no,Q lower than Lille by 7: base 6x6x14:329 [base files from: compxed] | Z lower than MMC by 14 | Q lower than MMC by 7
+6x6x15,365,365,360,371,371,360,lower,lower,equal,360,equal,371,lower,360,equal,371,371,360,yes,yes,no,ZT lower than Perminov by 6: 1x6x6:36 + 6x6x14:329 [base files from: compxed] | Z lower than Perminov by 6: 1x6x6:36 + 6x6x14:329 [base files from: compxed] | Z lower than MMC by 6
+6x6x16,385,385,385,392,392,385,lower,lower,equal,385,equal,392,lower,385,equal,392,392,385,yes,yes,no,"ZT lower than Perminov by 7: 2x6x6:56 + 6x6x14:329 [base files from: compxed, perminov:results/serendipitous_base] | Z lower than Perminov by 7: 2x6x6:56 + 6x6x14:329 [base files from: compxed, perminov:results/serendipitous_base] | Z lower than MMC by 7"
+6x7x7,212,212,212,212,212,212,equal,equal,equal,212,equal,212,equal,212,equal,212,212,212,no,no,no,
+6x7x8,238,238,238,238,238,238,equal,equal,equal,238,equal,238,equal,238,equal,238,238,238,no,no,no,
+6x7x9,264,264,264,264,264,264,equal,equal,equal,264,equal,264,equal,264,equal,264,264,264,no,no,no,
+6x7x10,296,296,293,296,296,293,equal,equal,equal,293,equal,296,equal,293,equal,296,296,293,no,no,no,
+6x7x11,322,322,318,322,322,318,equal,equal,equal,318,equal,322,equal,318,equal,322,322,318,no,no,no,
+6x7x12,342,342,336,342,342,336,equal,equal,equal,336,equal,342,equal,336,equal,342,342,336,no,no,no,
+6x7x13,376,376,369,376,376,369,equal,equal,equal,369,equal,376,equal,372,lower,376,376,369,no,no,no,Q lower than MMC by 3
+6x7x14,403,403,399,403,403,399,equal,equal,equal,399,equal,403,equal,399,equal,403,403,399,no,no,no,
+6x7x15,420,420,420,420,420,420,equal,equal,equal,430,lower,435,lower,430,lower,420,420,420,no,no,no,Q lower than Lille by 10: base 6x7x15:420 [base files from: perminov:results/ZT] | Z lower than MMC by 15 | Q lower than MMC by 10
+6x7x16,460,460,457,460,460,457,equal,equal,equal,457,equal,460,equal,457,equal,460,460,457,no,no,no,
+6x8x8,266,266,266,266,266,266,equal,equal,equal,266,equal,266,equal,266,equal,266,266,266,no,no,no,
+6x8x9,296,296,296,296,296,296,equal,equal,equal,296,equal,296,equal,296,equal,296,296,296,no,no,no,
+6x8x10,327,327,327,327,327,327,equal,equal,equal,327,equal,327,equal,327,equal,327,327,327,no,no,no,
+6x8x11,356,356,356,356,356,356,equal,equal,equal,356,equal,357,lower,357,lower,356,356,356,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+6x8x12,378,378,378,378,378,378,equal,equal,equal,378,equal,378,equal,378,equal,378,378,378,no,no,no,
+6x8x13,418,418,414,418,418,414,equal,equal,equal,414,equal,418,equal,414,equal,418,418,414,no,no,no,
+6x8x14,448,448,441,448,448,441,equal,equal,equal,441,equal,448,equal,441,equal,448,448,441,no,no,no,
+6x8x15,484,484,480,484,484,480,equal,equal,equal,480,equal,484,equal,480,equal,484,484,480,no,no,no,
+6x8x16,510,510,509,510,510,510,equal,equal,lower,510,lower,510,equal,510,lower,510,510,510,no,no,yes,"Q lower than Perminov by 1: Strassen blocks 3+3, 4+4, 7+9: 3 x 3x4x7:63 + 4 x 3x4x9:80 [base files from: compxed, gsidebottom] | Q lower than Lille by 1: Strassen blocks 3+3, 4+4, 7+9: 3 x 3x4x7:63 + 4 x 3x4x9:80 [base files from: compxed, gsidebottom] | Q lower than MMC by 1"
+6x9x9,338,338,332,338,338,332,equal,equal,equal,332,equal,341,lower,332,equal,338,338,332,no,no,no,Z lower than MMC by 3
+6x9x10,371,371,367,371,371,367,equal,equal,equal,367,equal,371,equal,367,equal,371,371,367,no,no,no,
+6x9x11,407,407,404,407,407,404,equal,equal,equal,404,equal,407,equal,404,equal,407,407,404,no,no,no,
+6x9x12,433,433,429,433,433,429,equal,equal,equal,429,equal,433,equal,429,equal,433,433,429,no,no,no,
+6x9x13,471,471,468,471,471,468,equal,equal,equal,468,equal,472,lower,468,equal,471,471,468,no,no,no,Z lower than MMC by 1
+6x9x14,502,502,494,502,502,494,equal,equal,equal,494,equal,507,lower,494,equal,502,502,494,no,no,no,Z lower than MMC by 5
+6x9x15,538,537,529,538,537,529,equal,equal,equal,529,equal,538,lower,529,equal,538,537,529,no,no,no,Z lower than MMC by 1
+6x9x16,572,568,552,572,568,552,equal,equal,equal,552,equal,572,lower,552,equal,572,568,552,no,no,no,Z lower than MMC by 4
+6x10x10,406,406,395,406,406,395,equal,equal,equal,406,lower,406,equal,406,lower,406,406,395,no,no,no,Q lower than Lille by 11: base 6x10x10:395 [base files from: compxed] | Q lower than MMC by 11
+6x10x11,446,446,446,446,446,446,equal,equal,equal,446,equal,446,equal,446,equal,446,446,446,no,no,no,
+6x10x12,476,476,476,476,476,476,equal,equal,equal,476,equal,476,equal,476,equal,476,476,476,no,no,no,
+6x10x13,520,520,520,520,520,520,equal,equal,equal,520,equal,520,equal,520,equal,520,520,520,no,no,no,
+6x10x14,553,553,553,553,553,553,equal,equal,equal,553,equal,553,equal,553,equal,553,553,553,no,no,no,
+6x10x15,594,594,588,594,594,588,equal,equal,equal,594,lower,594,equal,594,lower,594,594,588,no,no,no,Q lower than Lille by 6: base 6x10x15:588 [base files from: avivorly] | Q lower than MMC by 6
+6x10x16,630,630,618,630,630,618,equal,equal,equal,630,lower,630,equal,630,lower,630,630,618,no,no,no,Q lower than Lille by 12: base 6x10x16:618 [base files from: avivorly] | Q lower than MMC by 12
+6x11x11,492,492,490,492,492,490,equal,equal,equal,490,equal,496,lower,490,equal,492,492,490,no,no,no,Z lower than MMC by 4
+6x11x12,521,521,521,521,521,521,equal,equal,equal,521,equal,521,equal,521,equal,521,521,521,no,no,no,
+6x11x13,572,572,570,572,572,570,equal,equal,equal,570,equal,584,lower,574,lower,572,572,570,no,no,no,Z lower than MMC by 12 | Q lower than MMC by 4
+6x11x14,617,617,602,617,617,602,equal,equal,equal,613,lower,621,lower,613,lower,617,617,602,no,no,no,Q lower than Lille by 11: base 6x11x14:602 [base files from: avivorly] | Z lower than MMC by 4 | Q lower than MMC by 11
+6x11x15,653,653,652,653,653,652,equal,equal,equal,653,lower,653,equal,653,lower,653,653,652,no,no,no,Q lower than Lille by 1: base 6x11x15:652 [base files from: avivorly] | Q lower than MMC by 1
+6x11x16,684,684,674,684,684,674,equal,equal,equal,684,lower,684,equal,684,lower,684,684,674,no,no,no,Q lower than Lille by 10: base 6x11x16:674 [base files from: avivorly] | Q lower than MMC by 10
+6x12x12,564,564,560,564,564,560,equal,equal,equal,560,equal,564,equal,560,equal,564,564,560,no,no,no,
+6x12x13,615,615,614,615,615,614,equal,equal,equal,614,equal,615,equal,615,lower,615,615,614,no,no,no,Q lower than MMC by 1
+6x12x14,654,654,645,654,654,645,equal,equal,equal,645,equal,654,equal,645,equal,654,654,645,no,no,no,
+6x12x15,699,699,686,699,699,686,equal,equal,equal,686,equal,703,lower,686,equal,699,699,686,no,no,no,Z lower than MMC by 4
+6x12x16,736,736,734,736,736,734,equal,equal,equal,736,lower,736,equal,736,lower,736,736,734,no,no,no,Q lower than Lille by 2: base 6x12x16:734 [base files from: avivorly] | Q lower than MMC by 2
+6x13x13,682,682,678,682,682,678,equal,equal,equal,678,equal,682,equal,678,equal,682,682,678,no,no,no,
+6x13x14,730,729,716,730,729,716,equal,equal,equal,726,lower,730,lower,726,lower,730,729,716,no,no,no,Q lower than Lille by 10: base 6x13x14:716 [base files from: avivorly] | Z lower than MMC by 1 | Q lower than MMC by 10
+6x13x15,763,763,757,763,763,757,equal,equal,equal,763,lower,763,equal,763,lower,763,763,757,no,no,no,Q lower than Lille by 6: base 6x13x15:757 [base files from: avivorly] | Q lower than MMC by 6
+6x13x16,811,811,798,811,811,798,equal,equal,equal,798,equal,816,lower,798,equal,811,811,798,no,no,no,Z lower than MMC by 5
+6x14x14,777,777,768,777,777,768,equal,equal,equal,775,lower,777,equal,776,lower,777,777,768,no,no,no,Q lower than Lille by 7: base 6x14x14:768 [base files from: avivorly] | Q lower than MMC by 8
+6x14x15,814,814,812,814,814,812,equal,equal,equal,814,lower,814,equal,814,lower,814,814,812,no,no,no,Q lower than Lille by 2: base 6x14x15:812 [base files from: avivorly] | Q lower than MMC by 2
+6x14x16,864,864,858,864,864,858,equal,equal,equal,864,lower,864,equal,864,lower,864,864,858,no,no,no,Q lower than Lille by 6: base 6x14x16:858 [base files from: avivorly] | Q lower than MMC by 6
+6x15x15,868,868,855,868,868,855,equal,equal,equal,859,lower,868,equal,859,lower,868,868,855,no,no,no,Q lower than Lille by 4: base 6x15x15:855 [base files from: compxed] | Q lower than MMC by 4
+6x15x16,920,912,912,920,912,912,equal,equal,equal,920,lower,920,lower,920,lower,920,912,912,no,no,no,Q lower than Lille by 8: base 6x15x16:912 [base files from: avivorly] | Z lower than MMC by 8 | Q lower than MMC by 8
+6x16x16,972,972,972,972,972,972,equal,equal,equal,972,equal,972,equal,972,equal,972,972,972,no,no,no,
+7x7x7,250,250,246,250,250,246,equal,equal,equal,246,equal,250,equal,249,lower,250,250,246,no,no,no,Q lower than MMC by 3
+7x7x8,278,278,274,278,278,274,equal,equal,equal,274,equal,278,equal,277,lower,278,278,274,no,no,no,Q lower than MMC by 3
+7x7x9,314,313,313,314,313,313,equal,equal,equal,314,lower,316,lower,315,lower,314,313,313,no,no,no,Q lower than Lille by 1: base 7x7x9:313 [base files from: perminov:results/Z] | Z lower than MMC by 3 | Q lower than MMC by 2
+7x7x10,346,346,344,346,346,345,equal,equal,lower,345,lower,346,equal,345,lower,346,346,345,no,no,yes,"Q lower than Perminov by 1: Strassen blocks 3+4, 3+4, 4+6: 1 x 3x3x6:40 + 2 x 3x4x4:38 + 2 x 3x4x6:54 + 1 x 4x4x4:48 + 1 x 4x4x6:72 [base files from: compxed, gsidebottom, matmulcatalog_schemes:margin-bases, perminov:results/ZT, perminov:results/addition_reduced_ZT] | Q lower than Lille by 1: Strassen blocks 3+4, 3+4, 4+6: 1 x 3x3x6:40 + 2 x 3x4x4:38 + 2 x 3x4x6:54 + 1 x 4x4x4:48 + 1 x 4x4x6:72 [base files from: compxed, gsidebottom, matmulcatalog_schemes:margin-bases, perminov:results/ZT, perminov:results/addition_reduced_ZT] | Q lower than MMC by 1"
+7x7x11,378,378,375,378,378,376,equal,equal,lower,376,lower,378,equal,376,lower,378,378,376,no,no,yes,"Q lower than Perminov by 1: Strassen blocks 3+4, 3+4, 5+6: 1 x 3x3x6:40 + 2 x 3x4x5:47 + 2 x 3x4x6:54 + 1 x 4x4x5:61 + 1 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:derived, matmulcatalog_schemes:margin-bases, perminov:results/ZT] | Q lower than Lille by 1: Strassen blocks 3+4, 3+4, 5+6: 1 x 3x3x6:40 + 2 x 3x4x5:47 + 2 x 3x4x6:54 + 1 x 4x4x5:61 + 1 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:derived, matmulcatalog_schemes:margin-bases, perminov:results/ZT] | Q lower than MMC by 1"
+7x7x12,404,404,400,404,404,402,equal,equal,lower,402,lower,404,equal,402,lower,404,404,402,no,no,yes,"Q lower than Perminov by 2: Strassen blocks 3+4, 3+4, 6+6: 1 x 3x3x6:40 + 4 x 3x4x6:54 + 2 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/ZT] | Q lower than Lille by 2: Strassen blocks 3+4, 3+4, 6+6: 1 x 3x3x6:40 + 4 x 3x4x6:54 + 2 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:margin-bases, perminov:results/ZT] | Q lower than MMC by 2"
+7x7x13,443,443,439,443,443,439,equal,equal,equal,439,equal,443,equal,441,lower,443,443,439,no,no,no,Q lower than MMC by 2
+7x7x14,475,475,471,475,475,471,equal,equal,equal,471,equal,475,equal,471,equal,475,475,471,no,no,no,
+7x7x15,483,483,483,483,483,483,equal,equal,equal,507,lower,511,lower,508,lower,483,483,483,no,no,no,Q lower than Lille by 24: base 7x7x15:483 [base files from: perminov:results/ZT] | Z lower than MMC by 28 | Q lower than MMC by 25
+7x7x16,496,496,496,496,496,496,equal,equal,equal,537,lower,540,lower,539,lower,496,496,496,no,no,no,Q lower than Lille by 41: base 7x7x16:496 [base files from: compxed] | Z lower than MMC by 44 | Q lower than MMC by 43
+7x8x8,310,310,306,310,310,306,equal,equal,equal,306,equal,310,equal,306,equal,310,310,306,no,no,no,
+7x8x9,347,347,347,347,347,347,equal,equal,equal,347,equal,347,equal,347,equal,347,347,347,no,no,no,
+7x8x10,385,385,385,385,385,385,equal,equal,equal,385,equal,385,equal,385,equal,385,385,385,no,no,no,
+7x8x11,423,422,421,423,422,422,equal,equal,lower,422,lower,423,lower,423,lower,423,422,422,no,no,yes,"Q lower than Perminov by 1: Strassen blocks 3+4, 4+4, 5+6: 1 x 3x4x5:47 + 2 x 3x4x6:54 + 2 x 4x4x5:61 + 2 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:derived, perminov:results/ZT] | Q lower than Lille by 1: Strassen blocks 3+4, 4+4, 5+6: 1 x 3x4x5:47 + 2 x 3x4x6:54 + 2 x 4x4x5:61 + 2 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:derived, perminov:results/ZT] | Z lower than MMC by 1 | Q lower than MMC by 2"
+7x8x12,452,452,450,452,452,452,equal,equal,lower,452,lower,452,equal,452,lower,452,452,452,no,no,yes,"Q lower than Perminov by 2: Strassen blocks 3+4, 4+4, 6+6: 3 x 3x4x6:54 + 4 x 4x4x6:72 [base files from: compxed, perminov:results/ZT] | Q lower than Lille by 2: Strassen blocks 3+4, 4+4, 6+6: 3 x 3x4x6:54 + 4 x 4x4x6:72 [base files from: compxed, perminov:results/ZT] | Q lower than MMC by 2"
+7x8x13,498,498,494,498,498,495,equal,equal,lower,495,lower,498,equal,496,lower,498,498,495,no,no,yes,"Q lower than Perminov by 1: Strassen blocks 3+4, 4+4, 6+7: 1 x 3x4x6:54 + 2 x 3x4x7:63 + 2 x 4x4x6:72 + 2 x 4x4x7:85 [base files from: compxed, gsidebottom, perminov:results/ZT, perminov:results/serendipitous_base] | Q lower than Lille by 1: Strassen blocks 3+4, 4+4, 6+7: 1 x 3x4x6:54 + 2 x 3x4x7:63 + 2 x 4x4x6:72 + 2 x 4x4x7:85 [base files from: compxed, gsidebottom, perminov:results/ZT, perminov:results/serendipitous_base] | Q lower than MMC by 2"
+7x8x14,532,532,527,532,532,527,equal,equal,equal,529,lower,532,equal,529,lower,532,532,527,no,no,no,Q lower than Lille by 2: base 7x8x14:527 [base files from: avivorly] | Q lower than MMC by 2
+7x8x15,570,570,557,570,570,557,equal,equal,equal,557,equal,572,lower,557,equal,570,570,557,no,no,no,Z lower than MMC by 2
+7x8x16,598,598,598,598,598,598,equal,equal,equal,598,equal,598,equal,598,equal,598,598,598,no,no,no,
+7x9x9,396,396,393,396,396,393,equal,equal,equal,393,equal,396,equal,396,lower,396,396,393,no,no,no,Q lower than MMC by 3
+7x9x10,433,433,433,433,433,433,equal,equal,equal,433,equal,433,equal,433,equal,433,433,433,no,no,no,
+7x9x11,478,478,478,478,478,478,equal,equal,equal,478,equal,478,equal,478,equal,478,478,478,no,no,no,
+7x9x12,512,512,508,512,512,508,equal,equal,equal,508,equal,513,lower,508,equal,512,512,508,no,no,no,Z lower than MMC by 1
+7x9x13,563,563,560,563,563,560,equal,equal,equal,560,equal,563,equal,562,lower,563,563,560,no,no,no,Q lower than MMC by 2
+7x9x14,599,599,590,599,599,590,equal,equal,equal,597,lower,600,lower,597,lower,599,599,590,no,no,no,Q lower than Lille by 7: base 7x9x14:590 [base files from: avivorly] | Z lower than MMC by 1 | Q lower than MMC by 7
+7x9x15,638,638,633,638,638,633,equal,equal,equal,634,lower,639,lower,634,lower,638,638,633,no,no,no,Q lower than Lille by 1: base 7x9x15:633 [base files from: avivorly] | Z lower than MMC by 1 | Q lower than MMC by 1
+7x9x16,666,664,662,671,671,662,lower,lower,equal,667,lower,677,lower,667,lower,671,671,662,yes,yes,no,"ZT lower than Perminov by 5: 2x7x16:170 + 7x7x16:496 [base files from: compxed, perminov:known/DzialoC] | Z lower than Perminov by 7: 2x7x16:168 + 7x7x16:496 [base files from: avivorly, compxed] | Q lower than Lille by 5: base 7x9x16:662 [base files from: avivorly] | Z lower than MMC by 13 | Q lower than MMC by 5"
+7x10x10,478,478,478,478,478,478,equal,equal,equal,478,equal,478,equal,478,equal,478,478,478,no,no,no,
+7x10x11,526,526,521,526,526,521,equal,equal,equal,521,equal,526,equal,526,lower,526,526,521,no,no,no,Q lower than MMC by 5
+7x10x12,564,564,557,564,564,557,equal,equal,equal,557,equal,564,equal,557,equal,564,564,557,no,no,no,
+7x10x13,614,613,613,614,613,613,equal,equal,equal,613,equal,614,lower,614,lower,614,613,613,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+7x10x14,653,653,653,653,653,653,equal,equal,equal,653,equal,653,equal,653,equal,653,653,653,no,no,no,
+7x10x15,694,694,694,694,694,694,equal,equal,equal,694,equal,694,equal,694,equal,694,694,694,no,no,no,
+7x10x16,736,736,736,742,742,736,lower,lower,equal,736,equal,742,lower,736,equal,742,742,736,yes,yes,no,ZT lower than Perminov by 6: 3x7x16:240 + 7x7x16:496 [base files from: compxed] | Z lower than Perminov by 6: 3x7x16:240 + 7x7x16:496 [base files from: compxed] | Z lower than MMC by 6
+7x11x11,579,579,574,579,579,574,equal,equal,equal,574,equal,580,lower,577,lower,579,579,574,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 3
+7x11x12,622,622,617,622,622,617,equal,equal,equal,617,equal,624,lower,618,lower,622,622,617,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 1
+7x11x13,679,679,672,679,679,672,equal,equal,equal,672,equal,680,lower,675,lower,679,679,672,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 3
+7x11x14,725,725,712,725,725,712,equal,equal,equal,721,lower,725,equal,721,lower,725,725,712,no,no,no,Q lower than Lille by 9: base 7x11x14:712 [base files from: avivorly] | Q lower than MMC by 9
+7x11x15,769,769,764,769,769,764,equal,equal,equal,769,lower,778,lower,777,lower,769,769,764,no,no,no,Q lower than Lille by 5: base 7x11x15:764 [base files from: avivorly] | Z lower than MMC by 9 | Q lower than MMC by 13
+7x11x16,818,818,818,818,818,818,equal,equal,equal,822,lower,822,lower,822,lower,818,818,818,no,no,no,Q lower than Lille by 4: base 7x11x16:818 [base files from: perminov:known/ganador1] | Z lower than MMC by 4 | Q lower than MMC by 4
+7x12x12,666,666,660,666,666,660,equal,equal,equal,660,equal,669,lower,660,equal,666,666,660,no,no,no,Z lower than MMC by 3
+7x12x13,730,730,717,730,730,717,equal,equal,equal,717,equal,731,lower,724,lower,730,730,717,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 7
+7x12x14,777,777,765,777,777,765,equal,equal,equal,774,lower,780,lower,774,lower,777,777,765,no,no,no,Q lower than Lille by 9: base 7x12x14:765 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 9
+7x12x15,815,815,815,815,815,815,equal,equal,equal,815,equal,815,equal,815,equal,815,815,815,no,no,no,
+7x12x16,876,876,872,876,876,872,equal,equal,equal,876,lower,878,lower,878,lower,876,876,872,no,no,no,Q lower than Lille by 4: base 7x12x16:872 [base files from: avivorly] | Z lower than MMC by 2 | Q lower than MMC by 6
+7x13x13,798,798,794,798,798,794,equal,equal,equal,794,equal,798,equal,794,equal,798,798,794,no,no,no,
+7x13x14,852,852,849,852,852,849,equal,equal,equal,850,lower,852,equal,850,lower,852,852,849,no,no,no,Q lower than Lille by 1: base 13x7x14:849 [base files from: avivorly] | Q lower than MMC by 1
+7x13x15,903,903,899,909,909,899,lower,lower,equal,909,lower,909,lower,909,lower,909,909,899,yes,yes,no,ZT lower than Perminov by 6: 6x7x15:420 + 7x7x15:483 [base files from: perminov:results/ZT] | Z lower than Perminov by 6: 6x7x15:420 + 7x7x15:483 [base files from: perminov:results/ZT] | Q lower than Lille by 10: base 7x13x15:899 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 10
+7x13x16,956,956,953,966,966,960,lower,lower,lower,962,lower,966,lower,962,lower,966,966,960,yes,yes,yes,"ZT lower than Perminov by 10: 6x7x16:460 + 7x7x16:496 [base files from: compxed, perminov:results/ZT] | Z lower than Perminov by 10: 6x7x16:460 + 7x7x16:496 [base files from: compxed, perminov:results/ZT] | Q lower than Perminov by 7: 6x7x16:457 + 7x7x16:496 [base files from: compxed, matmulcatalog_schemes:derived, matmulcatalog_schemes:margin-bases, perminov:results/serendipitous_base] | Q lower than Lille by 9: 6x7x16:457 + 7x7x16:496 [base files from: compxed, matmulcatalog_schemes:derived, matmulcatalog_schemes:margin-bases, perminov:results/serendipitous_base] | Z lower than MMC by 10 | Q lower than MMC by 9"
+7x14x14,909,909,905,909,909,905,equal,equal,equal,909,lower,909,equal,909,lower,909,909,905,no,no,no,Q lower than Lille by 4: base 7x14x14:905 [base files from: avivorly] | Q lower than MMC by 4
+7x14x15,952,952,952,952,952,952,equal,equal,equal,952,equal,952,equal,952,equal,952,952,952,no,no,no,
+7x14x16,992,992,992,1028,1028,1016,lower,lower,lower,1022,lower,1028,lower,1022,lower,1028,1028,1016,yes,yes,yes,ZT lower than Perminov by 36: 7x7x16:496 + 7x7x16:496 [base files from: compxed] | Z lower than Perminov by 36: 7x7x16:496 + 7x7x16:496 [base files from: compxed] | Q lower than Perminov by 24: 7x7x16:496 + 7x7x16:496 [base files from: compxed] | Q lower than Lille by 30: 7x7x16:496 + 7x7x16:496 [base files from: compxed] | Z lower than MMC by 36 | Q lower than MMC by 30
+7x15x15,1030,1028,1028,1030,1028,1028,equal,equal,equal,1032,lower,1032,lower,1032,lower,1030,1028,1028,no,no,no,Q lower than Lille by 4: base 7x15x15:1028 [base files from: avivorly] | Z lower than MMC by 4 | Q lower than MMC by 4
+7x15x16,1089,1077,1077,1089,1077,1077,equal,equal,equal,1081,lower,1089,lower,1083,lower,1089,1077,1077,no,no,no,Q lower than Lille by 4: base 7x15x16:1077 [base files from: avivorly] | Z lower than MMC by 12 | Q lower than MMC by 6
+7x16x16,1158,1158,1143,1158,1158,1143,equal,equal,equal,1148,lower,1158,equal,1148,lower,1158,1158,1143,no,no,no,Q lower than Lille by 5: base 7x16x16:1143 [base files from: avivorly] | Q lower than MMC by 5
+8x8x8,336,336,336,336,336,336,equal,equal,equal,336,equal,343,lower,336,equal,336,336,336,no,no,no,Z lower than MMC by 7
+8x8x9,390,390,388,390,390,388,equal,equal,equal,388,equal,391,lower,388,equal,390,390,388,no,no,no,Z lower than MMC by 1
+8x8x10,427,427,427,427,427,427,equal,equal,equal,427,equal,427,equal,427,equal,427,427,427,no,no,no,
+8x8x11,475,474,471,475,474,474,equal,equal,lower,474,lower,475,lower,475,lower,475,474,474,no,no,yes,"Q lower than Perminov by 3: Strassen blocks 4+4, 4+4, 5+6: 3 x 4x4x5:61 + 4 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:derived] | Q lower than Lille by 3: Strassen blocks 4+4, 4+4, 5+6: 3 x 4x4x5:61 + 4 x 4x4x6:72 [base files from: compxed, matmulcatalog_schemes:derived] | Z lower than MMC by 1 | Q lower than MMC by 4"
+8x8x12,508,508,504,508,508,504,equal,equal,equal,504,equal,508,equal,504,equal,508,508,504,no,no,no,
+8x8x13,559,559,556,559,559,559,equal,equal,lower,559,lower,559,equal,559,lower,559,559,559,no,no,yes,"Q lower than Perminov by 3: Strassen blocks 4+4, 4+4, 6+7: 3 x 4x4x6:72 + 4 x 4x4x7:85 [base files from: compxed, perminov:results/serendipitous_base] | Q lower than Lille by 3: Strassen blocks 4+4, 4+4, 6+7: 3 x 4x4x6:72 + 4 x 4x4x7:85 [base files from: compxed, perminov:results/serendipitous_base] | Q lower than MMC by 3"
+8x8x14,595,595,595,595,595,595,equal,equal,equal,595,equal,595,equal,595,equal,595,595,595,no,no,no,
+8x8x15,626,624,624,626,624,624,equal,equal,equal,628,lower,639,lower,628,lower,626,624,624,no,no,no,Q lower than Lille by 4: base 8x8x15:624 [base files from: avivorly] | Z lower than MMC by 15 | Q lower than MMC by 4
+8x8x16,665,665,665,665,665,665,equal,equal,equal,665,equal,666,lower,666,lower,665,665,665,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+8x9x9,432,432,430,432,432,430,equal,equal,equal,430,equal,432,equal,430,equal,432,432,430,no,no,no,
+8x9x10,482,482,482,482,482,482,equal,equal,equal,482,equal,482,equal,482,equal,482,482,482,no,no,no,
+8x9x11,521,521,521,521,521,521,equal,equal,equal,521,equal,521,equal,521,equal,521,521,521,no,no,no,
+8x9x12,564,564,560,564,564,560,equal,equal,equal,560,equal,564,equal,560,equal,564,564,560,no,no,no,
+8x9x13,615,615,615,615,615,615,equal,equal,equal,615,equal,615,equal,615,equal,615,615,615,no,no,no,
+8x9x14,654,654,654,654,654,654,equal,equal,equal,654,equal,654,equal,654,equal,654,654,654,no,no,no,
+8x9x15,699,699,699,699,699,699,equal,equal,equal,699,equal,699,equal,699,equal,699,699,699,no,no,no,
+8x9x16,735,735,735,735,735,735,equal,equal,equal,735,equal,735,equal,735,equal,735,735,735,no,no,no,
+8x10x10,528,528,528,528,528,528,equal,equal,equal,528,equal,528,equal,528,equal,528,528,528,no,no,no,
+8x10x11,588,588,585,588,588,585,equal,equal,equal,585,equal,588,equal,588,lower,588,588,585,no,no,no,Q lower than MMC by 3
+8x10x12,628,628,622,628,628,622,equal,equal,equal,622,equal,630,lower,624,lower,628,628,622,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 2
+8x10x13,684,684,683,684,684,683,equal,equal,equal,683,equal,686,lower,686,lower,684,684,683,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 3
+8x10x14,724,724,724,724,724,724,equal,equal,equal,724,equal,726,lower,726,lower,724,724,724,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 2
+8x10x15,780,780,778,780,780,778,equal,equal,equal,778,equal,784,lower,778,equal,780,780,778,no,no,no,Z lower than MMC by 4
+8x10x16,826,826,822,826,826,822,equal,equal,equal,822,equal,826,equal,822,equal,826,826,822,no,no,no,
+8x11x11,646,646,640,646,646,640,equal,equal,equal,640,equal,646,equal,641,lower,646,646,640,no,no,no,Q lower than MMC by 1
+8x11x12,685,684,676,685,684,676,equal,equal,equal,676,equal,690,lower,676,equal,685,684,676,no,no,no,Z lower than MMC by 6
+8x11x13,754,754,737,754,754,737,equal,equal,equal,737,equal,754,equal,750,lower,754,754,737,no,no,no,Q lower than MMC by 13
+8x11x14,804,804,798,804,804,798,equal,equal,equal,804,lower,804,equal,804,lower,804,804,798,no,no,no,Q lower than Lille by 6: base 8x11x14:798 [base files from: avivorly] | Q lower than MMC by 6
+8x11x15,850,850,840,850,850,840,equal,equal,equal,848,lower,859,lower,848,lower,850,850,840,no,no,no,Q lower than Lille by 8: base 8x11x15:840 [base files from: avivorly] | Z lower than MMC by 9 | Q lower than MMC by 8
+8x11x16,905,900,900,905,900,900,equal,equal,equal,904,lower,914,lower,904,lower,905,900,900,no,no,no,Q lower than Lille by 4: base 8x11x16:900 [base files from: avivorly] | Z lower than MMC by 14 | Q lower than MMC by 4
+8x12x12,735,735,720,735,735,720,equal,equal,equal,720,equal,735,equal,720,equal,735,735,720,no,no,no,
+8x12x13,796,796,781,796,796,781,equal,equal,equal,781,equal,807,lower,781,equal,796,796,781,no,no,no,Z lower than MMC by 11
+8x12x14,856,856,843,856,856,843,equal,equal,equal,843,equal,861,lower,843,equal,856,856,843,no,no,no,Z lower than MMC by 5
+8x12x15,914,914,904,914,914,904,equal,equal,equal,904,equal,914,equal,904,equal,914,914,904,no,no,no,
+8x12x16,960,960,956,960,960,956,equal,equal,equal,956,equal,960,equal,960,lower,960,960,956,no,no,no,Q lower than MMC by 4
+8x13x13,885,885,867,885,885,867,equal,equal,equal,867,equal,885,equal,880,lower,885,885,867,no,no,no,Q lower than MMC by 13
+8x13x14,945,945,929,945,945,929,equal,equal,equal,937,lower,945,equal,944,lower,945,945,929,no,no,no,Q lower than Lille by 8: base 8x13x14:929 [base files from: avivorly] | Q lower than MMC by 15
+8x13x15,991,991,991,991,991,991,equal,equal,equal,991,equal,991,equal,991,equal,991,991,991,no,no,no,
+8x13x16,1056,1056,1044,1056,1056,1044,equal,equal,equal,1054,lower,1064,lower,1054,lower,1056,1056,1044,no,no,no,Q lower than Lille by 10: base 8x13x16:1044 [base files from: avivorly] | Z lower than MMC by 8 | Q lower than MMC by 10
+8x14x14,1008,1008,1000,1008,1008,1000,equal,equal,equal,1004,lower,1008,equal,1004,lower,1008,1008,1000,no,no,no,Q lower than Lille by 4: base 8x14x14:1000 [base files from: avivorly] | Q lower than MMC by 4
+8x14x15,1063,1063,1056,1063,1063,1056,equal,equal,equal,1063,lower,1063,equal,1063,lower,1063,1063,1056,no,no,no,Q lower than Lille by 7: base 8x14x15:1056 [base files from: avivorly] | Q lower than MMC by 7
+8x14x16,1127,1127,1104,1127,1127,1104,equal,equal,equal,1104,equal,1127,equal,1104,equal,1127,1127,1104,no,no,no,
+8x15x15,1134,1131,1122,1134,1131,1122,equal,equal,equal,1130,lower,1137,lower,1130,lower,1134,1131,1122,no,no,no,Q lower than Lille by 8: base 8x15x15:1122 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 8
+8x15x16,1176,1176,1176,1176,1176,1176,equal,equal,equal,1185,lower,1203,lower,1185,lower,1176,1176,1176,no,no,no,Q lower than Lille by 9: base 8x15x16:1176 [base files from: perminov:known/DzialoC] | Z lower than MMC by 27 | Q lower than MMC by 9
+8x16x16,1248,1248,1230,1248,1248,1230,equal,equal,equal,1230,equal,1260,lower,1230,equal,1248,1248,1230,no,no,no,Z lower than MMC by 12
+9x9x9,486,486,486,486,486,486,equal,equal,equal,486,equal,486,equal,486,equal,486,486,486,no,no,no,
+9x9x10,537,537,534,537,537,534,equal,equal,equal,534,equal,537,equal,534,equal,537,537,534,no,no,no,
+9x9x11,594,594,576,594,594,576,equal,equal,equal,576,equal,594,equal,576,equal,594,594,576,no,no,no,
+9x9x12,626,626,600,626,626,600,equal,equal,equal,600,equal,626,equal,600,equal,626,626,600,no,no,no,
+9x9x13,683,683,672,683,683,672,equal,equal,equal,672,equal,683,equal,681,lower,683,683,672,no,no,no,Q lower than MMC by 9
+9x9x14,725,725,720,725,725,720,equal,equal,equal,720,equal,725,equal,720,equal,725,725,720,no,no,no,
+9x9x15,794,794,760,794,794,760,equal,equal,equal,760,equal,794,equal,760,equal,794,794,760,no,no,no,
+9x9x16,824,824,822,824,824,822,equal,equal,equal,822,equal,824,equal,822,equal,824,824,822,no,no,no,
+9x10x10,597,597,596,597,597,596,equal,equal,equal,596,equal,597,equal,597,lower,597,597,596,no,no,no,Q lower than MMC by 1
+9x10x11,654,653,640,654,653,640,equal,equal,equal,640,equal,661,lower,651,lower,654,653,640,no,no,no,Z lower than MMC by 8 | Q lower than MMC by 11
+9x10x12,696,696,668,696,696,668,equal,equal,equal,668,equal,702,lower,668,equal,696,696,668,no,no,no,Z lower than MMC by 6
+9x10x13,763,763,756,763,763,756,equal,equal,equal,756,equal,763,equal,758,lower,763,763,756,no,no,no,Q lower than MMC by 2
+9x10x14,814,814,802,814,814,802,equal,equal,equal,802,equal,820,lower,808,lower,814,814,802,no,no,no,Z lower than MMC by 6 | Q lower than MMC by 6
+9x10x15,863,863,861,863,863,861,equal,equal,equal,861,equal,864,lower,861,equal,863,863,861,no,no,no,Z lower than MMC by 1
+9x10x16,920,920,916,920,920,916,equal,equal,equal,916,equal,920,equal,916,equal,920,920,916,no,no,no,
+9x11x11,716,716,702,716,716,702,equal,equal,equal,702,equal,721,lower,715,lower,716,716,702,no,no,no,Z lower than MMC by 5 | Q lower than MMC by 13
+9x11x12,756,756,738,756,756,738,equal,equal,equal,738,equal,762,lower,738,equal,756,756,738,no,no,no,Z lower than MMC by 6
+9x11x13,833,833,831,833,833,831,equal,equal,equal,831,equal,843,lower,835,lower,833,833,831,no,no,no,Z lower than MMC by 10 | Q lower than MMC by 4
+9x11x14,890,889,882,890,889,882,equal,equal,equal,882,equal,900,lower,882,equal,890,889,882,no,no,no,Z lower than MMC by 11
+9x11x15,956,956,948,956,956,948,equal,equal,equal,949,lower,956,equal,956,lower,956,956,948,no,no,no,Q lower than Lille by 1: base 9x11x15:948 [base files from: avivorly] | Q lower than MMC by 8
+9x11x16,996,996,987,996,996,987,equal,equal,equal,987,equal,996,equal,996,lower,996,996,987,no,no,no,Q lower than MMC by 9
+9x12x12,810,810,800,810,810,800,equal,equal,equal,800,equal,810,equal,800,equal,810,810,800,no,no,no,
+9x12x13,878,878,878,878,878,878,equal,equal,equal,878,equal,894,lower,878,equal,878,878,878,no,no,no,Z lower than MMC by 16
+9x12x14,954,948,940,954,948,940,equal,equal,equal,940,equal,960,lower,940,equal,954,948,940,no,no,no,Z lower than MMC by 12
+9x12x15,1012,1012,996,1012,1012,996,equal,equal,equal,996,equal,1012,equal,996,equal,1012,1012,996,no,no,no,
+9x12x16,1074,1065,1035,1074,1065,1035,equal,equal,equal,1035,equal,1074,lower,1035,equal,1074,1065,1035,no,no,no,Z lower than MMC by 9
+9x13x13,986,986,977,986,986,977,equal,equal,equal,977,equal,986,equal,981,lower,986,986,977,no,no,no,Q lower than MMC by 4
+9x13x14,1040,1039,1024,1040,1039,1024,equal,equal,equal,1024,equal,1050,lower,1024,equal,1040,1039,1024,no,no,no,Z lower than MMC by 11
+9x13x15,1119,1119,1099,1119,1119,1099,equal,equal,equal,1118,lower,1119,equal,1119,lower,1119,1119,1099,no,no,no,Q lower than Lille by 19: base 9x13x15:1099 [base files from: avivorly] | Q lower than MMC by 20
+9x13x16,1167,1167,1167,1167,1167,1167,equal,equal,equal,1167,equal,1167,equal,1167,equal,1167,1167,1167,no,no,no,
+9x14x14,1120,1114,1101,1120,1114,1101,equal,equal,equal,1101,equal,1125,lower,1101,equal,1120,1114,1101,no,no,no,Z lower than MMC by 11
+9x14x15,1179,1179,1175,1179,1179,1175,equal,equal,equal,1175,equal,1179,equal,1175,equal,1179,1179,1175,no,no,no,
+9x14x16,1256,1256,1242,1256,1256,1242,equal,equal,equal,1251,lower,1270,lower,1254,lower,1256,1256,1242,no,no,no,Q lower than Lille by 9: base 9x14x16:1242 [base files from: avivorly] | Z lower than MMC by 14 | Q lower than MMC by 12
+9x15x15,1269,1269,1236,1269,1269,1236,equal,equal,equal,1236,equal,1276,lower,1236,equal,1269,1269,1236,no,no,no,Z lower than MMC by 7
+9x15x16,1320,1320,1318,1320,1320,1318,equal,equal,equal,1320,lower,1320,equal,1320,lower,1320,1320,1318,no,no,no,Q lower than Lille by 2: base 9x15x16:1318 [base files from: avivorly] | Q lower than MMC by 2
+9x16x16,1380,1380,1380,1380,1380,1380,equal,equal,equal,1380,equal,1380,equal,1380,equal,1380,1380,1380,no,no,no,
+10x10x10,651,651,651,651,651,651,equal,equal,equal,651,equal,651,equal,651,equal,651,651,651,no,no,no,
+10x10x11,719,719,719,719,719,719,equal,equal,equal,719,equal,719,equal,719,equal,719,719,719,no,no,no,
+10x10x12,766,766,762,766,766,762,equal,equal,equal,762,equal,766,equal,766,lower,766,766,762,no,no,no,Q lower than MMC by 4
+10x10x13,838,838,838,838,838,838,equal,equal,equal,838,equal,838,equal,838,equal,838,838,838,no,no,no,
+10x10x14,889,889,889,889,889,889,equal,equal,equal,889,equal,889,equal,889,equal,889,889,889,no,no,no,
+10x10x15,957,957,957,957,957,957,equal,equal,equal,957,equal,957,equal,957,equal,957,957,957,no,no,no,
+10x10x16,1008,1008,1008,1008,1008,1008,equal,equal,equal,1008,equal,1008,equal,1008,equal,1008,1008,1008,no,no,no,
+10x11x11,792,792,792,792,792,792,equal,equal,equal,792,equal,793,lower,793,lower,792,792,792,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+10x11x12,850,850,844,850,850,844,equal,equal,equal,844,equal,850,equal,849,lower,850,850,844,no,no,no,Q lower than MMC by 5
+10x11x13,923,923,923,923,923,923,equal,equal,equal,923,equal,924,lower,924,lower,923,923,923,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 1
+10x11x14,981,981,981,981,981,981,equal,equal,equal,981,equal,981,equal,981,equal,981,981,981,no,no,no,
+10x11x15,1050,1050,1050,1050,1050,1050,equal,equal,equal,1050,equal,1050,equal,1050,equal,1050,1050,1050,no,no,no,
+10x11x16,1112,1112,1112,1112,1112,1112,equal,equal,equal,1112,equal,1112,equal,1112,equal,1112,1112,1112,no,no,no,
+10x12x12,902,902,900,902,902,900,equal,equal,equal,900,equal,902,equal,900,equal,902,902,900,no,no,no,
+10x12x13,990,990,990,990,990,990,equal,equal,equal,990,equal,990,equal,990,equal,990,990,990,no,no,no,
+10x12x14,1048,1048,1048,1048,1048,1048,equal,equal,equal,1048,equal,1048,equal,1048,equal,1048,1048,1048,no,no,no,
+10x12x15,1122,1122,1122,1122,1122,1122,equal,equal,equal,1122,equal,1122,equal,1122,equal,1122,1122,1122,no,no,no,
+10x12x16,1188,1188,1176,1188,1188,1176,equal,equal,equal,1176,equal,1190,lower,1176,equal,1188,1188,1176,no,no,no,Z lower than MMC by 2
+10x13x13,1082,1082,1082,1082,1082,1082,equal,equal,equal,1082,equal,1082,equal,1082,equal,1082,1082,1082,no,no,no,
+10x13x14,1150,1150,1150,1150,1150,1150,equal,equal,equal,1150,equal,1152,lower,1152,lower,1150,1150,1150,no,no,no,Z lower than MMC by 2 | Q lower than MMC by 2
+10x13x15,1230,1230,1230,1230,1230,1230,equal,equal,equal,1230,equal,1230,equal,1230,equal,1230,1230,1230,no,no,no,
+10x13x16,1326,1320,1309,1326,1320,1309,equal,equal,equal,1318,lower,1326,lower,1318,lower,1326,1320,1309,no,no,no,Q lower than Lille by 9: base 10x13x16:1309 [base files from: avivorly] | Z lower than MMC by 6 | Q lower than MMC by 9
+10x14x14,1232,1232,1232,1232,1232,1232,equal,equal,equal,1232,equal,1232,equal,1232,equal,1232,1232,1232,no,no,no,
+10x14x15,1314,1314,1314,1314,1314,1314,equal,equal,equal,1314,equal,1314,equal,1314,equal,1314,1314,1314,no,no,no,
+10x14x16,1403,1403,1393,1403,1403,1393,equal,equal,equal,1398,lower,1418,lower,1398,lower,1403,1403,1393,no,no,no,Q lower than Lille by 5: base 10x14x16:1393 [base files from: avivorly] | Z lower than MMC by 15 | Q lower than MMC by 5
+10x15x15,1389,1387,1385,1389,1387,1385,equal,equal,equal,1385,equal,1389,lower,1385,equal,1389,1387,1385,no,no,no,Z lower than MMC by 2
+10x15x16,1484,1484,1482,1484,1484,1482,equal,equal,equal,1482,equal,1484,equal,1482,equal,1484,1484,1482,no,no,no,
+10x16x16,1563,1563,1560,1563,1563,1560,equal,equal,equal,1560,equal,1578,lower,1560,equal,1563,1563,1560,no,no,no,Z lower than MMC by 15
+11x11x11,873,873,863,873,873,863,equal,equal,equal,863,equal,873,equal,873,lower,873,873,863,no,no,no,Q lower than MMC by 10
+11x11x12,936,936,906,936,936,906,equal,equal,equal,906,equal,936,equal,922,lower,936,936,906,no,no,no,Q lower than MMC by 16
+11x11x13,1023,1023,1011,1023,1023,1011,equal,equal,equal,1011,equal,1023,equal,1023,lower,1023,1023,1011,no,no,no,Q lower than MMC by 12
+11x11x14,1093,1093,1084,1093,1093,1084,equal,equal,equal,1084,equal,1093,equal,1093,lower,1093,1093,1084,no,no,no,Q lower than MMC by 9
+11x11x15,1169,1169,1157,1169,1169,1157,equal,equal,equal,1169,lower,1169,equal,1169,lower,1169,1169,1157,no,no,no,Q lower than Lille by 12: base 11x11x15:1157 [base files from: avivorly] | Q lower than MMC by 12
+11x11x16,1230,1230,1224,1230,1230,1224,equal,equal,equal,1224,equal,1230,equal,1230,lower,1230,1230,1224,no,no,no,Q lower than MMC by 6
+11x12x12,993,991,968,993,991,968,equal,equal,equal,968,equal,1002,lower,968,equal,993,991,968,no,no,no,Z lower than MMC by 11
+11x12x13,1102,1102,1058,1102,1102,1058,equal,equal,equal,1058,equal,1102,equal,1082,lower,1102,1102,1058,no,no,no,Q lower than MMC by 24
+11x12x14,1165,1165,1138,1165,1165,1138,equal,equal,equal,1153,lower,1182,lower,1153,lower,1165,1165,1138,no,no,no,Q lower than Lille by 15: base 11x12x14:1138 [base files from: avivorly] | Z lower than MMC by 17 | Q lower than MMC by 15
+11x12x15,1234,1234,1217,1234,1234,1217,equal,equal,equal,1234,lower,1234,equal,1234,lower,1234,1234,1217,no,no,no,Q lower than Lille by 17: base 11x12x15:1217 [base files from: avivorly] | Q lower than MMC by 17
+11x12x16,1306,1293,1278,1306,1293,1278,equal,equal,equal,1278,equal,1306,lower,1278,equal,1306,1293,1278,no,no,no,Z lower than MMC by 13
+11x13x13,1200,1200,1195,1200,1200,1195,equal,equal,equal,1195,equal,1205,lower,1205,lower,1200,1200,1195,no,no,no,Z lower than MMC by 5 | Q lower than MMC by 10
+11x13x14,1292,1292,1268,1292,1292,1268,equal,equal,equal,1268,equal,1292,equal,1292,lower,1292,1292,1268,no,no,no,Q lower than MMC by 24
+11x13x15,1362,1362,1340,1362,1362,1340,equal,equal,equal,1362,lower,1377,lower,1371,lower,1362,1362,1340,no,no,no,Q lower than Lille by 22: base 11x13x15:1340 [base files from: avivorly] | Z lower than MMC by 15 | Q lower than MMC by 31
+11x13x16,1442,1441,1441,1442,1441,1441,equal,equal,equal,1444,lower,1458,lower,1446,lower,1442,1441,1441,no,no,no,Q lower than Lille by 3: base 11x13x16:1441 [base files from: perminov:known/DzialoC] | Z lower than MMC by 17 | Q lower than MMC by 5
+11x14x14,1367,1367,1351,1367,1367,1351,equal,equal,equal,1367,lower,1376,lower,1376,lower,1367,1367,1351,no,no,no,Q lower than Lille by 16: base 11x14x14:1351 [base files from: avivorly] | Z lower than MMC by 9 | Q lower than MMC by 25
+11x14x15,1432,1432,1429,1432,1432,1429,equal,equal,equal,1432,lower,1432,equal,1432,lower,1432,1432,1429,no,no,no,Q lower than Lille by 3: base 11x14x15:1429 [base files from: avivorly] | Q lower than MMC by 3
+11x14x16,1540,1540,1520,1540,1540,1520,equal,equal,equal,1520,equal,1550,lower,1520,equal,1540,1540,1520,no,no,no,Z lower than MMC by 10
+11x15x15,1547,1547,1528,1547,1547,1528,equal,equal,equal,1540,lower,1548,lower,1540,lower,1547,1547,1528,no,no,no,Q lower than Lille by 12: base 11x15x15:1528 [base files from: avivorly] | Z lower than MMC by 1 | Q lower than MMC by 12
+11x15x16,1629,1606,1605,1629,1606,1605,equal,equal,equal,1605,equal,1629,lower,1605,equal,1629,1606,1605,no,no,no,Z lower than MMC by 23
+11x16x16,1740,1740,1714,1740,1740,1714,equal,equal,equal,1724,lower,1752,lower,1724,lower,1740,1740,1714,no,no,no,Q lower than Lille by 10: base 11x16x16:1714 [base files from: avivorly] | Z lower than MMC by 12 | Q lower than MMC by 10
+12x12x12,1068,1068,1038,1068,1068,1038,equal,equal,equal,1038,equal,1068,equal,1040,lower,1068,1068,1038,no,no,no,Q lower than MMC by 2
+12x12x13,1167,1167,1142,1167,1167,1142,equal,equal,equal,1142,equal,1168,lower,1144,lower,1167,1167,1142,no,no,no,Z lower than MMC by 1 | Q lower than MMC by 2
+12x12x14,1242,1242,1226,1242,1242,1226,equal,equal,equal,1232,lower,1260,lower,1234,lower,1242,1242,1226,no,no,no,Q lower than Lille by 6: base 12x12x14:1226 [base files from: avivorly] | Z lower than MMC by 18 | Q lower than MMC by 8
+12x12x15,1320,1320,1280,1320,1320,1280,equal,equal,equal,1280,equal,1332,lower,1280,equal,1320,1320,1280,no,no,no,Z lower than MMC by 12
+12x12x16,1380,1380,1380,1380,1380,1380,equal,equal,equal,1380,equal,1380,equal,1380,equal,1380,1380,1380,no,no,no,
+12x13x13,1298,1298,1265,1298,1298,1265,equal,equal,equal,1265,equal,1298,equal,1274,lower,1298,1298,1265,no,no,no,Q lower than MMC by 9
+12x13x14,1373,1373,1352,1373,1373,1352,equal,equal,equal,1370,lower,1389,lower,1370,lower,1373,1373,1352,no,no,no,Q lower than Lille by 18: base 12x13x14:1352 [base files from: avivorly] | Z lower than MMC by 16 | Q lower than MMC by 18
+12x13x15,1448,1443,1415,1448,1443,1415,equal,equal,equal,1442,lower,1470,lower,1442,lower,1448,1443,1415,no,no,no,Q lower than Lille by 27: base 12x13x15:1415 [base files from: avivorly] | Z lower than MMC by 27 | Q lower than MMC by 27
+12x13x16,1517,1516,1509,1517,1516,1509,equal,equal,equal,1509,equal,1544,lower,1509,equal,1517,1516,1509,no,no,no,Z lower than MMC by 28
+12x14x14,1472,1470,1442,1472,1470,1442,equal,equal,equal,1449,lower,1472,lower,1449,lower,1472,1470,1442,no,no,no,Q lower than Lille by 7: base 12x14x14:1442 [base files from: avivorly] | Z lower than MMC by 2 | Q lower than MMC by 7
+12x14x15,1546,1543,1528,1546,1543,1528,equal,equal,equal,1538,lower,1546,lower,1538,lower,1546,1543,1528,no,no,no,Q lower than Lille by 10: base 12x14x15:1528 [base files from: avivorly] | Z lower than MMC by 3 | Q lower than MMC by 10
+12x14x16,1641,1641,1617,1641,1641,1617,equal,equal,equal,1617,equal,1663,lower,1617,equal,1641,1641,1617,no,no,no,Z lower than MMC by 22
+12x15x15,1638,1632,1600,1638,1632,1600,equal,equal,equal,1600,equal,1650,lower,1600,equal,1638,1632,1600,no,no,no,Z lower than MMC by 18
+12x15x16,1725,1725,1725,1725,1725,1725,equal,equal,equal,1725,equal,1725,equal,1725,equal,1725,1725,1725,no,no,no,
+12x16x16,1824,1824,1815,1824,1824,1815,equal,equal,equal,1815,equal,1862,lower,1815,equal,1824,1824,1815,no,no,no,Z lower than MMC by 38
+13x13x13,1426,1426,1379,1426,1426,1379,equal,equal,equal,1379,equal,1426,equal,1421,lower,1426,1426,1379,no,no,no,Q lower than MMC by 42
+13x13x14,1511,1511,1477,1511,1511,1477,equal,equal,equal,1477,equal,1511,equal,1511,lower,1511,1511,1477,no,no,no,Q lower than MMC by 34
+13x13x15,1591,1591,1568,1591,1591,1568,equal,equal,equal,1577,lower,1605,lower,1605,lower,1591,1591,1568,no,no,no,Q lower than Lille by 9: base 13x13x15:1568 [base files from: avivorly] | Z lower than MMC by 14 | Q lower than MMC by 37
+13x13x16,1711,1711,1693,1711,1711,1693,equal,equal,equal,1704,lower,1711,equal,1704,lower,1711,1711,1693,no,no,no,Q lower than Lille by 11: base 13x13x16:1693 [base files from: avivorly] | Q lower than MMC by 11
+13x14x14,1614,1614,1538,1614,1614,1538,equal,equal,equal,1538,equal,1614,equal,1614,lower,1614,1614,1538,no,no,no,Q lower than MMC by 76
+13x14x15,1681,1681,1643,1681,1681,1644,equal,equal,lower,1643,equal,1681,equal,1681,lower,1681,1681,1643,no,no,no,Q lower than Perminov by 1: base 13x14x15:1643 [base files from: gsidebottom] | Q lower than MMC by 38
+13x14x16,1805,1805,1796,1806,1806,1796,lower,lower,equal,1796,equal,1820,lower,1796,equal,1805,1805,1796,no,no,no,ZT lower than Perminov by 1: base 13x14x16:1805 [base files from: gsidebottom] | Z lower than Perminov by 1: base 13x14x16:1805 [base files from: gsidebottom] | Z lower than MMC by 15
+13x15x15,1797,1797,1762,1797,1797,1762,equal,equal,equal,1762,equal,1797,equal,1797,lower,1797,1797,1762,no,no,no,Q lower than MMC by 35
+13x15x16,1885,1885,1885,1885,1885,1885,equal,equal,equal,1885,equal,1885,equal,1885,equal,1885,1885,1885,no,no,no,
+13x16x16,2000,2000,2000,2000,2000,2000,equal,equal,equal,2022,lower,2038,lower,2022,lower,2000,2000,2000,no,no,no,Q lower than Lille by 22: base 13x16x16:2000 [base files from: perminov:known/DzialoC] | Z lower than MMC by 38 | Q lower than MMC by 22
+14x14x14,1725,1725,1586,1725,1725,1586,equal,equal,equal,1586,equal,1725,equal,1719,lower,1725,1725,1586,no,no,no,Q lower than MMC by 133
+14x14x15,1798,1798,1709,1798,1798,1709,equal,equal,equal,1709,equal,1798,equal,1798,lower,1798,1798,1709,no,no,no,Q lower than MMC by 89
+14x14x16,1939,1939,1866,1939,1939,1866,equal,equal,equal,1866,equal,1943,lower,1931,lower,1939,1939,1866,no,no,no,Z lower than MMC by 4 | Q lower than MMC by 65
+14x15x15,1894,1892,1836,1894,1892,1836,equal,equal,equal,1836,equal,1895,lower,1890,lower,1894,1892,1836,no,no,no,Z lower than MMC by 3 | Q lower than MMC by 54
+14x15x16,2032,2030,2010,2032,2030,2010,equal,equal,equal,2016,lower,2043,lower,2016,lower,2032,2030,2010,no,no,no,Q lower than Lille by 6: base 14x15x16:2010 [base files from: perminov:results/Q] | Z lower than MMC by 13 | Q lower than MMC by 6
+14x16x16,2142,2142,2110,2142,2142,2110,equal,equal,equal,2110,equal,2170,lower,2128,lower,2142,2142,2110,no,no,no,Z lower than MMC by 28 | Q lower than MMC by 18
+15x15x15,2058,2058,1977,2058,2058,1977,equal,equal,equal,1977,equal,2058,equal,2058,lower,2058,2058,1977,no,no,no,Q lower than MMC by 81
+15x15x16,2132,2132,2105,2132,2132,2105,equal,equal,equal,2105,equal,2132,equal,2132,lower,2132,2132,2105,no,no,no,Q lower than MMC by 27
+15x16x16,2274,2265,2173,2274,2265,2173,equal,equal,equal,2173,equal,2302,lower,2262,lower,2274,2265,2173,no,no,no,Z lower than MMC by 37 | Q lower than MMC by 89
+16x16x16,2352,2352,2228,2352,2352,2228,equal,equal,equal,2228,equal,2401,lower,2304,lower,2352,2352,2228,no,no,no,Z lower than MMC by 49 | Q lower than MMC by 76
