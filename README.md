@@ -2,6 +2,8 @@
 
 Author: Srikanth Putumbaka
 
+Cite as: S. Putumbaka, Verified table of upper bounds for small matrix multiplication rank, v1.0.0 (2026). DOI 10.5281/zenodo.25777012
+
 ## What this is
 
 For every format `n1 x n2 x n3` with `2 <= n1 <= n2 <= n3 <= 16` (680 formats) the table gives the smallest number of
