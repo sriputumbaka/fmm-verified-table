@@ -1,0 +1,9 @@
+{
+  "title": "Verified table of upper bounds for small matrix multiplication rank",
+  "creators": [{"name": "Putumbaka, Srikanth"}],
+  "description": "For every format n1 x n2 x n3 with 2 <= n1 <= n2 <= n3 <= 16 (680 formats), the smallest number of multiplications for which an explicit scheme file passes an exact check, in three coefficient classes (ternary, integer, rational). Every entry is backed by a scheme file verified exactly over the rationals; files whose source terms do not permit redistribution are reproduced by a rebuild script from their original sources. Upper bounds only; no optimality or priority claim; derived entries are credited to the authors of their base schemes.",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "keywords": ["matrix multiplication", "tensor rank", "bilinear complexity", "Strassen", "verification"]
+}
