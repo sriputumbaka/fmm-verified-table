@@ -85,14 +85,14 @@ change of basis) are not implemented, so lower ranks published as recipes only a
 |:--|--:|--:|--:|
 | Perminov `docs/ranks.md`, ZT | 19 | 661 | 0 |
 | Perminov `docs/ranks.md`, Z | 21 | 659 | 0 |
-| Perminov `docs/ranks.md`, Q | 60 | 620 | 0 |
-| Lille index (website; digest where the page has no row), against our Q | 181 | 499 | 0 |
+| Perminov `docs/ranks.md`, Q | 71 | 609 | 0 |
+| Lille index (website; digest where the page has no row), against our Q | 188 | 492 | 0 |
 | matmulcatalog comparison file, Z | 243 | 437 | 0 |
-| matmulcatalog comparison file, Q | 312 | 368 | 0 |
+| matmulcatalog comparison file, Q | 317 | 363 | 0 |
 
 "Lower" does not mean new. Most differences exist because one public table has not yet absorbed files published
 elsewhere. The stricter count is the number of cells where our verified file is below **every** explicit public file we
-read for that format: ZT 18, Z 20, Q 48 cells. All of them are plain derivations (sums, Kronecker products, Strassen
+read for that format: ZT 18, Z 20, Q 59 cells. All of them are plain derivations (sums, Kronecker products, Strassen
 blocks, and the block recombinations submitted on 2026-12-29 in three batches, see `CHANGELOG.md`) from published schemes,
 listed in `compare.csv` (columns `derived_below_all_public_files_*`). Other people may already have published the same
 derivations in places we did not read. The public tables are compared as read at the commits below; later changes to
