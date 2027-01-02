@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-02 - correction to FINDINGS.md, item 1
+
+Item 1 said that 39 files of `solven-eu/matmulcatalog_schemes` carry `"z2": false`. They do not. They are labelled correctly:
+`"fields": ["F2"]`, with `Z` and `Q` under `"fields_not"`. The table, the scheme files and the counts do not change.
+
 ## 2026-12-29 (third update) - fourteen more derived schemes submitted by Srikanth Putumbaka
 
 Fourteen files were submitted in two further batches (`submissions/2026-12-29-putumbaka-recombination-4/`, three

@@ -14,8 +14,10 @@ which parses the file as data and runs the exact check of `check.py` for each in
 ## 1. 39 files that verify modulo 2 only
 
 * Repository: https://github.com/solven-eu/matmulcatalog_schemes, commit `2bcd58c76315e0d6a55ec136bbdd531a483121e2`
-* Status: **expected, not an error.** Each file declares `"fields": ["F2"]`. We list them because the files also carry
-  `"z2": false`, and a reader that looks only at the coefficient matrices, or at that flag, would take them for integer schemes.
+* Status: **correct as labelled.** Each file declares `"fields": ["F2"]` and lists `Z` and `Q` under `"fields_not"`. Our check
+  agrees with both.
+* Correction, 2 January 2027: version 1.0.0 of this file said that these files also carry `"z2": false`. They do not. The
+  mistake was ours.
 * What the checker reported: with the entries read as integers, the identity fails for the number of coefficients shown
   (of `(n1*n2)*(n2*n3)*(n3*n1)` in total), in the file's own index convention (`w` indexed `k*n1+i`). Reduced modulo 2, all 39 verify.
 * Not used in the table.
